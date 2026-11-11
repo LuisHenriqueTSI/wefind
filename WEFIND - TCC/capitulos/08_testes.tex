@@ -7,11 +7,11 @@ Um aplicativo que funciona no aparelho do desenvolvedor ainda precisa ser examin
 
 Antes da avaliação com participantes, o autor realizou verificações manuais dos fluxos funcionais descritos no Capítulo 4, incluindo acesso à conta, consulta e publicação de anúncios, busca no mapa, filtros, registro de avistamentos, mensagens, avisos e moderação. As verificações ocorreram em setembro de 2026. Durante os fluxos percorridos, não foram observados erros que impedissem a conclusão das operações. O fluxo de comprovação de tutela (RF18) também foi verificado manualmente, desde o envio da solicitação até a análise pelo autor da publicação, sem erros observados. Também foram verificados o cadastro de animais de estimação com a geração da carteirinha digital e a conversão em publicação de animal perdido (RF19), além da disponibilização de animais para adoção (RF20), igualmente sem erros observados. A autorização do autor para exibir o WhatsApp no cartaz também foi verificada. Com a opção ligada, o número apareceu no cartaz gerado por outra conta. Com a opção desligada, deixou de aparecer.
 
-Ao longo do desenvolvimento, o histórico de versões registra correções em diferentes fluxos. Entre elas, estão a navegação para o mapa a partir do modo visitante, a abertura e a persistência das conversas e o tratamento das mensagens de erro no cadastro com verificação. Essas correções ocorreram durante a evolução do aplicativo e não correspondem a falhas observadas na verificação funcional de setembro, na qual não houve erros que impedissem a conclusão dos fluxos percorridos. Revisões posteriores também levaram a ajustes no histórico de avistamentos e na denúncia de publicações.
+Ao longo do desenvolvimento, o histórico de versões registra correções em diferentes fluxos. Entre elas, estão a navegação para o mapa a partir do modo visitante, a abertura e a persistência das conversas e o tratamento das mensagens de erro no cadastro com verificação. Essas correções ocorreram durante a evolução do aplicativo, e a verificação funcional de setembro não registrou erros que impedissem a conclusão dos fluxos percorridos. Revisões posteriores também levaram a ajustes no histórico de avistamentos e na denúncia de publicações.
 
-A avaliação com participantes, descrita na Seção~8.4, foi realizada em outubro de 2026 com um protótipo navegável do aplicativo. Recursos que não fizeram parte das tarefas, como Meus Pets, a classificação de membros e a combinação do encontro de devolução pelo chat, foram verificados apenas pelo autor.
+A avaliação com participantes, descrita na Seção~8.4, foi realizada em outubro de 2026 com um protótipo navegável do aplicativo. Recursos que não fizeram parte das tarefas, como Meus Pets, a classificação de membros e a combinação do encontro de devolução pelo chat, foram examinados apenas nas verificações funcionais descritas nesta seção.
 
-Para permitir a instalação do aplicativo fora do ambiente de desenvolvimento, o APK do WeFIND foi disponibilizado em uma página de apresentação (\textit{landing page}) criada para o projeto e hospedada no GitHub Pages, como mostra a Figura~\ref{fig:landing_page_wefind}.
+Para permitir a instalação do aplicativo fora do ambiente de desenvolvimento, o APK do WeFIND foi disponibilizado em uma página de apresentação (\textit{landing page}) criada para o projeto e hospedada no GitHub Pages (Figura~\ref{fig:landing_page_wefind}). Além da verificação feita pelo autor, em setembro de 2026 cinco pessoas próximas realizaram um teste inicial no próprio aparelho, com a versão atualizada do APK baixada por essa página. Cada participante seguiu um roteiro simples, enviado por meio de um questionário, com um fluxo para cada funcionalidade a ser verificada, e relatou ao final as dificuldades e os problemas encontrados. Todos concluíram os fluxos propostos, sem erros que impedissem a conclusão das operações. O único problema relatado foi de interface: em alguns formulários, o teclado do celular sobrepunha o campo em preenchimento, impedindo a visualização do texto digitado. O problema foi corrigido durante o desenvolvimento.
 
 \begin{figure}[H]
     \centering
@@ -66,7 +66,7 @@ O mecanismo de correspondência (RF17) foi testado separadamente, porque a avali
 {
     \small
     \renewcommand{\arraystretch}{1.15}
-    \begin{longtable}{|>{\centering\arraybackslash}p{0.9cm}|>{\raggedright\arraybackslash}p{2.6cm}|>{\raggedright\arraybackslash}p{7.2cm}|>{\centering\arraybackslash}p{1.8cm}|}
+    \begin{longtable}{|>{\centering\arraybackslash}m{0.9cm}|>{\raggedright\arraybackslash}m{2.6cm}|>{\raggedright\arraybackslash}m{7.2cm}|>{\centering\arraybackslash}m{1.8cm}|}
         \hline
         \multicolumn{4}{|p{12.5cm}|}{\centering Quadro 5 -- Pontuação do mecanismo de correspondência nos pares de teste} \\ \hline
         \phantomsection\hypertarget{quadro:teste_correspondencia}{}\label{quadro:teste_correspondencia}
@@ -111,7 +111,9 @@ O mecanismo de correspondência (RF17) foi testado separadamente, porque a avali
 
 O aplicativo exibe como sugestão os pares com pontuação a partir de 55 pontos e envia aviso a partir de 60 pontos. No limite de 55 pontos, oito dos dez pares do mesmo animal foram sugeridos, mas seis dos dez pares de animais diferentes também foram, o que resulta em 8 sugestões corretas entre 14 (57\%). No limite de 60 pontos, usado nos avisos, os acertos continuam oito e as sugestões erradas caem para cinco, ou 8 corretas entre 13 (62\%).
 
-As duas correspondências perdidas (V4 e V8) aconteceram porque o algoritmo trata como diferentes palavras que descrevem a mesma coisa. No V4, as cores Dourado e Amarelo não têm palavra em comum, e a diferença de cor aplica uma penalidade de 25 pontos. No V8, a raça escrita com e sem hífen (Shih Tzu e Shih-tzu) é tratada como duas raças distintas, com penalidade de 20 pontos. Entre as seis sugestões erradas, quatro mostram critérios que pesam pouco ou nada. A diferença entre filhote e idoso (D5), a distância de 25 km (D9) e duas raças definidas diferentes (D8) reduzem a pontuação, mas não o bastante para afastar o par. Já a diferença entre adulto e filhote (D10) nem chega a ser penalizada. Os outros dois casos (D1 e D7) são animais diferentes descritos de forma idêntica, que nenhum critério baseado apenas nos campos do cadastro consegue separar. Para eles, só a comparação das fotografias ajudaria. O resultado confirma que a pontuação deve ser lida como sugestão a ser conferida pelas pessoas, como prevê o RF17, e aponta os ajustes descritos no Capítulo 9.
+As duas correspondências perdidas (V4 e V8) aconteceram porque o algoritmo trata como diferentes palavras que descrevem a mesma coisa. No V4, as cores Dourado e Amarelo não têm palavra em comum, e a diferença de cor aplica uma penalidade de 25 pontos. No V8, a raça escrita com e sem hífen (Shih Tzu e Shih-tzu) é tratada como duas raças distintas, com penalidade de 20 pontos.
+
+Entre as seis sugestões erradas, quatro mostram critérios que pesam pouco ou nada. A diferença entre filhote e idoso (D5), a distância de 25 km (D9) e duas raças definidas diferentes (D8) reduzem a pontuação, mas não o bastante para afastar o par. Já a diferença entre adulto e filhote (D10) nem chega a ser penalizada. Os outros dois casos (D1 e D7) são animais diferentes descritos de forma idêntica, que nenhum critério baseado apenas nos campos do cadastro consegue separar. Para eles, só a comparação das fotografias ajudaria. O resultado confirma que a pontuação deve ser lida como sugestão a ser conferida pelas pessoas, como prevê o RF17, e aponta os ajustes descritos no Capítulo 9.
 
 \subsection{Avaliação de Usabilidade}
 
@@ -133,14 +135,16 @@ O cálculo do escore SUS seguiu o procedimento padrão (Brooke, 1996; Sauro; Lew
 
 \subsubsection{Resultados}
 
-Os dez participantes concluíram o teste, que durou em média 2,4 minutos, entre 1,5 e 5,3 minutos. Nove se declararam tutores de animais e um não. O \hyperref[quadro:resultados_tarefas]{Quadro 6} apresenta os resultados por tarefa, e a Figura~\ref{fig:quantux_tarefas} mostra o painel correspondente do Quant UX.
+Os dez participantes concluíram o teste, que durou em média 2,4 minutos, entre 1,5 e 5,3 minutos. Nove se declararam tutores de animais e um não. O \hyperref[quadro:resultados_tarefas]{Quadro 6} apresenta os resultados por tarefa (painel original do Quant UX na Figura~\ref{fig:quantux_painel_tarefas}).
+
+Todos concluíram as cinco tarefas. A tarefa 5, que envolve preencher o anúncio, marcar a região no mapa e gerar o cartaz, foi a mais longa, com 29,7 segundos em média, seguida da criação de conta, com 22,4 segundos. A tarefa 4 teve a maior variação entre os participantes: a mediana foi de 9,4 segundos, mas um participante levou 70 segundos para chegar à rota.
 
 \begin{table}[H]
     \centering
     \phantomsection\hypertarget{quadro:resultados_tarefas}{}\label{quadro:resultados_tarefas}
     \small
     \renewcommand{\arraystretch}{1.15}
-    \begin{tabular}{|p{7.2cm}|c|c|c|}
+    \begin{tabular}{|m{7.2cm}|c|c|c|}
         \hline
         \multicolumn{4}{|c|}{Quadro 6 -- Resultados por tarefa registrados pelo Quant UX} \\ \hline
         Tarefa & Concluíram & Tempo médio & Interações \\ \hline
@@ -153,15 +157,38 @@ Os dez participantes concluíram o teste, que durou em média 2,4 minutos, entre
     \fonte{Dados do teste (Quant UX, 2026)}
 \end{table}
 
+Para compreender essa variação, a Figura~\ref{fig:quantux_calor_t4} apresenta o mapa de calor dos cliques registrados nas telas da tarefa 4. As cores mais quentes indicam as áreas em que os participantes mais clicaram.
+
 \begin{figure}[H]
     \centering
-    \caption{Painel de resultados por tarefa do Quant UX}
-    \label{fig:quantux_tarefas}
-    \includegraphics[width=0.9\textwidth]{imagens/07_quantux/quantux_painel_tarefas_10_sessoes.png}
-    \fonte{Captura de tela do painel de resultados do Quant UX, realizada pelo autor (2026).}
+    \caption{Mapa de Calor dos Cliques na Tarefa 4 (Traçar uma Rota a Pé)}
+    \label{fig:quantux_calor_t4}
+    \begin{minipage}[t]{0.31\textwidth}
+        \centering
+        \includegraphics[width=0.78\linewidth]{imagens/07_quantux/hm_ficha.png}
+        \par\vspace{0.12cm}
+        {\small Figura~\thefigure.a) Ficha do Animal (12 cliques)}
+    \end{minipage}
+    \hfill
+    \begin{minipage}[t]{0.31\textwidth}
+        \centering
+        \includegraphics[width=0.78\linewidth]{imagens/07_quantux/hm_card.png}
+        \par\vspace{0.12cm}
+        {\small Figura~\thefigure.b) Card no Mapa (2 cliques)}
+    \end{minipage}
+    \hfill
+    \begin{minipage}[t]{0.31\textwidth}
+        \centering
+        \includegraphics[width=0.78\linewidth]{imagens/07_quantux/hm_rota.png}
+        \par\vspace{0.12cm}
+        {\small Figura~\thefigure.c) Tela da Rota (28 cliques)}
+    \end{minipage}
+    \par\vspace{0.2cm}
+    \includegraphics[width=0.4\textwidth]{imagens/07_quantux/legenda_calor.png}
+    \fonte{Elaborado pelo autor a partir dos eventos registrados pelo Quant UX (2026).}
 \end{figure}
 
-Todos concluíram as cinco tarefas. A tarefa 5, que envolve preencher o anúncio, marcar a região no mapa e gerar o cartaz, foi a mais longa, com 29,7 segundos em média, seguida da criação de conta, com 22,4 segundos. A tarefa 4 teve a maior variação entre os participantes: a mediana foi de 9,4 segundos, mas um participante levou 70 segundos para chegar à rota.
+Na ficha do animal (Figura~\ref{fig:quantux_calor_t4}.a), 11 dos 12 cliques se concentraram no botão ``Ver rota até a área'', o que indica que esse caminho foi facilmente reconhecido. Apenas dois participantes chegaram à rota pelo card do mapa (Figura~\ref{fig:quantux_calor_t4}.b). Na tela da rota (Figura~\ref{fig:quantux_calor_t4}.c), porém, os cliques se espalharam pelos botões de meio de transporte e pelo mapa, que no protótipo eram apenas imagem. Esse padrão sugere que os participantes esperavam continuar interagindo nessa etapa e pode ajudar a explicar a maior variação de tempo da tarefa, além de se relacionar com o estranhamento relatado na única resposta aberta, apresentada adiante.
 
 A média SUS foi de 94,75 pontos, com escores individuais entre 77,5 e 100 (\hyperref[quadro:escores_sus]{Quadro 7}). Sauro e Lewis (2016) indicam uma média de referência de aproximadamente 68 pontos e, na escala de notas que propõem, escores entre 84,1 e 100 correspondem ao grau A+. Todos os participantes ficaram acima da média de referência, e metade atribuiu a nota máxima em todas as afirmações. Por se tratar de uma amostra pequena e voluntária, o resultado deve ser lido como um indício favorável, e não como uma medida geral da usabilidade do WeFIND.
 
@@ -192,7 +219,7 @@ O \hyperref[quadro:medias_itens_sus]{Quadro 8} apresenta a média das respostas 
     \phantomsection\hypertarget{quadro:medias_itens_sus}{}\label{quadro:medias_itens_sus}
     \small
     \renewcommand{\arraystretch}{1.15}
-    \begin{tabular}{|c|p{9.0cm}|r|}
+    \begin{tabular}{|c|m{9.0cm}|r|}
         \hline
         \multicolumn{3}{|c|}{Quadro 8 -- Média das respostas por afirmação do questionário} \\ \hline
         Item & Aspecto avaliado & Média \\ \hline
@@ -216,6 +243,8 @@ De modo geral, os fluxos principais funcionaram sem erros nas verificações rea
 
 \subsection{Limitações da Avaliação}
 
-Os resultados deste capítulo devem ser lidos considerando algumas condições do estudo. A verificação funcional foi realizada pelo próprio autor, sem roteiro formal ou automação de testes. A análise de segurança foi estática, sem execução do aplicativo, testes de invasão ou avaliação da infraestrutura hospedada. O teste da correspondência usou pares fictícios, montados pelo autor, e não publicações reais. Por isso, os percentuais obtidos descrevem o comportamento do algoritmo nesses casos, e não a taxa de acerto esperada no uso do aplicativo.
+Os resultados deste capítulo devem ser lidos considerando algumas condições do estudo. A verificação funcional foi realizada pelo autor e por cinco pessoas próximas, a partir de um roteiro simples e sem automação de testes, o que limita a abrangência dos cenários verificados. A análise de segurança foi estática, sem execução do aplicativo, testes de invasão ou avaliação da infraestrutura hospedada. O teste da correspondência usou pares fictícios, montados pelo autor, e não publicações reais. Por isso, os percentuais obtidos descrevem o comportamento do algoritmo nesses casos, e não a taxa de acerto esperada no uso do aplicativo.
 
-Na avaliação de usabilidade, a amostra de dez voluntários foi pequena e não probabilística, recrutada em um grupo de rede social de desenvolvedores de software, cujo perfil não corresponde necessariamente ao dos tutores que usariam o aplicativo, e um participante não era tutor de animais. O teste foi feito em um protótipo navegável montado com capturas de tela, e não no aplicativo instalado. No protótipo, os campos eram preenchidos automaticamente e o mapa era uma imagem estática, o que tende a encurtar as tarefas em relação ao uso real. O tempo de cada tarefa inclui a leitura do enunciado na tela de instrução. Apenas um participante respondeu às perguntas abertas, o que limita a análise qualitativa, e metade atribuiu a nota máxima em todos os itens da SUS, o que sugere um possível efeito de teto. A versão em português dos itens da SUS seguiu a redação divulgada por Teixeira (2015), que não corresponde a um estudo de validação da tradução. Também não foram realizadas medições objetivas de desempenho, como tempo de resposta ou testes de carga. Essas condições não invalidam os resultados obtidos, mas indicam os próximos passos para aprofundar a avaliação, apresentados no Capítulo 9.
+Na avaliação de usabilidade, a amostra de dez voluntários foi pequena e não probabilística, recrutada em um grupo de rede social de desenvolvedores de software, cujo perfil não corresponde necessariamente ao dos tutores que usariam o aplicativo, e um participante não era tutor de animais. O teste foi feito em um protótipo navegável montado com capturas de tela, e não no aplicativo instalado. No protótipo, os campos eram preenchidos automaticamente e o mapa era uma imagem estática, o que tende a encurtar as tarefas em relação ao uso real. O tempo de cada tarefa inclui a leitura do enunciado na tela de instrução.
+
+Apenas um participante respondeu às perguntas abertas, o que limita a análise qualitativa, e metade atribuiu a nota máxima em todos os itens da SUS, o que sugere um possível efeito de teto. A versão em português dos itens da SUS seguiu a redação divulgada por Teixeira (2015), que não corresponde a um estudo de validação da tradução. Também não foram realizadas medições objetivas de desempenho, como tempo de resposta ou testes de carga. Essas condições não invalidam os resultados obtidos, mas indicam os próximos passos para aprofundar a avaliação, apresentados no Capítulo 9.

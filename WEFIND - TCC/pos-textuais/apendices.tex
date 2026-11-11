@@ -14,7 +14,7 @@ Esta seção apresenta a especificação textual de casos de uso selecionados do
 \begin{table}[H]
 \centering
 \small
-\begin{tabular}{|>{\raggedright\arraybackslash}p{3.2cm}|>{\raggedright\arraybackslash}p{11.8cm}|}
+\begin{tabular}{|>{\raggedright\arraybackslash}m{3.2cm}|>{\justifying\setlength{\parindent}{0pt}\arraybackslash}m{11.8cm}|}
 \hline
 Identificador & UC01 \\ \hline
 Nome do Caso de Uso & Efetuar Login \\ \hline
@@ -54,7 +54,7 @@ Pós-Condições & Sessão iniciada com permissões de publicação e comunicaç
 \begin{table}[H]
 \centering
 \small
-\begin{tabular}{|>{\raggedright\arraybackslash}p{3.2cm}|>{\raggedright\arraybackslash}p{11.8cm}|}
+\begin{tabular}{|>{\raggedright\arraybackslash}m{3.2cm}|>{\justifying\setlength{\parindent}{0pt}\arraybackslash}m{11.8cm}|}
 \hline
 Identificador & UC02 \\ \hline
 Nome do Caso de Uso & Realizar Cadastro \\ \hline
@@ -91,7 +91,7 @@ Pós-Condições & Conta criada, com telefone confirmado por código e pronta pa
 \begin{table}[H]
 \centering
 \small
-\begin{tabular}{|>{\raggedright\arraybackslash}p{3.2cm}|>{\raggedright\arraybackslash}p{11.8cm}|}
+\begin{tabular}{|>{\raggedright\arraybackslash}m{3.2cm}|>{\justifying\setlength{\parindent}{0pt}\arraybackslash}m{11.8cm}|}
 \hline
 Identificador & UC03 \\ \hline
 Nome do Caso de Uso & Manter Publicação \\ \hline
@@ -132,7 +132,7 @@ Pós-Condições & Publicação persistida e disponível para a comunidade no mu
 \begin{table}[H]
 \centering
 \small
-\begin{tabular}{|>{\raggedright\arraybackslash}p{3.2cm}|>{\raggedright\arraybackslash}p{11.8cm}|}
+\begin{tabular}{|>{\raggedright\arraybackslash}m{3.2cm}|>{\justifying\setlength{\parindent}{0pt}\arraybackslash}m{11.8cm}|}
 \hline
 Identificador & UC04 \\ \hline
 Nome do Caso de Uso & Registrar Avistamento \\ \hline
@@ -171,7 +171,7 @@ Pós-Condições & Avistamento incluído no histórico do animal, tutor alertado
 \begin{table}[H]
 \centering
 \small
-\begin{tabular}{|>{\raggedright\arraybackslash}p{3.2cm}|>{\raggedright\arraybackslash}p{11.8cm}|}
+\begin{tabular}{|>{\raggedright\arraybackslash}m{3.2cm}|>{\justifying\setlength{\parindent}{0pt}\arraybackslash}m{11.8cm}|}
 \hline
 Identificador & UC05 \\ \hline
 Nome do Caso de Uso & Enviar Mensagem \\ \hline
@@ -208,7 +208,7 @@ Pós-Condições & Canal de comunicação estabelecido com histórico mantido na
 \begin{table}[H]
 \centering
 \small
-\begin{tabular}{|>{\raggedright\arraybackslash}p{3.2cm}|>{\raggedright\arraybackslash}p{11.8cm}|}
+\begin{tabular}{|>{\raggedright\arraybackslash}m{3.2cm}|>{\justifying\setlength{\parindent}{0pt}\arraybackslash}m{11.8cm}|}
 \hline
 Identificador & UC06 \\ \hline
 Nome do Caso de Uso & Compartilhar Publicação \\ \hline
@@ -247,13 +247,19 @@ O usuário autenticado pode iniciar uma denúncia na ficha da publicação, sele
     \centering
     \caption{Envio de Denúncia de uma Publicação}
     \label{fig:denuncia_usuario}
-    \capturaTela{imagens/04_telas_aplicativo/tela-denuncia-publicacao.png}
-    \par\vspace{0.12cm}
-    {\small Figura~\thefigure.a) Ficha da Publicação com a Ação de Denunciar}
-    \par\vspace{0.2cm}
-    \capturaTela{imagens/04_telas_aplicativo/tela-formulario-denuncia.png}
-    \par\vspace{0.12cm}
-    {\small Figura~\thefigure.b) Seleção do Motivo e Envio da Denúncia}
+    \begin{minipage}[t]{0.48\textwidth}
+        \centering
+        \capturaTela{imagens/04_telas_aplicativo/tela-denuncia-publicacao.png}
+        \par\vspace{0.12cm}
+        {\small Figura~\thefigure.a) Ficha da Publicação com a Ação de Denunciar}
+    \end{minipage}
+    \hfill
+    \begin{minipage}[t]{0.48\textwidth}
+        \centering
+        \capturaTela{imagens/04_telas_aplicativo/tela-formulario-denuncia.png}
+        \par\vspace{0.12cm}
+        {\small Figura~\thefigure.b) Seleção do Motivo e Envio da Denúncia}
+    \end{minipage}
     \par\vspace{0.12cm}
     \fonte{Autoria própria (2026)}
 \end{figure}
@@ -265,7 +271,7 @@ O usuário autenticado pode iniciar uma denúncia na ficha da publicação, sele
 \begin{table}[H]
 \centering
 \small
-\begin{tabular}{|>{\raggedright\arraybackslash}p{3.2cm}|>{\raggedright\arraybackslash}p{11.8cm}|}
+\begin{tabular}{|>{\raggedright\arraybackslash}m{3.2cm}|>{\justifying\setlength{\parindent}{0pt}\arraybackslash}m{11.8cm}|}
 \hline
 Identificador & UC07 \\ \hline
 Nome do Caso de Uso & Manter Moderação e Denúncias \\ \hline
@@ -299,7 +305,7 @@ As telas do painel administrativo relacionadas a este caso de uso são apresenta
 \clearpage
 
 \subsection*{Caso de Uso UC08: Solicitar Comprovação de Tutela}
-\begin{longtable}{|>{\raggedright\arraybackslash}p{3.2cm}|>{\raggedright\arraybackslash}p{11.8cm}|}
+\begin{longtable}{|>{\raggedright\arraybackslash}m{3.2cm}|>{\justifying\setlength{\parindent}{0pt}\arraybackslash}m{11.8cm}|}
 \hline
 \multicolumn{2}{|c|}{Especificação} \\ \hline
 \endfirsthead
@@ -349,7 +355,7 @@ Pós-Condições & Solicitação registrada e analisada; em caso de aprovação,
 \begin{table}[H]
 \centering
 \small
-\begin{tabular}{|>{\raggedright\arraybackslash}p{3.2cm}|>{\raggedright\arraybackslash}p{11.8cm}|}
+\begin{tabular}{|>{\raggedright\arraybackslash}m{3.2cm}|>{\justifying\setlength{\parindent}{0pt}\arraybackslash}m{11.8cm}|}
 \hline
 Identificador & UC09 \\ \hline
 Nome do Caso de Uso & Manter Meus Pets \\ \hline
@@ -384,7 +390,7 @@ Pós-Condições & Animal cadastrado na lista do tutor; no fluxo 4a, publicaçã
 \begin{table}[H]
 \centering
 \small
-\begin{tabular}{|>{\raggedright\arraybackslash}p{3.2cm}|>{\raggedright\arraybackslash}p{11.8cm}|}
+\begin{tabular}{|>{\raggedright\arraybackslash}m{3.2cm}|>{\justifying\setlength{\parindent}{0pt}\arraybackslash}m{11.8cm}|}
 \hline
 Identificador & UC10 \\ \hline
 Nome do Caso de Uso & Disponibilizar para Adoção \\ \hline
@@ -420,7 +426,7 @@ Pós-Condições & Publicação disponível para adoção no mural, com a quanti
 \begin{table}[H]
 \centering
 \small
-\begin{tabular}{|>{\raggedright\arraybackslash}p{3.2cm}|>{\raggedright\arraybackslash}p{11.8cm}|}
+\begin{tabular}{|>{\raggedright\arraybackslash}m{3.2cm}|>{\justifying\setlength{\parindent}{0pt}\arraybackslash}m{11.8cm}|}
 \hline
 Identificador & UC11 \\ \hline
 Nome do Caso de Uso & Consultar e Pesquisar Publicações \\ \hline
@@ -457,7 +463,7 @@ Pós-Condições & Publicações consultadas conforme os critérios escolhidos, 
 \begin{table}[H]
 \centering
 \small
-\begin{tabular}{|>{\raggedright\arraybackslash}p{3.2cm}|>{\raggedright\arraybackslash}p{11.8cm}|}
+\begin{tabular}{|>{\raggedright\arraybackslash}m{3.2cm}|>{\justifying\setlength{\parindent}{0pt}\arraybackslash}m{11.8cm}|}
 \hline
 Identificador & UC12 \\ \hline
 Nome do Caso de Uso & Manter Avistamentos Próprios \\ \hline
@@ -491,7 +497,7 @@ Pós-Condições & Avistamentos consultados; quando editado ou removido, o relat
 \begin{table}[H]
 \centering
 \small
-\begin{tabular}{|>{\raggedright\arraybackslash}p{3.2cm}|>{\raggedright\arraybackslash}p{11.8cm}|}
+\begin{tabular}{|>{\raggedright\arraybackslash}m{3.2cm}|>{\justifying\setlength{\parindent}{0pt}\arraybackslash}m{11.8cm}|}
 \hline
 Identificador & UC13 \\ \hline
 Nome do Caso de Uso & Consultar Notificações \\ \hline
@@ -523,7 +529,7 @@ Pós-Condições & O usuário consulta os avisos registrados para sua conta. \\ 
 \begin{table}[H]
 \centering
 \small
-\begin{tabular}{|>{\raggedright\arraybackslash}p{3.2cm}|>{\raggedright\arraybackslash}p{11.8cm}|}
+\begin{tabular}{|>{\raggedright\arraybackslash}m{3.2cm}|>{\justifying\setlength{\parindent}{0pt}\arraybackslash}m{11.8cm}|}
 \hline
 Identificador & UC14 \\ \hline
 Nome do Caso de Uso & Consultar Sugestões de Correspondência \\ \hline
@@ -556,7 +562,7 @@ Pós-Condições & Sugestões consultadas; a identificação de uma correspondê
 \begin{table}[H]
 \centering
 \small
-\begin{tabular}{|>{\raggedright\arraybackslash}p{3.2cm}|>{\raggedright\arraybackslash}p{11.8cm}|}
+\begin{tabular}{|>{\raggedright\arraybackslash}m{3.2cm}|>{\justifying\setlength{\parindent}{0pt}\arraybackslash}m{11.8cm}|}
 \hline
 Identificador & UC15 \\ \hline
 Nome do Caso de Uso & Classificar Membro \\ \hline
@@ -594,7 +600,7 @@ Pós-Condições & Classificação registrada e refletida no perfil público; se
 \begin{table}[H]
 \centering
 \small
-\begin{tabular}{|>{\raggedright\arraybackslash}p{3.2cm}|>{\raggedright\arraybackslash}p{11.8cm}|}
+\begin{tabular}{|>{\raggedright\arraybackslash}m{3.2cm}|>{\justifying\setlength{\parindent}{0pt}\arraybackslash}m{11.8cm}|}
 \hline
 Identificador & UC16 \\ \hline
 Nome do Caso de Uso & Manter Perfil \\ \hline
@@ -648,7 +654,7 @@ Instruções ao participante: Para cada uma das afirmações a seguir, assinale 
 \begin{table}[H]
 \centering
 \small
-\begin{tabular}{|c|>{\raggedright\arraybackslash}p{8.8cm}|c|c|c|c|c|}
+\begin{tabular}{|c|>{\raggedright\arraybackslash}m{8.8cm}|c|c|c|c|c|}
 \hline
 Nº & Afirmação Avaliada & 1 & 2 & 3 & 4 & 5 \\ \hline
 1 & Eu acho que gostaria de usar esse sistema com frequência. & [ ] & [ ] & [ ] & [ ] & [ ] \\ \hline
@@ -663,6 +669,25 @@ Nº & Afirmação Avaliada & 1 & 2 & 3 & 4 & 5 \\ \hline
 10 & Eu precisei aprender várias coisas novas antes de conseguir usar o sistema. & [ ] & [ ] & [ ] & [ ] & [ ] \\ \hline
 \end{tabular}
 \end{table}
+
+
+\subsection*{B.3 Painel de Resultados do Quant UX}
+
+A Figura~\ref{fig:quantux_painel_tarefas} reproduz o painel de resultados por tarefa gerado pelo Quant UX ao final do teste, do qual foram extraídos os dados do \hyperref[quadro:resultados_tarefas]{Quadro 6} (Seção~8.4.2).
+
+\renewcommand{\thefigure}{B\arabic{figure}}
+\renewcommand{\theHfigure}{B\arabic{figure}}
+\setcounter{figure}{0}
+
+\begin{figure}[H]
+    \centering
+    \caption{Painel de Resultados por Tarefa do Quant UX}
+    \label{fig:quantux_painel_tarefas}
+    \includegraphics[width=0.9\textwidth]{imagens/07_quantux/quantux_painel_tarefas_10_sessoes.png}
+    \fonte{Captura de tela do painel de resultados do Quant UX, realizada pelo autor (2026).}
+\end{figure}
+
+Para cada tarefa, o painel mostra quantos participantes a iniciaram e a concluíram, a taxa de sucesso, o tempo médio e a média de interações. Os valores são os mesmos apresentados no \hyperref[quadro:resultados_tarefas]{Quadro 6}, que os traz em português e no formato dos demais quadros do trabalho.
 
 \clearpage
 
@@ -851,7 +876,7 @@ O sistema de mensageria (Figura~C5) permite o contato privado entre os membros d
 
 Este apêndice apresenta a rastreabilidade entre as necessidades identificadas no Capítulo~3, os requisitos funcionais centrais do Capítulo~4 e as funcionalidades correspondentes no aplicativo.
 
-O Quadro~D1 também registra a verificação funcional manual relatada pelo autor. As verificações foram realizadas sem roteiro formal previamente documentado; por isso, a matriz não as apresenta como casos de teste padronizados nem como validação independente. O procedimento e suas limitações são descritos no Capítulo~8.
+O Quadro~D1 também registra a verificação funcional manual relatada pelo autor. Essas verificações, assim como o teste inicial com cinco pessoas próximas (Seção~8.1), seguiram apenas um roteiro simples, sem casos de teste padronizados; por isso, a matriz não as apresenta como casos de teste padronizados nem como validação independente. O procedimento e suas limitações são descritos no Capítulo~8.
 
 \vspace{0.3cm}
 {
@@ -859,7 +884,7 @@ O Quadro~D1 também registra a verificação funcional manual relatada pelo auto
 \small
 \renewcommand{\arraystretch}{1.18}
 \setlength{\tabcolsep}{2.5pt}
-\begin{longtable}{|>{\raggedright\arraybackslash}p{4.1cm}|>{\centering\arraybackslash}p{1.8cm}|>{\raggedright\arraybackslash}p{5.4cm}|>{\raggedright\arraybackslash}p{2.7cm}|}
+\begin{longtable}{|>{\raggedright\arraybackslash}m{4.1cm}|>{\centering\arraybackslash}m{1.8cm}|>{\raggedright\arraybackslash}m{5.4cm}|>{\raggedright\arraybackslash}m{2.7cm}|}
 \hline
 \multicolumn{4}{|c|}{Quadro D1 -- Matriz de Rastreabilidade do Sistema WeFIND} \\
 \multicolumn{4}{|c|}{(Necessidades $\rightarrow$ Requisitos $\rightarrow$ Funcionalidades $\rightarrow$ Verificação)} \\ \hline
@@ -894,7 +919,7 @@ Relatos incorretos ou desatualizados precisam ser consultáveis e corrigíveis p
 A comunidade precisa poder sinalizar conteúdo suspeito para análise. & RF13 & Envio de denúncia vinculada à publicação ou ao conteúdo reportado. & Fluxo principal verificado manualmente; sem erro observado. \\ \hline
 Denúncias exigem análise e ação administrativa para apoiar a integridade das informações. & RF14 & Consulta de denúncias e moderação do conteúdo pelo administrador. & Fluxo principal verificado manualmente; sem erro observado. \\ \hline
 31 dos 48 respondentes (64,6\%) deram nota 4 ou 5 ao cartaz com código QR; 17 (35,4\%) deram nota 3. & RF15 & Geração de cartaz digital com informações da publicação e código QR para exportação ou compartilhamento. & Incluído na tarefa 5 da avaliação com participantes (Seção 8.4): concluída pelos 10 participantes. \\ \hline
-Publicações sem atualização podem permanecer visíveis após o fim da busca. & RF16 & Vigência de 30 dias, aviso três dias antes do vencimento, ocultação após expirar, renovação durante 30 dias de carência e remoção definitiva, após esse prazo, por uma rotina diária executada no servidor. & Verificação individual não registrada. \\ \hline
+Publicações sem atualização podem permanecer visíveis após o fim da busca. & RF16 & Vigência de 30 dias, aviso três dias antes do vencimento, ocultação após expirar, renovação durante 30 dias de carência e remoção definitiva, após esse prazo, por uma rotina diária executada no servidor. & Verificado manualmente, com as datas alteradas no banco para simular o vencimento; sem erro observado. \\ \hline
 A comparação entre anúncios perdidos e encontrados pode apoiar a identificação de possíveis correspondências. & RF17 & Comparação automática de publicações por espécie, características físicas e distância, com apresentação de sugestões de correspondência e confirmação final pelos usuários. & Teste com 20 pares fictícios (Seção 8.3): 8 de 10 pares do mesmo animal sugeridos e 6 de 10 pares diferentes sugeridos por engano. \\ \hline
 Todos os 48 respondentes pediriam prova de tutela antes da devolução: 32 sempre e 16 se desconfiassem da pessoa. & RF18 & Solicitação de devolução com relato e fotos, análise pelo autor da publicação, aprovação ou recusa e encontro de devolução em local público combinado pelo chat, com confirmação, remarcação ou cancelamento e notificação a cada etapa. & Fluxo principal verificado manualmente; sem erro observado. \\ \hline
 Observação do autor em grupos do \textit{Facebook}: quem anuncia ter encontrado um animal recebe julgamentos nos comentários (sem estudo formal). & RF04 & Opção de publicar o relato de animal encontrado anonimamente, com ``Relato anônimo da comunidade'' no lugar do nome e da foto do autor. & Fluxo principal verificado manualmente; sem erro observado. \\ \hline
@@ -920,7 +945,7 @@ Este apêndice registra os dados necessários para identificar o pacote analisad
 \centering
 \phantomsection\hypertarget{quadro:mobsf_pacote}{}\label{quadro:mobsf_pacote}
 \small
-\begin{tabular}{|>{\raggedright\arraybackslash}p{4.2cm}|>{\raggedright\arraybackslash}p{10.8cm}|}
+\begin{tabular}{|>{\raggedright\arraybackslash}m{4.2cm}|>{\raggedright\arraybackslash}m{10.8cm}|}
 \hline
 \multicolumn{2}{|c|}{Quadro E1 -- Identificação do pacote submetido à análise estática} \\ \hline
 Dado & Valor \\ \hline
@@ -1088,6 +1113,39 @@ A Figura~\ref{fig:tela_notificacoes_whatsapp} mostra avisos do WeFIND recebidos 
     \label{fig:tela_notificacoes_whatsapp}
     \includegraphics[width=0.5\textwidth]{imagens/04_telas_aplicativo/tela-notificacoes-whatsapp.png}
     \fonte{Autoria própria (2026)}
+\end{figure}
+
+\clearpage
+
+\section*{APÊNDICE H: DIAGRAMAS UML EM TAMANHO AMPLIADO}
+\phantomsection
+\label{apendice:diagramas-ampliados}
+\addcontentsline{toc}{section}{APÊNDICE H: DIAGRAMAS UML EM TAMANHO AMPLIADO}
+
+Este apêndice reproduz em tamanho ampliado os diagramas de casos de uso e de classes de domínio apresentados no Capítulo~4, para facilitar a leitura.
+
+\renewcommand{\thefigure}{H\arabic{figure}}
+\renewcommand{\theHfigure}{H\arabic{figure}}
+\setcounter{figure}{0}
+
+\begin{figure}[H]
+\begin{adjustwidth}{-1.5cm}{-1cm}
+    \centering
+    \caption{Diagrama de Casos de Uso Geral da Plataforma WeFIND (Ampliado)}
+    \label{fig:apendice_casos_de_uso}
+    \includegraphics[width=\linewidth, height=0.8\textheight, keepaspectratio]{imagens/02_modelagem/figura06_diagrama_casos_de_uso_v5.png}
+    \fonte{Autoria própria (2026)}
+\end{adjustwidth}
+\end{figure}
+
+\begin{figure}[p]
+\begin{adjustwidth}{-1.5cm}{-1cm}
+    \centering
+    \caption{Diagrama de Classes de Domínio do Sistema Proposto (Ampliado)}
+    \label{fig:apendice_classes}
+    \includegraphics[width=\linewidth, height=0.88\textheight, keepaspectratio]{imagens/02_modelagem/figura08_diagrama_classes_v10.png}
+    \fonte{Autoria própria (2026)}
+\end{adjustwidth}
 \end{figure}
 
 \clearpage

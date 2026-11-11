@@ -16,7 +16,9 @@ Para situar as partes e as integrações utilizadas na aplicação, a Figura~\re
     \fonte{Autoria própria (2026), com auxílio de ferramenta de inteligência artificial}
 \end{figure}
 
-A Figura~\ref{fig:arquitetura_wefind} apresenta três partes principais: o cliente móvel, os serviços de backend do Supabase e o provedor externo de mensageria. O aplicativo concentra a interface e os recursos do dispositivo. O Supabase oferece autenticação, banco de dados, armazenamento, atualização em tempo real e funções de borda. A Evolution API, hospedada no Render, realiza o envio de mensagens pelo WhatsApp. O aplicativo não se comunica diretamente com a Evolution API. As solicitações de envio passam pelas funções de borda, que guardam a credencial do serviço. Nos avisos do sistema, o aplicativo informa apenas o identificador do destinatário, e a própria função de borda consulta o número de WhatsApp e a autorização de envio no banco. Assim, o telefone de um usuário não é transmitido ao aparelho de quem dispara o aviso. Pelo mesmo motivo, as consultas do mural e dos detalhes da publicação não trazem o e-mail nem o telefone do autor. No fluxo do aplicativo, o WhatsApp só é solicitado na geração do cartaz, por uma função do banco que devolve o número apenas quando o autor autorizou exibi-lo ou quando o pedido é feito pelo próprio autor. Além disso, as permissões do banco impedem que um usuário consulte o e-mail, o telefone ou a localização salva de outro (Seção~6.2).
+A Figura~\ref{fig:arquitetura_wefind} apresenta três partes principais: o cliente móvel, os serviços de backend do Supabase e o provedor externo de mensageria. O aplicativo concentra a interface e os recursos do dispositivo. O Supabase oferece autenticação, banco de dados, armazenamento, atualização em tempo real e funções de borda. A Evolution API, hospedada no Render, realiza o envio de mensagens pelo WhatsApp.
+
+O aplicativo não se comunica diretamente com a Evolution API. As solicitações de envio passam pelas funções de borda, que guardam a credencial do serviço. Nos avisos do sistema, o aplicativo informa apenas o identificador do destinatário, e a própria função de borda consulta o número de WhatsApp e a autorização de envio no banco. Assim, o telefone de um usuário não é transmitido ao aparelho de quem dispara o aviso. Pelo mesmo motivo, as consultas do mural e dos detalhes da publicação não trazem o e-mail nem o telefone do autor. No fluxo do aplicativo, o WhatsApp só é solicitado na geração do cartaz, por uma função do banco que devolve o número apenas quando o autor autorizou exibi-lo ou quando o pedido é feito pelo próprio autor. Além disso, as permissões do banco impedem que um usuário consulte o e-mail, o telefone ou a localização salva de outro (Seção~6.2).
 
 A aplicação móvel foi desenvolvida com React Native, React e Expo. A Figura~\ref{fig:principais_tecnologias} destaca as principais tecnologias adotadas no projeto.
 
@@ -42,7 +44,7 @@ No Android, a visualização cartográfica utiliza o provedor Google Maps por me
 
 Os formulários também validam campos obrigatórios, verificam a sintaxe de endereços de e-mail e formatam números telefônicos antes do envio. Essas verificações no cliente complementam os controles aplicados nos serviços de backend.
 
-Para apoiar o desenvolvimento, utilizaram-se Node.js, npm e Visual Studio Code na implementação, Git e GitHub no controle de versões, Trello na organização das tarefas com Kanban, Astah UML na modelagem e Figma na prototipação. O GitHub Copilot foi utilizado como ferramenta auxiliar na sugestão de código durante a implementação do aplicativo. O ChatGPT foi utilizado como apoio exploratório para identificar possíveis pesquisas relacionadas ao tema, cujas fontes foram posteriormente verificadas pelo autor, e para explorar ideias para a identidade visual, conforme descrito no Capítulo~7. As sugestões foram avaliadas pelo autor, a quem couberam as decisões finais e a validação dos resultados (OpenAI, 2026; GitHub, 2026). A Figura~\ref{fig:ferramentas_auxiliares} reúne parte desses recursos.
+Para apoiar o desenvolvimento, utilizaram-se Node.js, npm e Visual Studio Code na implementação, Git e GitHub no controle de versões, Trello na organização das tarefas com Kanban, Astah UML na modelagem e Figma na prototipação. Essas ferramentas estão reunidas na Figura~\ref{fig:ferramentas_auxiliares}, que também inclui o ChatGPT. Além dele, foram utilizados o GitHub Copilot e o Claude, também ferramentas de inteligência artificial generativa; o uso dessas três ferramentas e a forma como seus resultados foram validados estão descritos na Seção~\ref{sec:uso_ia}.
 
 \begin{figure}[H]
     \centering
@@ -62,7 +64,7 @@ Para este projeto, o PostgreSQL foi selecionado por oferecer um modelo relaciona
 
 O Supabase também foi preferido a implementar e operar, no escopo do projeto, serviços próprios para autenticação, persistência e armazenamento. Essa decisão reduz a quantidade de infraestrutura que precisa ser administrada diretamente no projeto, mas não elimina a dependência das configurações e da disponibilidade do provedor.
 
-As políticas de segurança em nível de linha (RLS) são configuradas no banco, com regras específicas para cada tabela. No esquema consultado, a leitura anônima de dados de perfis, publicações e avistamentos foi restringida. As regras de avistamentos e conversas também limitam o acesso conforme autenticação e participação. Visitantes sem conta consultam o mural por meio de uma função do banco que devolve apenas campos públicos e coordenadas arredondadas para duas casas decimais (cerca de 1~km). Os perfis são protegidos por permissões por coluna: outras contas leem apenas campos públicos, como nome, foto e cidade, enquanto e-mail, telefone e localização salva ficam acessíveis somente ao próprio usuário, por uma função do banco, e ao administrador. Os avisos de proximidade também são calculados no servidor, por uma função de borda, sem que a localização dos demais usuários chegue ao aparelho de quem publica. Para usuários autenticados, as publicações ainda são lidas com as coordenadas do ponto marcado, que a interface arredonda antes de exibir.
+As políticas de segurança em nível de linha (RLS) são configuradas no banco, com regras específicas para cada tabela. No esquema consultado, a leitura anônima de dados de perfis, publicações e avistamentos foi restringida. As regras de avistamentos e conversas também limitam o acesso conforme autenticação e participação. Visitantes sem conta consultam o mural por meio de uma função do banco que devolve apenas campos públicos e coordenadas arredondadas para duas casas decimais (cerca de 1~km). Os perfis são protegidos por permissões por coluna: outras contas leem apenas campos públicos, como nome, foto e cidade, enquanto e-mail, telefone e localização salva ficam acessíveis somente ao próprio usuário, por uma função do banco, e ao administrador. Os avisos de proximidade também são calculados no servidor, por uma função de borda, sem que a localização dos demais usuários chegue ao aparelho de quem publica. Para visitantes sem conta, as publicações são entregues por uma função do banco que omite a rua e devolve as coordenadas já arredondadas, com precisão de cerca de 1~km. Para usuários autenticados, essa redução de precisão ainda é feita pela interface, que arredonda as coordenadas do ponto marcado antes de exibi-las; o número da casa, porém, não é armazenado em nenhum caso (Seção~\ref{sec:privacidade}).
 
 As funções de borda concentram operações que usam credenciais de provedores externos. A chave da Evolution API é mantida como variável de ambiente no servidor, fora do aplicativo móvel. A função de mensageria exige uma sessão autenticada para receber solicitações de envio. Quando a solicitação traz um número informado pelo aplicativo, o que ocorre apenas na confirmação de troca de WhatsApp, a função aceita somente um código de seis dígitos e monta o texto no servidor, de modo que não pode ser usada para enviar mensagens livres a qualquer número.
 
@@ -102,12 +104,12 @@ Após o período de carência, a publicação é removida permanentemente pela f
 
 O WeFIND compara publicações não resolvidas de animais perdidos e encontrados para sugerir possíveis correspondências. Antes de calcular a pontuação, a rotina descarta pares com espécies incompatíveis, sexo informado como oposto ou porte classificado nos extremos pequeno e grande/gigante. Para os demais pares, soma bônus e penalidades definidos para atributos do animal e proximidade geográfica. Quando há coordenadas, a distância é calculada pela fórmula de Haversine (Sinnott, 1984). O resultado é um índice heurístico entre 0 e 100, limitado nessa faixa e arredondado. Não representa uma probabilidade estatística de reencontro. O \hyperlink{quadro:matching}{Quadro~4} resume as regras implementadas.
 
-\vspace{0.3cm}
+\newpage
 {
 \phantomsection\hypertarget{quadro:matching}{}
 \small
 \renewcommand{\arraystretch}{1.12}
-\begin{longtable}{|>{\raggedright\arraybackslash}p{3.3cm}|>{\raggedright\arraybackslash}p{8.4cm}|>{\centering\arraybackslash}p{2.5cm}|}
+\begin{longtable}{|>{\raggedright\arraybackslash}m{3.3cm}|>{\raggedright\arraybackslash}m{8.4cm}|>{\centering\arraybackslash}m{2.5cm}|}
 \hline
 \multicolumn{3}{|c|}{Quadro 4 -- Critérios e Pesos do Algoritmo de Correspondência do WeFIND} \\ \hline
 \label{quadro:matching}
@@ -127,34 +129,35 @@ Critério Avaliado & Condição Lógica e Regra de Negócio & Pontuação \\ \hl
 \multicolumn{3}{|c|}{Fonte: Autoria própria (2026)} \\ \hline
 \endlastfoot
 
-Espécie & Compatível e informada nos dois anúncios. & +20 pontos \\ \cline{2-3}
-& Uma das espécies ausente ou genérica. & +10 pontos \\ \cline{2-3}
-& Espécies incompatíveis. & Par descartado \\ \hline
-Sexo & Mesmo sexo identificado nos dois registros. & +10 pontos \\ \cline{2-3}
-& Sexo ausente ou não conclusivo em pelo menos um registro. & +3 pontos \\ \cline{2-3}
-& Sexos opostos informados. & Par descartado \\ \hline
-Porte & Mesmo porte nos dois anúncios. & +15 pontos \\ \cline{2-3}
-& Portes diferentes sem incompatibilidade extrema. & +6 pontos \\ \cline{2-3}
-& Porte ausente em um dos registros. & +5 pontos \\ \cline{2-3}
-& Porte pequeno/mini comparado a grande/gigante. & Par descartado \\ \hline
-Raça & Mesmo texto de raça após normalização. & +25 pontos \\ \cline{2-3}
-& Um texto de raça contém o outro após normalização. & +18 pontos \\ \cline{2-3}
-& Ambos classificados como SRD, mestiços ou sem raça informada. & +8 pontos \\ \cline{2-3}
-& Duas raças informadas e diferentes. & -20 pontos \\ \cline{2-3}
-& Um registro classificado como SRD e o outro com raça informada. & +4 pontos \\ \hline
-Cor da pelagem & Duas ou mais palavras-chave de cor em comum. & +20 pontos \\ \cline{2-3}
-& Uma palavra-chave de cor em comum. & +12 pontos \\ \cline{2-3}
-& Cores reconhecidas, sem palavra-chave em comum. & -25 pontos \\ \cline{2-3}
-& Cor ausente ou não reconhecida. & +4 pontos \\ \hline
-Idade & Mesma idade/faixa textual informada. & +5 pontos \\ \cline{2-3}
-& Um filhote comparado a um animal idoso/sênior. & -15 pontos \\ \cline{2-3}
-& Demais casos. & Sem pontuação adicional \\ \hline
-Distância com coordenadas & Até 1,2~km; até 3,5~km; até 8~km. & +15; +10; +5 pontos \\ \cline{2-3}
-& Acima de 8~km até 20~km. & +2 pontos \\ \cline{2-3}
-& Acima de 20~km. & -15 pontos \\ \hline
-Localização sem GPS & Mesma cidade e mesmo bairro; mesma cidade, sem bairro coincidente. & +12; +5 pontos \\ \cline{2-3}
-& Cidades diferentes. & -20 pontos \\ \cline{2-3}
-& Sem coordenadas e sem cidade comparável. & Sem pontuação adicional \\ \hline
+\multirow{4}{=}{Espécie} & Compatível e informada nos dois anúncios. & +20 pontos \\* \cline{2-3}\noalign{\nobreak}
+ & Uma das espécies ausente ou genérica. & +10 pontos \\* \cline{2-3}\noalign{\nobreak}
+ & Espécies incompatíveis. & Par descartado \\ \hline
+\multirow{5}{=}{Sexo} & Mesmo sexo identificado nos dois registros. & +10 pontos \\* \cline{2-3}\noalign{\nobreak}
+ & Sexo ausente ou não conclusivo em pelo menos um registro. & +3 pontos \\* \cline{2-3}\noalign{\nobreak}
+ & Sexos opostos informados. & Par descartado \\ \hline
+\multirow{6}{=}{Porte} & Mesmo porte nos dois anúncios. & +15 pontos \\* \cline{2-3}\noalign{\nobreak}
+ & Portes diferentes sem incompatibilidade extrema. & +6 pontos \\* \cline{2-3}\noalign{\nobreak}
+ & Porte ausente em um dos registros. & +5 pontos \\* \cline{2-3}\noalign{\nobreak}
+ & Porte pequeno/mini comparado a grande/gigante. & Par descartado \\ \hline
+\multirow{8}{=}{Raça} & Mesmo texto de raça após normalização. & +25 pontos \\* \cline{2-3}\noalign{\nobreak}
+ & Um texto de raça contém o outro após normalização. & +18 pontos \\* \cline{2-3}\noalign{\nobreak}
+ & Ambos classificados como SRD, mestiços ou sem raça informada. & +8 pontos \\* \cline{2-3}\noalign{\nobreak}
+ & Duas raças informadas e diferentes. & -20 pontos \\* \cline{2-3}\noalign{\nobreak}
+ & Um registro classificado como SRD e o outro com raça informada. & +4 pontos \\ \hline
+\multirow{4}{=}{Cor da pelagem} & Duas ou mais palavras-chave de cor em comum. & +20 pontos \\* \cline{2-3}\noalign{\nobreak}
+ & Uma palavra-chave de cor em comum. & +12 pontos \\* \cline{2-3}\noalign{\nobreak}
+ & Cores reconhecidas, sem palavra-chave em comum. & -25 pontos \\* \cline{2-3}\noalign{\nobreak}
+ & Cor ausente ou não reconhecida. & +4 pontos \\ \hline
+\multirow{5}{=}{Idade} & Mesma idade/faixa textual informada. & +5 pontos \\* \cline{2-3}\noalign{\nobreak}
+ & Um filhote comparado a um animal idoso/sênior. & -15 pontos \\* \cline{2-3}\noalign{\nobreak}
+ & Demais casos. & Sem pontuação adicional \\ \hline
+\pagebreak
+\multirow{4}{=}{Distância com coordenadas} & Até 1,2~km; até 3,5~km; até 8~km. & +15; +10; +5 pontos \\* \cline{2-3}\noalign{\nobreak}
+ & Acima de 8~km até 20~km. & +2 pontos \\* \cline{2-3}\noalign{\nobreak}
+ & Acima de 20~km. & -15 pontos \\ \hline
+\multirow{6}{=}{Localização sem GPS} & Mesma cidade e mesmo bairro; mesma cidade, sem bairro coincidente. & +12; +5 pontos \\* \cline{2-3}\noalign{\nobreak}
+ & Cidades diferentes. & -20 pontos \\* \cline{2-3}\noalign{\nobreak}
+ & Sem coordenadas e sem cidade comparável. & Sem pontuação adicional \\ \hline
 \end{longtable}
 }
 

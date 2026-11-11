@@ -114,7 +114,7 @@ Para comparar as quatro plataformas, o Quadro~1 reúne os recursos observados na
 \footnotesize
 \renewcommand{\arraystretch}{1.2}
 \setlength{\tabcolsep}{3.5pt}
-\begin{tabular}{|>{\raggedright\arraybackslash}p{6.0cm}|>{\centering\arraybackslash}p{2.0cm}|>{\centering\arraybackslash}p{2.0cm}|>{\centering\arraybackslash}p{2.0cm}|>{\centering\arraybackslash}p{2.0cm}|}
+\begin{tabular}{|>{\raggedright\arraybackslash}m{6.0cm}|>{\centering\arraybackslash}m{2.0cm}|>{\centering\arraybackslash}m{2.0cm}|>{\centering\arraybackslash}m{2.0cm}|>{\centering\arraybackslash}m{2.0cm}|}
 \hline
 \multicolumn{5}{|c|}{Quadro 1 -- Análise Comparativa de Funcionalidades entre Sistemas Similares} \\ \hline
 Funcionalidade & Viu Meu Pet & PawBoost & AlertPet & Facebook \\ \hline
@@ -153,7 +153,7 @@ O desenvolvimento seguiu um ciclo de vida iterativo e incremental (Valente, 2023
 \subsubsection{Abordagem Ágil e Ciclo de Vida Incremental}
 
 No modelo incremental, o sistema não é produzido de uma só vez. O projeto é dividido em pequenas entregas, chamadas de incrementos funcionais, e cada uma é planejada, desenvolvida e testada no dispositivo móvel antes do início da seguinte.
-A Figura~\ref{fig:ciclo_incremental_wefind} ilustra o modelo incremental de forma geral. Cada entrega percorre etapas de desenvolvimento e acrescenta funcionalidades ao produto. No WeFIND, a evolução ocorreu por meio dos seis incrementos funcionais descritos a seguir.
+A Figura~\ref{fig:ciclo_incremental_wefind} apresenta o modelo incremental de forma geral. Cada entrega percorre etapas de desenvolvimento e acrescenta funcionalidades ao produto. No WeFIND, a evolução ocorreu por meio dos seis incrementos funcionais descritos a seguir.
 
 \begin{figure}[H]
     \centering
@@ -203,8 +203,15 @@ A primeira etapa correspondeu à engenharia de requisitos. As respostas da pesqu
 
 A segunda etapa envolveu a modelagem e o projeto de interface, compreendendo a construção dos diagramas conceituais da UML no software Astah UML (Astah, 2026), o planejamento estrutural do banco de dados relacional e a elaboração iterativa do protótipo visual e de interação no Figma (Figma, 2026), apresentados nos Capítulos 4, 6 e 7.
 
-A terceira etapa consistiu na implementação e codificação modular do aplicativo móvel, em que as telas, regras de negócio e serviços de sincronização em nuvem foram programados e integrados com apoio do controle de versões no Git e GitHub (Capítulo 6). Durante essa etapa, o GitHub Copilot, integrado ao Visual Studio Code, foi utilizado como ferramenta auxiliar para sugerir código a partir das funcionalidades planejadas. Em cada incremento, o autor analisou as sugestões, integrou as alterações consideradas adequadas e testou o aplicativo no dispositivo móvel. A implementação de cada funcionalidade foi considerada concluída após a verificação de seu comportamento esperado, antes do avanço para a seguinte.
+A terceira etapa consistiu na implementação e codificação modular do aplicativo móvel, em que as telas, regras de negócio e serviços de sincronização em nuvem foram programados e integrados com apoio do controle de versões no Git e GitHub (Capítulo 6). Durante essa etapa, foram utilizadas ferramentas de inteligência artificial generativa para apoiar a escrita do código, conforme descrito na Seção~\ref{sec:uso_ia}. Em cada incremento, o autor analisou as alterações propostas, integrou as consideradas adequadas e testou o aplicativo no dispositivo móvel. A implementação de cada funcionalidade foi considerada concluída após a verificação de seu comportamento esperado, antes do avanço para a seguinte.
 
 Por fim, a quarta etapa compreendeu a avaliação de usabilidade com participantes voluntários, que realizaram cinco tarefas em um protótipo navegável do WeFIND montado no Quant UX e, em seguida, responderam a um questionário com as dez afirmações da SUS e perguntas abertas. Os procedimentos, os resultados e as limitações dessa avaliação são apresentados no Capítulo 8.
+
+\subsubsection{Uso de Ferramentas de Inteligência Artificial}
+\label{sec:uso_ia}
+
+O desenvolvimento contou com ferramentas de inteligência artificial generativa em diferentes momentos. No início da implementação, utilizou-se o GitHub Copilot, integrado ao Visual Studio Code, para sugerir trechos de código (GitHub, 2026). Em seguida, o autor passou a utilizar o Claude, assistente de inteligência artificial da Anthropic (Anthropic, 2026), que se mostrou mais adequado às necessidades do projeto. A partir das funcionalidades planejadas e dos requisitos especificados, o Claude foi empregado para gerar e modificar o código das telas, dos serviços e das migrações do banco de dados, além de investigar erros e propor correções. A ferramenta também apoiou a revisão do texto deste trabalho, na reorganização de trechos e na verificação da coerência entre os capítulos. O ChatGPT foi utilizado de forma pontual, como apoio exploratório para localizar pesquisas relacionadas ao tema e para explorar ideias para a identidade visual (OpenAI, 2026).
+
+O uso dessas ferramentas não substituiu as decisões do autor. As definições sobre o problema, os requisitos, a modelagem e as escolhas de projeto couberam ao autor, que analisou cada alteração proposta antes de incorporá-la ao aplicativo ou ao texto. O código gerado foi validado pela execução no dispositivo móvel ao final de cada incremento, pela verificação funcional dos fluxos, pela análise estática do APK com o MobSF, pela inspeção das permissões do banco de dados e pelo teste do mecanismo de correspondência, descritos no Capítulo~8. As fontes indicadas pelas ferramentas foram consultadas e verificadas antes de serem citadas. Assim, a responsabilidade pelo conteúdo do trabalho e pelo funcionamento do aplicativo permanece com o autor.
 
 A integração entre a pesquisa de campo, a análise de similares e as práticas de engenharia de software fundamentou a concepção e a implementação da aplicação móvel. O Capítulo 4 apresenta o levantamento detalhado de requisitos e os modelos conceituais do sistema.

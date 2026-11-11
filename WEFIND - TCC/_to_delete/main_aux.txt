@@ -1,0 +1,254 @@
+\relax 
+\providecommand\babel@aux[2]{}
+\@nameuse{bbl@beforestart}
+\catcode `"\active 
+\providecommand\hyper@newdestlabel[2]{}
+\providecommand\HyField@AuxAddToFields[1]{}
+\providecommand\HyField@AuxAddToCoFields[2]{}
+\babel@aux{brazilian}{}
+\gdef \LT@i {\LT@entry 
+    {1}{111.58464pt}\LT@entry 
+    {1}{339.20668pt}}
+\@writefile{toc}{\thispagestyle {empty}}
+\@writefile{toc}{\contentsline {section}{\numberline {1}INTRODUÇÃO}{14}{section.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {2}A BUSCA POR ANIMAIS PERDIDOS E A COLABORAÇÃO COMUNITÁRIA}{16}{section.2}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {1}{\ignorespaces Percentual acumulado de gatos perdidos encontrados vivos ao longo do tempo}}{16}{figure.caption.1}\protected@file@percent }
+\providecommand*\caption@xref[2]{\@setref\relax\@undefined{#1}}
+\newlabel{fig:curva_recuperacao_tempo}{{1}{16}{Percentual acumulado de gatos perdidos encontrados vivos ao longo do tempo}{figure.caption.1}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {3}METODOLOGIA}{19}{section.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.1}Classificação da Pesquisa}{19}{subsection.3.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.2}Pesquisa de Campo}{20}{subsection.3.2}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {2}{\ignorespaces Formas de identificação utilizadas nos animais dos participantes}}{21}{figure.caption.2}\protected@file@percent }
+\newlabel{fig:pesquisa_identificacao}{{2}{21}{Formas de identificação utilizadas nos animais dos participantes}{figure.caption.2}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {3}{\ignorespaces Experiência dos participantes com o desaparecimento de um animal próprio}}{22}{figure.caption.3}\protected@file@percent }
+\newlabel{fig:pesquisa_animais_perdidos}{{3}{22}{Experiência dos participantes com o desaparecimento de um animal próprio}{figure.caption.3}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {4}{\ignorespaces Tempo até o reencontro do animal perdido}}{23}{figure.caption.4}\protected@file@percent }
+\newlabel{fig:pesquisa_tempo_reencontro}{{4}{23}{Tempo até o reencontro do animal perdido}{figure.caption.4}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {5}{\ignorespaces Formas de busca e resultado para animais perdidos}}{24}{figure.caption.5}\protected@file@percent }
+\newlabel{fig:pesquisa_meio_reencontro}{{5}{24}{Formas de busca e resultado para animais perdidos}{figure.caption.5}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {6}{\ignorespaces Necessidades relatadas nas primeiras horas após o desaparecimento de um animal}}{25}{figure.caption.6}\protected@file@percent }
+\newlabel{fig:pesquisa_necessidades_iniciais}{{6}{25}{Necessidades relatadas nas primeiras horas após o desaparecimento de um animal}{figure.caption.6}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {7}{\ignorespaces Experiência dos participantes ao encontrar ou acolher um animal}}{26}{figure.caption.7}\protected@file@percent }
+\newlabel{fig:pesquisa_animais_encontrados}{{7}{26}{Experiência dos participantes ao encontrar ou acolher um animal}{figure.caption.7}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {8}{\ignorespaces Canais usados para divulgar animais perdidos}}{27}{figure.caption.8}\protected@file@percent }
+\newlabel{fig:pesquisa_canais_divulgacao}{{8}{27}{Canais usados para divulgar animais perdidos}{figure.caption.8}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {9}{\ignorespaces Dificuldades percebidas nos canais de divulgação de animais perdidos}}{28}{figure.caption.9}\protected@file@percent }
+\newlabel{fig:pesquisa_dificuldades}{{9}{28}{Dificuldades percebidas nos canais de divulgação de animais perdidos}{figure.caption.9}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {10}{\ignorespaces Utilidade percebida da visualização de animais em mapa}}{29}{figure.caption.10}\protected@file@percent }
+\newlabel{fig:pesquisa_utilidade_mapa}{{10}{29}{Utilidade percebida da visualização de animais em mapa}{figure.caption.10}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {11}{\ignorespaces Prioridade de visualização dos casos mais próximos}}{30}{figure.caption.11}\protected@file@percent }
+\newlabel{fig:pesquisa_prioridade_proximidade}{{11}{30}{Prioridade de visualização dos casos mais próximos}{figure.caption.11}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {12}{\ignorespaces Incômodo com a exposição pública do telefone pessoal}}{32}{figure.caption.12}\protected@file@percent }
+\newlabel{fig:pesquisa_privacidade_telefone}{{12}{32}{Incômodo com a exposição pública do telefone pessoal}{figure.caption.12}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {13}{\ignorespaces Preferência de exposição do local onde um animal foi acolhido}}{33}{figure.caption.13}\protected@file@percent }
+\newlabel{fig:pesquisa_privacidade_local}{{13}{33}{Preferência de exposição do local onde um animal foi acolhido}{figure.caption.13}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.3}Análise Comparativa de Sistemas Similares}{35}{subsection.3.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {3.3.1}Viu Meu Pet}{35}{subsubsection.3.3.1}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {14}{\ignorespaces Interface da plataforma Viu Meu Pet}}{36}{figure.caption.14}\protected@file@percent }
+\newlabel{fig:viumeupet}{{14}{36}{Interface da plataforma Viu Meu Pet}{figure.caption.14}{}}
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {3.3.2}PawBoost}{36}{subsubsection.3.3.2}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {15}{\ignorespaces Interface da plataforma PawBoost}}{37}{figure.caption.15}\protected@file@percent }
+\newlabel{fig:pawboost}{{15}{37}{Interface da plataforma PawBoost}{figure.caption.15}{}}
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {3.3.3}AlertPet}{37}{subsubsection.3.3.3}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {16}{\ignorespaces Interface da plataforma AlertPet}}{38}{figure.caption.16}\protected@file@percent }
+\newlabel{fig:alertpet}{{16}{38}{Interface da plataforma AlertPet}{figure.caption.16}{}}
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {3.3.4}Facebook}{38}{subsubsection.3.3.4}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {17}{\ignorespaces Página do grupo SOS Animais no Facebook}}{39}{figure.caption.17}\protected@file@percent }
+\newlabel{fig:facebook}{{17}{39}{Página do grupo SOS Animais no Facebook}{figure.caption.17}{}}
+\newlabel{quadro:similares}{{\caption@xref {quadro:similares}{ on input line 113}}{40}{Facebook}{section*.19}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.4}Processo de Desenvolvimento de Software}{41}{subsection.3.4}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {3.4.1}Abordagem Ágil e Ciclo de Vida Incremental}{41}{subsubsection.3.4.1}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {18}{\ignorespaces Representação do modelo incremental de desenvolvimento de software}}{41}{figure.caption.20}\protected@file@percent }
+\newlabel{fig:ciclo_incremental_wefind}{{18}{41}{Representação do modelo incremental de desenvolvimento de software}{figure.caption.20}{}}
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {3.4.2}Gestão de Tarefas com Kanban}{42}{subsubsection.3.4.2}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {19}{\ignorespaces Organização das atividades do projeto no quadro Trello}}{43}{figure.caption.21}\protected@file@percent }
+\newlabel{fig:quadro_kanban_trello}{{19}{43}{Organização das atividades do projeto no quadro Trello}{figure.caption.21}{}}
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {3.4.3}Etapas do Processo de Desenvolvimento}{43}{subsubsection.3.4.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {4}ANÁLISE E MODELAGEM DO SISTEMA WeFIND}{45}{section.4}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.1}Levantamento de Requisitos}{45}{subsection.4.1}\protected@file@percent }
+\gdef \LT@ii {\LT@entry 
+    {1}{49.78865pt}\LT@entry 
+    {1}{131.90147pt}\LT@entry 
+    {1}{262.78433pt}}
+\@writefile{lof}{\contentsline {figure}{\numberline {20}{\ignorespaces Avaliação da utilidade dos recursos do aplicativo (48 respostas)}}{46}{figure.caption.22}\protected@file@percent }
+\newlabel{fig:pesquisa_prioridade_recursos}{{20}{46}{Avaliação da utilidade dos recursos do aplicativo (48 respostas)}{figure.caption.22}{}}
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {4.1.1}Requisitos Funcionais}{46}{subsubsection.4.1.1}\protected@file@percent }
+\newlabel{quadro:funcionais}{{4.1.1}{46}{Requisitos Funcionais}{section*.23}{}}
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {4.1.2}Requisitos Não Funcionais}{50}{subsubsection.4.1.2}\protected@file@percent }
+\gdef \LT@iii {\LT@entry 
+    {1}{52.63367pt}\LT@entry 
+    {1}{120.52054pt}\LT@entry 
+    {1}{274.16525pt}}
+\newlabel{quadro:nao_funcionais}{{4.1.2}{51}{Requisitos Não Funcionais}{section*.24}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.2}Modelagem UML}{51}{subsection.4.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {4.2.1}Diagrama de Casos de Uso}{52}{subsubsection.4.2.1}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {21}{\ignorespaces Diagrama de Casos de Uso Geral da Plataforma WeFIND}}{53}{figure.caption.25}\protected@file@percent }
+\newlabel{fig:diagrama_casos_de_uso}{{21}{53}{Diagrama de Casos de Uso Geral da Plataforma WeFIND}{figure.caption.25}{}}
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {4.2.2}Diagrama de Classes de Domínio}{54}{subsubsection.4.2.2}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {22}{\ignorespaces Diagrama de Classes de Domínio do Sistema Proposto}}{55}{figure.caption.26}\protected@file@percent }
+\newlabel{fig:diagrama_classes}{{22}{55}{Diagrama de Classes de Domínio do Sistema Proposto}{figure.caption.26}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {5}SOLUÇÃO DESENVOLVIDA -- WeFIND}{57}{section.5}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.1}Escolha da Plataforma Móvel}{57}{subsection.5.1}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {23}{\ignorespaces Intenção dos participantes de instalar um aplicativo gratuito com os recursos do WeFIND (48 respostas)}}{58}{figure.caption.27}\protected@file@percent }
+\newlabel{fig:pesquisa_instalacao_aplicativo}{{23}{58}{Intenção dos participantes de instalar um aplicativo gratuito com os recursos do WeFIND (48 respostas)}{figure.caption.27}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.2}Busca por Proximidade, Avistamentos e Rotas}{59}{subsection.5.2}\protected@file@percent }
+\newlabel{sec:busca_proximidade}{{5.2}{59}{Busca por Proximidade, Avistamentos e Rotas}{subsection.5.2}{}}
+\newlabel{sec:avistamentos}{{5.2}{59}{Busca por Proximidade, Avistamentos e Rotas}{subsection.5.2}{}}
+\newlabel{sec:rota}{{5.2}{59}{Busca por Proximidade, Avistamentos e Rotas}{subsection.5.2}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.3}Correspondência entre Publicações}{60}{subsection.5.3}\protected@file@percent }
+\newlabel{sec:correspondencia}{{5.3}{60}{Correspondência entre Publicações}{subsection.5.3}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.4}Categorias, Estados e Adoção}{61}{subsection.5.4}\protected@file@percent }
+\newlabel{sec:categorias}{{5.4}{61}{Categorias, Estados e Adoção}{subsection.5.4}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.5}Proteção e Confiança nas Interações}{62}{subsection.5.5}\protected@file@percent }
+\newlabel{sec:tutela}{{5.5}{62}{Proteção e Confiança nas Interações}{subsection.5.5}{}}
+\newlabel{sec:privacidade}{{5.5}{62}{Proteção e Confiança nas Interações}{subsection.5.5}{}}
+\newlabel{sec:classificacao}{{5.5}{62}{Proteção e Confiança nas Interações}{subsection.5.5}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.6}Meus Pets e Carteirinha Digital}{64}{subsection.5.6}\protected@file@percent }
+\newlabel{sec:meus_pets}{{5.6}{64}{Meus Pets e Carteirinha Digital}{subsection.5.6}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {6}ARQUITETURA DE SOFTWARE E TECNOLOGIAS}{66}{section.6}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.1}Arquitetura e Tecnologias do Aplicativo}{66}{subsection.6.1}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {24}{\ignorespaces Arquitetura da plataforma WeFIND}}{66}{figure.caption.28}\protected@file@percent }
+\newlabel{fig:arquitetura_wefind}{{24}{66}{Arquitetura da plataforma WeFIND}{figure.caption.28}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {25}{\ignorespaces Principais tecnologias que compõem a plataforma WeFIND}}{67}{figure.caption.29}\protected@file@percent }
+\newlabel{fig:principais_tecnologias}{{25}{67}{Principais tecnologias que compõem a plataforma WeFIND}{figure.caption.29}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {26}{\ignorespaces Ferramentas auxiliares de apoio ao desenvolvimento do projeto}}{69}{figure.caption.30}\protected@file@percent }
+\newlabel{fig:ferramentas_auxiliares}{{26}{69}{Ferramentas auxiliares de apoio ao desenvolvimento do projeto}{figure.caption.30}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.2}Serviços em Nuvem, Segurança e Mensageria}{69}{subsection.6.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.3}Banco de Dados e Ciclo de Vida das Publicações}{70}{subsection.6.3}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {27}{\ignorespaces Modelo Lógico Relacional do Banco de Dados PostgreSQL}}{71}{figure.caption.31}\protected@file@percent }
+\newlabel{fig:modelo_logico_banco}{{27}{71}{Modelo Lógico Relacional do Banco de Dados PostgreSQL}{figure.caption.31}{}}
+\gdef \LT@iv {\LT@entry 
+    {1}{106.69417pt}\LT@entry 
+    {1}{251.40297pt}\LT@entry 
+    {1}{83.53188pt}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.4}Algoritmo Heurístico de Correspondência}{73}{subsection.6.4}\protected@file@percent }
+\newlabel{quadro:matching}{{4}{73}{Algoritmo Heurístico de Correspondência}{table.4}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {7}DESIGN DE INTERFACE}{76}{section.7}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {7.1}Identidade Visual}{76}{subsection.7.1}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {28}{\ignorespaces Logotipo Oficial e Ícone do Aplicativo WeFIND}}{77}{figure.caption.33}\protected@file@percent }
+\newlabel{fig:logotipo}{{28}{77}{Logotipo Oficial e Ícone do Aplicativo WeFIND}{figure.caption.33}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {7.2}Paleta de Cores}{78}{subsection.7.2}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {29}{\ignorespaces Paleta de Cores do WeFIND}}{78}{figure.caption.34}\protected@file@percent }
+\newlabel{fig:paleta_cores}{{29}{78}{Paleta de Cores do WeFIND}{figure.caption.34}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {7.3}Tipografia e Hierarquia Visual}{79}{subsection.7.3}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {30}{\ignorespaces Família tipográfica Roboto e hierarquia visual definidas para o WeFIND}}{79}{figure.caption.35}\protected@file@percent }
+\newlabel{fig:tipografia}{{30}{79}{Família tipográfica Roboto e hierarquia visual definidas para o WeFIND}{figure.caption.35}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {7.4}Principais Telas e Fluxos}{80}{subsection.7.4}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {31}{\ignorespaces Telas de Login e Apresentação do Aplicativo WeFIND}}{80}{figure.caption.36}\protected@file@percent }
+\newlabel{fig:telas_autenticacao}{{31}{80}{Telas de Login e Apresentação do Aplicativo WeFIND}{figure.caption.36}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {32}{\ignorespaces Consulta de Publicações no Modo Visitante}}{81}{figure.caption.37}\protected@file@percent }
+\newlabel{fig:modo_visitante}{{32}{81}{Consulta de Publicações no Modo Visitante}{figure.caption.37}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {33}{\ignorespaces Cadastro de Usuário, Verificação por WhatsApp e Recuperação de Conta}}{82}{figure.caption.38}\protected@file@percent }
+\newlabel{fig:tela_cadastro_recuperacao}{{33}{82}{Cadastro de Usuário, Verificação por WhatsApp e Recuperação de Conta}{figure.caption.38}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {34}{\ignorespaces Mapa Interativo, Marcadores e Rota até a Área da Pista}}{83}{figure.caption.39}\protected@file@percent }
+\newlabel{fig:tela_mapa}{{34}{83}{Mapa Interativo, Marcadores e Rota até a Área da Pista}{figure.caption.39}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {35}{\ignorespaces Registro de Avistamento, Pista do Animal, Histórico e Rota}}{84}{figure.caption.40}\protected@file@percent }
+\newlabel{fig:tela_rota_pistas}{{35}{84}{Registro de Avistamento, Pista do Animal, Histórico e Rota}{figure.caption.40}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {36}{\ignorespaces Formulários de Registro de Animal Perdido e Encontrado}}{85}{figure.caption.41}\protected@file@percent }
+\newlabel{fig:tela_registro_perdi_encontrei}{{36}{85}{Formulários de Registro de Animal Perdido e Encontrado}{figure.caption.41}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {37}{\ignorespaces Formulário de Cadastro de Animais para Adoção}}{86}{figure.caption.42}\protected@file@percent }
+\newlabel{fig:tela_registro_adocao}{{37}{86}{Formulário de Cadastro de Animais para Adoção}{figure.caption.42}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {38}{\ignorespaces Detalhes das Publicações Conforme a Situação do Animal}}{88}{figure.caption.43}\protected@file@percent }
+\newlabel{fig:tela_detalhes}{{38}{88}{Detalhes das Publicações Conforme a Situação do Animal}{figure.caption.43}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {39}{\ignorespaces Exibição do Local Conforme a Situação da Publicação}}{89}{figure.caption.44}\protected@file@percent }
+\newlabel{fig:tela_localizacao}{{39}{89}{Exibição do Local Conforme a Situação da Publicação}{figure.caption.44}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {40}{\ignorespaces Janela de Possível Correspondência entre Publicações}}{90}{figure.caption.45}\protected@file@percent }
+\newlabel{fig:tela_correspondencias}{{40}{90}{Janela de Possível Correspondência entre Publicações}{figure.caption.45}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {41}{\ignorespaces Cartaz de Divulgação em Diferentes Formatos e Mensagens Privadas}}{91}{figure.caption.46}\protected@file@percent }
+\newlabel{fig:tela_cartaz_mensagens}{{41}{91}{Cartaz de Divulgação em Diferentes Formatos e Mensagens Privadas}{figure.caption.46}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {42}{\ignorespaces Central de Notificações e Aviso de Possível Correspondência}}{92}{figure.caption.47}\protected@file@percent }
+\newlabel{fig:tela_notificacoes}{{42}{92}{Central de Notificações e Aviso de Possível Correspondência}{figure.caption.47}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {43}{\ignorespaces Ficha do Animal Encontrado e Formulário de Comprovação de Tutela}}{93}{figure.caption.48}\protected@file@percent }
+\newlabel{fig:tela_comprovacao_tutela}{{43}{93}{Ficha do Animal Encontrado e Formulário de Comprovação de Tutela}{figure.caption.48}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {44}{\ignorespaces Combinação do Encontro de Devolução pelo Chat}}{94}{figure.caption.49}\protected@file@percent }
+\newlabel{fig:tela_encontro_devolucao}{{44}{94}{Combinação do Encontro de Devolução pelo Chat}{figure.caption.49}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {45}{\ignorespaces Perfil do Usuário e Perfil Público do Membro}}{95}{figure.caption.50}\protected@file@percent }
+\newlabel{fig:tela_perfil}{{45}{95}{Perfil do Usuário e Perfil Público do Membro}{figure.caption.50}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {46}{\ignorespaces Edição do Perfil e Configurações}}{96}{figure.caption.51}\protected@file@percent }
+\newlabel{fig:tela_editar_perfil_config}{{46}{96}{Edição do Perfil e Configurações}{figure.caption.51}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {47}{\ignorespaces Meus Pets e Carteirinha Digital}}{97}{figure.caption.52}\protected@file@percent }
+\newlabel{fig:tela_meus_pets}{{47}{97}{Meus Pets e Carteirinha Digital}{figure.caption.52}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {8}TESTES E AVALIAÇÃO}{98}{section.8}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {8.1}Verificação Funcional Manual}{98}{subsection.8.1}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {48}{\ignorespaces Página de apresentação e disponibilização do aplicativo WeFIND}}{99}{figure.caption.53}\protected@file@percent }
+\newlabel{fig:landing_page_wefind}{{48}{99}{Página de apresentação e disponibilização do aplicativo WeFIND}{figure.caption.53}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {8.2}Análise Estática de Segurança do APK}{99}{subsection.8.2}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {49}{\ignorespaces Visão geral do relatório estático do WeFIND no MobSF}}{100}{figure.caption.54}\protected@file@percent }
+\newlabel{fig:mobsf_visao_geral}{{49}{100}{Visão geral do relatório estático do WeFIND no MobSF}{figure.caption.54}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {50}{\ignorespaces Alertas da análise do manifesto Android pelo MobSF}}{100}{figure.caption.55}\protected@file@percent }
+\newlabel{fig:mobsf_manifesto}{{50}{100}{Alertas da análise do manifesto Android pelo MobSF}{figure.caption.55}{}}
+\gdef \LT@v {\LT@entry 
+    {1}{38.40729pt}\LT@entry 
+    {1}{86.37732pt}\LT@entry 
+    {1}{217.25974pt}\LT@entry 
+    {1}{63.61504pt}}
+\@writefile{lof}{\contentsline {figure}{\numberline {51}{\ignorespaces Alertas identificados na análise estática de código pelo MobSF}}{101}{figure.caption.56}\protected@file@percent }
+\newlabel{fig:mobsf_codigo}{{51}{101}{Alertas identificados na análise estática de código pelo MobSF}{figure.caption.56}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {8.3}Teste do Mecanismo de Correspondência}{101}{subsection.8.3}\protected@file@percent }
+\newlabel{quadro:teste_correspondencia}{{5}{101}{Teste do Mecanismo de Correspondência}{section*.57}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {8.4}Avaliação de Usabilidade}{103}{subsection.8.4}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {8.4.1}Procedimentos da Avaliação}{104}{subsubsection.8.4.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {8.4.2}Resultados}{104}{subsubsection.8.4.2}\protected@file@percent }
+\newlabel{quadro:resultados_tarefas}{{\caption@xref {quadro:resultados_tarefas}{ on input line 140}}{105}{Resultados}{section*.59}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {52}{\ignorespaces Painel de resultados por tarefa do Quant UX}}{105}{figure.caption.60}\protected@file@percent }
+\newlabel{fig:quantux_tarefas}{{52}{105}{Painel de resultados por tarefa do Quant UX}{figure.caption.60}{}}
+\newlabel{quadro:escores_sus}{{\caption@xref {quadro:escores_sus}{ on input line 170}}{106}{Resultados}{section*.62}{}}
+\newlabel{quadro:medias_itens_sus}{{\caption@xref {quadro:medias_itens_sus}{ on input line 192}}{106}{Resultados}{section*.64}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {8.5}Limitações da Avaliação}{107}{subsection.8.5}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {9}CONSIDERAÇÕES FINAIS}{108}{section.9}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {9.1}Dificuldades Encontradas}{109}{subsection.9.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {9.2}Trabalhos Futuros}{109}{subsection.9.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{REFERÊNCIAS}{111}{section*.65}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{APÊNDICE A: ESPECIFICAÇÃO DOS CASOS DE USO}{116}{section*.66}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {53}{\ignorespaces Envio de Denúncia de uma Publicação}}{124}{figure.caption.73}\protected@file@percent }
+\newlabel{fig:denuncia_usuario}{{53}{124}{Envio de Denúncia de uma Publicação}{figure.caption.73}{}}
+\gdef \LT@vi {\LT@entry 
+    {5}{103.84871pt}\LT@entry 
+    {5}{348.1426pt}}
+\@writefile{toc}{\contentsline {section}{APÊNDICE B: RESULTADOS DA PESQUISA DE CAMPO E INSTRUMENTO DE AVALIAÇÃO SUS}{136}{section*.83}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{APÊNDICE C: GUIA DE UTILIZAÇÃO DO SISTEMA WeFIND (MANUAL DO USUÁRIO)}{162}{section*.85}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {C1}{\ignorespaces Telas de Autenticação e Cadastro de Usuário}}{163}{figure.caption.86}\protected@file@percent }
+\newlabel{fig:manual_login_cadastro}{{C1}{163}{Telas de Autenticação e Cadastro de Usuário}{figure.caption.86}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {C2}{\ignorespaces Telas de Mapa Interativo e Rota até a Área da Pista}}{164}{figure.caption.87}\protected@file@percent }
+\newlabel{fig:manual_mapa_rotas}{{C2}{164}{Telas de Mapa Interativo e Rota até a Área da Pista}{figure.caption.87}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {C3}{\ignorespaces Registro de Publicação e Fixação de Ponto no Mapa}}{165}{figure.caption.88}\protected@file@percent }
+\newlabel{fig:manual_cadastro_publicacao}{{C3}{165}{Registro de Publicação e Fixação de Ponto no Mapa}{figure.caption.88}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {C4}{\ignorespaces Tela de Detalhes do Animal e Cartaz Digital de Busca}}{166}{figure.caption.89}\protected@file@percent }
+\newlabel{fig:manual_detalhes_cartaz}{{C4}{166}{Tela de Detalhes do Animal e Cartaz Digital de Busca}{figure.caption.89}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {C5}{\ignorespaces Central de Mensagens e Bate-papo Privativo em Tempo Real}}{167}{figure.caption.90}\protected@file@percent }
+\newlabel{fig:manual_mensagens_chat}{{C5}{167}{Central de Mensagens e Bate-papo Privativo em Tempo Real}{figure.caption.90}{}}
+\gdef \LT@vii {\LT@entry 
+    {1}{122.45645pt}\LT@entry 
+    {1}{56.61504pt}\LT@entry 
+    {1}{159.0447pt}\LT@entry 
+    {1}{82.22234pt}}
+\@writefile{toc}{\contentsline {section}{APÊNDICE D: MATRIZ DE RASTREABILIDADE DE REQUISITOS E VERIFICAÇÕES}{168}{section*.91}\protected@file@percent }
+\newlabel{quadro:rastreabilidade}{{9.2}{168}{}{section*.92}{}}
+\newlabel{apendice:analise-mobsf}{{9.2}{174}{}{section*.93}{}}
+\@writefile{toc}{\contentsline {section}{APÊNDICE E: REGISTRO TÉCNICO DA ANÁLISE DE SEGURANÇA}{174}{section*.93}\protected@file@percent }
+\newlabel{quadro:mobsf_pacote}{{\caption@xref {quadro:mobsf_pacote}{ on input line 921}}{174}{}{section*.95}{}}
+\newlabel{apendice:painel-administrativo}{{9.2}{175}{}{section*.96}{}}
+\@writefile{toc}{\contentsline {section}{APÊNDICE F: TELAS DO PAINEL ADMINISTRATIVO}{175}{section*.96}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {F1}{\ignorespaces Acesso ao Painel Administrativo}}{175}{figure.caption.97}\protected@file@percent }
+\newlabel{fig:acesso_administracao}{{F1}{175}{Acesso ao Painel Administrativo}{figure.caption.97}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {F2}{\ignorespaces Painel Administrativo com as Denúncias Pendentes}}{176}{figure.caption.98}\protected@file@percent }
+\newlabel{fig:painel_denuncias}{{F2}{176}{Painel Administrativo com as Denúncias Pendentes}{figure.caption.98}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {F3}{\ignorespaces Aba de Gerenciamento de Usuários}}{176}{figure.caption.99}\protected@file@percent }
+\newlabel{fig:administracao_usuarios}{{F3}{176}{Aba de Gerenciamento de Usuários}{figure.caption.99}{}}
+\newlabel{apendice:telas-complementares}{{9.2}{177}{}{section*.100}{}}
+\@writefile{toc}{\contentsline {section}{APÊNDICE G: TELAS COMPLEMENTARES DO APLICATIVO}{177}{section*.100}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {G1}{\ignorespaces Filtros Avançados das Publicações}}{177}{figure.caption.101}\protected@file@percent }
+\newlabel{fig:tela_filtros_avancados}{{G1}{177}{Filtros Avançados das Publicações}{figure.caption.101}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {G2}{\ignorespaces Ajuste do Raio de Busca e da Localidade do Mural}}{178}{figure.caption.102}\protected@file@percent }
+\newlabel{fig:tela_raio_localidade}{{G2}{178}{Ajuste do Raio de Busca e da Localidade do Mural}{figure.caption.102}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {G3}{\ignorespaces Card com Recompensa e Convite para Alertas pelo WhatsApp no Mural}}{179}{figure.caption.103}\protected@file@percent }
+\newlabel{fig:tela_mural_recompensa_whatsapp}{{G3}{179}{Card com Recompensa e Convite para Alertas pelo WhatsApp no Mural}{figure.caption.103}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {G4}{\ignorespaces Publicação Anônima de Animal Encontrado no Mural}}{180}{figure.caption.104}\protected@file@percent }
+\newlabel{fig:tela_publicacao_anonima}{{G4}{180}{Publicação Anônima de Animal Encontrado no Mural}{figure.caption.104}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {G5}{\ignorespaces Publicação para Adoção no Mural}}{180}{figure.caption.105}\protected@file@percent }
+\newlabel{fig:tela_adocao}{{G5}{180}{Publicação para Adoção no Mural}{figure.caption.105}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {G6}{\ignorespaces Ficha de Anúncio Coletivo para Adoção}}{181}{figure.caption.106}\protected@file@percent }
+\newlabel{fig:tela_adocao_grupo}{{G6}{181}{Ficha de Anúncio Coletivo para Adoção}{figure.caption.106}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {G7}{\ignorespaces Avisos do WeFIND Recebidos pelo WhatsApp}}{182}{figure.caption.107}\protected@file@percent }
+\newlabel{fig:tela_notificacoes_whatsapp}{{G7}{182}{Avisos do WeFIND Recebidos pelo WhatsApp}{figure.caption.107}{}}
+\gdef \@abspage@last{183}

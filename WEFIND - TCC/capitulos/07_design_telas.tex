@@ -8,7 +8,6 @@ Outro cuidado central foi a acessibilidade digital, orientada pelas Diretrizes d
 
 Dessa maneira, o projeto visual buscou harmonizar clareza de informações, ergonomia e acolhimento. As subseções a seguir apresentam a identidade visual, a paleta de cores, as escolhas tipográficas e os principais fluxos de telas da plataforma WeFIND.
 
-
 \subsection{Identidade Visual}
 
 A identidade visual do WeFIND foi projetada para transmitir sentimentos de solidariedade comunitária, segurança, afeto e esperança. O próprio nome une o pronome inglês ``We'' (nós) ao verbo ``Find'' (encontrar), expressando a ideia de que a busca por um animal não é um esforço individual, mas uma tarefa compartilhada por toda a vizinhança.
@@ -40,7 +39,6 @@ A leitura do símbolo comunica com clareza o propósito da ferramenta. A forma c
 O ícone foi preparado nos formatos exigidos pelo Android, incluindo uma versão monocromática para a barra de notificações do celular, o que facilita o reconhecimento imediato de alertas e mensagens.
 
 Na interface do aplicativo, a marca é utilizada de maneira consistente na tela inicial de apresentação e nos cartazes digitais de busca. Essa padronização busca reforçar a identificação visual da plataforma e associá-la à proposta de apoio ao bem-estar animal.
-
 
 \subsection{Paleta de Cores}
 
@@ -74,8 +72,7 @@ A tipografia contribui para a leitura e para a organização das informações n
     \fonte{Autoria própria (2026), com base em Google Fonts (2024) e Google (2026)}
 \end{figure}
 
-A Figura~\ref{fig:tipografia} apresenta a família Roboto, fonte padrão do Android e do Material Design, com suporte aos acentos do português. A hierarquia prevê Roboto Bold (700) para títulos e números de destaque, Roboto Medium (500) para botões, rótulos e destaques de interface e Roboto Regular (400) para textos corridos e descrições. A escala tipográfica toma como referência o Material Design 3 (Google, 2026) e utiliza a unidade sp (\textit{scale-independent pixels}), que acompanha o tamanho de fonte configurado pelo usuário no dispositivo: 28 sp para títulos de tela, 22 sp para títulos de seção, 16 sp para o corpo do texto, 14 sp para botões e rótulos e 12 sp para legendas.
-
+A família Roboto é a fonte padrão do Android e do Material Design, tem licença aberta e gratuita e cobre os acentos do português. A hierarquia utiliza três pesos: Negrito (700) para títulos e destaques, Médio (500) para botões e rótulos e Regular (400) para textos e descrições. A escala tipográfica segue o Material Design 3 (Google, 2026) e utiliza a unidade sp (\textit{scale-independent pixels}), que acompanha o tamanho de fonte configurado pelo usuário no dispositivo: 28 sp para títulos de tela, 22 sp para títulos de seção, 16 sp para o corpo do texto e 12 sp para legendas.
 
 \subsection{Principais Telas e Fluxos}
 
@@ -120,7 +117,7 @@ Mesmo sem autenticação, o visitante pode consultar publicações no feed e vis
         \par\vspace{0.12cm}
         {\small Figura~\thefigure.a) Feed de Publicações}
     \end{minipage}
-    \hfill
+    \hspace{0.06\textwidth}
     \begin{minipage}[t]{0.32\textwidth}
         \centering
         \includegraphics[width=\linewidth]{imagens/04_telas_aplicativo/tela-visitante-mapa.jpeg}
@@ -195,7 +192,7 @@ A localização é um recurso central do sistema, pois permite relacionar public
     \fonte{Autoria própria (2026)}
 \end{figure}
 
-A Figura~\ref{fig:tela_mapa}.a mostra a solicitação de acesso à localização. Na Figura~\ref{fig:tela_mapa}.b, cada animal aparece no mapa com sua foto em um círculo, contornado pela cor da situação da publicação, conforme a paleta da Seção~7.2. As regras sobre quais publicações aparecem no mapa e em que posição estão na Seção~\ref{sec:privacidade}. Ao selecionar um animal, o cartão mostra primeiro os dados principais e deixa as informações complementares e o histórico de avistamentos para quando o usuário os solicitar. A Figura~\ref{fig:tela_mapa}.c mostra uma rota a pé até a área de busca, com traçado pontilhado, conforme as regras da Seção~\ref{sec:rota}.
+A Figura~\ref{fig:tela_mapa}.a mostra a solicitação de acesso à localização. Na Figura~\ref{fig:tela_mapa}.b, cada animal aparece no mapa com sua foto em um círculo, contornado pela cor da situação da publicação, conforme a paleta da Seção~7.2. A posição dos marcadores e os casos em que uma publicação não aparece no mapa seguem as regras de privacidade da Seção~\ref{sec:privacidade}. Ao selecionar um animal, o cartão mostra primeiro os dados principais e deixa as informações complementares e o histórico de avistamentos para quando o usuário os solicitar. A Figura~\ref{fig:tela_mapa}.c mostra uma rota a pé até a área de busca, com traçado pontilhado, conforme as regras da Seção~\ref{sec:rota}.
 
 Quem vê um animal anunciado registra a pista pelo botão ``Vi o pet'', na ficha ou no mapa. A Figura~\ref{fig:tela_rota_pistas} mostra esse caminho, do registro do avistamento ao acompanhamento da rota.
 
@@ -293,6 +290,8 @@ O título da publicação de animal também é gerado automaticamente a partir d
 
 A ficha de cada publicação concentra as informações necessárias para consulta e acompanhamento do caso. Além dos dados do animal, o sistema apresenta ações diferentes conforme a situação e a publicação pertença ou não ao usuário. A Figura~\ref{fig:tela_detalhes} reúne exemplos de animais perdidos, encontrados, avistados na rua e disponíveis para adoção.
 
+As Figuras~\ref{fig:tela_detalhes}.a--d mostram como a ficha identifica animais perdidos, encontrados, avistados na rua e anunciados para adoção. Na Figura~\ref{fig:tela_detalhes}.b, a ficha de animal encontrado oferece a opção de solicitar a devolução e iniciar a comprovação de tutela. A Figura~\ref{fig:tela_detalhes}.e mostra, em uma publicação de animal encontrado, as correspondências sugeridas e as ações exclusivas do autor, que pode editar, marcar como reencontrado, disponibilizar para adoção, renovar ou excluir o anúncio. Os demais usuários veem as ações de interação adequadas ao caso, como registrar um avistamento, conversar com o responsável ou consultar a rota até uma pista recente.
+
 \begin{figure}[H]
     \centering
     \caption{Detalhes das Publicações Conforme a Situação do Animal}
@@ -309,7 +308,7 @@ A ficha de cada publicação concentra as informações necessárias para consul
         \centering
         \capturaTela{imagens/04_telas_aplicativo/tela-detalhes-encontrado-tutela.jpeg}
         \par\vspace{0.12cm}
-        {\small Figura~\thefigure.b) Encontrado e pedido de devolução}
+        {\small Figura~\thefigure.b) Encontrado e Pedido de Devolução}
     \end{minipage}
     \hfill
     \begin{minipage}[t]{0.31\textwidth}
@@ -325,20 +324,18 @@ A ficha de cada publicação concentra as informações necessárias para consul
         \par\vspace{0.12cm}
         {\small Figura~\thefigure.d) Animais para Adoção}
     \end{minipage}
-    \hfill
+    \hspace{0.06\textwidth}
     \begin{minipage}[t]{0.31\textwidth}
         \centering
         \capturaTela{imagens/04_telas_aplicativo/tela-detalhes-encontrado-autor.jpeg}
         \par\vspace{0.12cm}
-        {\small Figura~\thefigure.e) Correspondência e ações do autor}
+        {\small Figura~\thefigure.e) Correspondência e Ações do Autor}
     \end{minipage}
     \par\vspace{0.12cm}
     \fonte{Autoria própria (2026)}
 \end{figure}
 
-As Figuras~\ref{fig:tela_detalhes}.a--d ilustram como a ficha identifica animais perdidos, encontrados, avistados na rua e anunciados para adoção. Na Figura~\ref{fig:tela_detalhes}.b, a ficha de animal encontrado oferece a opção de solicitar a devolução e iniciar a comprovação de tutela. A Figura~\ref{fig:tela_detalhes}.e mostra, em uma publicação de animal encontrado, as correspondências sugeridas e as ações exclusivas do autor, que pode editar, marcar como reencontrado, disponibilizar para adoção, renovar ou excluir o anúncio. Os demais usuários veem as ações de interação adequadas ao caso, como registrar um avistamento, conversar com o responsável ou consultar a rota até uma pista recente.
-
-Publicações suspeitas podem ser denunciadas por usuários autenticados para análise administrativa. O fluxo de envio e as ações disponíveis para moderação são documentados no caso de uso UC07, no Apêndice.
+Publicações suspeitas podem ser denunciadas por usuários autenticados para análise administrativa. O fluxo de envio e as ações disponíveis para moderação são documentados no caso de uso UC07, no Apêndice~A.
 
 A ficha também aplica as regras de privacidade da Seção~\ref{sec:privacidade}, mostrando o local de forma diferente conforme a situação do animal. A Figura~\ref{fig:tela_localizacao} compara os três casos.
 
@@ -410,7 +407,7 @@ Para divulgar o caso fora do aplicativo e conversar com outros usuários, o WeFI
         \centering
         \capturaTela{imagens/04_telas_aplicativo/cartaz-adocao-feed.jpeg}
         \par\vspace{0.12cm}
-        {\small Figura~\thefigure.c) Formato quadrado para Feed}
+        {\small Figura~\thefigure.c) Formato Quadrado para Feed}
     \end{minipage}
     \par\vspace{0.15cm}
     \begin{minipage}[t]{0.31\textwidth}
@@ -419,7 +416,7 @@ Para divulgar o caso fora do aplicativo e conversar com outros usuários, o WeFI
         \par\vspace{0.12cm}
         {\small Figura~\thefigure.d) Central de Mensagens}
     \end{minipage}
-    \hfill
+    \hspace{0.06\textwidth}
     \begin{minipage}[t]{0.31\textwidth}
         \centering
         \capturaTela{imagens/04_telas_aplicativo/tela-conversa.jpeg}
@@ -456,7 +453,7 @@ Os avisos do sistema ficam reunidos na central de notificações, apresentada na
     \fonte{Autoria própria (2026)}
 \end{figure}
 
-Na Figura~\ref{fig:tela_notificacoes}.a, a central separa os avisos do sistema das mensagens em duas abas, permite filtrar por tipo de aviso (correspondências, avistamentos, alertas de proximidade e renovação) e destaca os itens ainda não lidos. A Figura~\ref{fig:tela_notificacoes}.b mostra, no alto, o aviso de possível correspondência que chega ao celular, com o percentual de semelhança no título, aberto por cima da janela de correspondência descrita na Figura~\ref{fig:tela_correspondencias}.
+Na Figura~\ref{fig:tela_notificacoes}.a, a central separa os avisos do sistema das mensagens em duas abas, permite filtrar por tipo de aviso (correspondências, avistamentos, alertas de proximidade e renovação) e destaca os itens ainda não lidos. A Figura~\ref{fig:tela_notificacoes}.b mostra, no alto, o aviso de possível correspondência que chega ao celular, com a pontuação do índice de correspondência no título, aberto por cima da janela de correspondência descrita na Figura~\ref{fig:tela_correspondencias}.
 
 A comprovação de tutela, descrita na Seção~\ref{sec:tutela}, começa na ficha de um animal encontrado e continua pelo formulário enviado pelo tutor. A Figura~\ref{fig:tela_comprovacao_tutela} mostra essas duas etapas.
 

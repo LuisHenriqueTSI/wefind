@@ -949,7 +949,97 @@
             "version": 190,
             "filename": "TCC_WeFIND_v190_05-11-2026-22h40.pdf",
             "date": "2026-11-05T22:40:43-03:00"
+        },
+        {
+            "version": 191,
+            "filename": "TCC_WeFIND_v191_05-11-2026-23h16.pdf",
+            "date": "2026-11-05T23:16:44-03:00"
+        },
+        {
+            "version": 192,
+            "filename": "TCC_WeFIND_v192_09-11-2026-14h01.pdf",
+            "date": "2026-11-09T14:01:10-03:00"
+        },
+        {
+            "version": 193,
+            "filename": "TCC_WeFIND_v193_09-11-2026-23h15.pdf",
+            "date": "2026-11-09T23:15:17-03:00"
+        },
+        {
+            "version": 194,
+            "filename": "TCC_WeFIND_v194_10-11-2026-17h53.pdf",
+            "date": "2026-11-10T17:53:58-03:00"
+        },
+        {
+            "version": 195,
+            "filename": "TCC_WeFIND_v195_11-11-2026-10h30.pdf",
+            "date": "2026-11-11T10:30:17-03:00"
+        },
+        {
+            "version": 196,
+            "filename": "TCC_WeFIND_v196_11-11-2026-10h35.pdf",
+            "date": "2026-11-11T10:35:57-03:00"
+        },
+        {
+            "version": 197,
+            "filename": "TCC_WeFIND_v197_11-11-2026-10h56.pdf",
+            "date": "2026-11-11T10:56:26-03:00"
+        },
+        {
+            "version": 198,
+            "filename": "TCC_WeFIND_v198_11-11-2026-11h09.pdf",
+            "date": "2026-11-11T11:09:46-03:00"
+        },
+        {
+            "version": 199,
+            "filename": "TCC_WeFIND_v199_11-11-2026-11h15.pdf",
+            "date": "2026-11-11T11:15:45-03:00"
+        },
+        {
+            "version": 200,
+            "filename": "TCC_WeFIND_v200_11-11-2026-11h21.pdf",
+            "date": "2026-11-11T11:21:12-03:00"
+        },
+        {
+            "version": 201,
+            "filename": "TCC_WeFIND_v201_11-11-2026-11h28.pdf",
+            "date": "2026-11-11T11:28:10-03:00"
+        },
+        {
+            "version": 202,
+            "filename": "TCC_WeFIND_v202_11-11-2026-11h38.pdf",
+            "date": "2026-11-11T11:38:22-03:00"
+        },
+        {
+            "version": 203,
+            "filename": "TCC_WeFIND_v203_11-11-2026-11h41.pdf",
+            "date": "2026-11-11T11:41:33-03:00"
+        },
+        {
+            "version": 204,
+            "filename": "TCC_WeFIND_v204_11-11-2026-11h44.pdf",
+            "date": "2026-11-11T11:44:02-03:00"
+        },
+        {
+            "version": 205,
+            "filename": "TCC_WeFIND_v205_11-11-2026-11h48.pdf",
+            "date": "2026-11-11T11:48:50-03:00"
+        },
+        {
+            "version": 206,
+            "filename": "TCC_WeFIND_v206_11-11-2026-12h21.pdf",
+            "date": "2026-11-11T12:21:59-03:00"
+        },
+        {
+            "version": 207,
+            "filename": "TCC_WeFIND_v207_11-11-2026-12h26.pdf",
+            "date": "2026-11-11T12:26:43-03:00"
+        },
+        {
+            "version": 208,
+            "filename": "TCC_WeFIND_v208_11-11-2026-12h31.pdf",
+            "date": "2026-11-11T12:31:27-03:00"
         }
     ],
-    "current_version": 190
+    "current_version": 208
 }
