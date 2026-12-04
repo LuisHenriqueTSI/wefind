@@ -1,0 +1,193 @@
+%%{init: {"theme":"base","themeVariables":{"primaryColor":"#ffffcc","primaryBorderColor":"#333333","primaryTextColor":"#111111","lineColor":"#333333","fontFamily":"Arial"}}}%%
+classDiagram
+direction TB
+
+class Notificacao {
+  - id : String
+  - destinatarioId : String
+  - publicacaoId : String
+  - tipo : String
+  - titulo : String
+  - mensagem : String
+  - lida : boolean
+  - criadaEm : Date
+}
+
+class Usuario {
+  - id : String
+  - nome : String
+  - email : String
+  - whatsapp : String
+  - avatarUrl : String
+  - latitude : double
+  - longitude : double
+  - bairro : String
+  - cidade : String
+  - estado : String
+  - isAdmin : boolean
+  - notificacoesWhatsapp : boolean
+  - criadoEm : Date
+}
+
+class Classificacao {
+  - id : String
+  - avaliadorId : String
+  - avaliadoId : String
+  - estrelas : int
+  - etiquetas : List~String~
+  - comentario : String
+  - criadaEm : Date
+}
+
+class Avistamento {
+  - id : String
+  - publicacaoId : String
+  - usuarioInformanteId : String
+  - latitude : double
+  - longitude : double
+  - enderecoAproximado : String
+  - pontoReferencia : String
+  - descricaoSituacao : String
+  - localAnimal : String
+  - fotoAvistamentoUrl : String
+  - dataHoraAvistamento : Date
+  - criadoEm : Date
+}
+
+class Conversa {
+  - id : String
+  - publicacaoId : String
+  - participanteAId : String
+  - participanteBId : String
+  - status : String
+  - encerradaEm : Date
+}
+
+class Mensagem {
+  - id : String
+  - conversaId : String
+  - remetenteId : String
+  - destinatarioId : String
+  - conteudoTexto : String
+  - fotoAnexoUrl : String
+  - lida : boolean
+  - dataHoraEnvio : Date
+}
+
+class Publicacao {
+  - id : String
+  - usuarioId : String
+  - titulo : String
+  - descricao : String
+  - categoria : String
+  - status : String
+  - especie : String
+  - raca : String
+  - porte : String
+  - sexo : String
+  - corPrincipal : String
+  - idade : String
+  - enderecoOcorrencia : String
+  - bairro : String
+  - cidade : String
+  - estado : String
+  - latitude : double
+  - longitude : double
+  - dataOcorrencia : Date
+  - resolvido : boolean
+  - disponivelAdocao : boolean
+  - publicacaoAnonima : boolean
+  - autorizaWhatsAppCartaz : boolean
+  - expiraEm : Date
+  - criadoEm : Date
+}
+
+class FotoPublicacao {
+  - id : String
+  - publicacaoId : String
+  - url : String
+  - caminhoStorage : String
+  - criadoEm : Date
+}
+
+class Recompensa {
+  - id : String
+  - publicacaoId : String
+  - valor : double
+  - moeda : String
+  - status : String
+}
+
+class AnimalEstimacao {
+  - id : String
+  - tutorId : String
+  - nome : String
+  - especie : String
+  - raca : String
+  - porte : String
+  - cor : String
+  - sexo : String
+  - idade : String
+  - dataNascimento : Date
+  - microchip : String
+  - cadastrado : boolean
+  - vacinado : boolean
+  - observacoesMedicas : String
+  - fotoUrl : String
+}
+
+class Denuncia {
+  - id : String
+  - denuncianteId : String
+  - publicacaoId : String
+  - motivo : String
+  - descricaoDetalhada : String
+  - status : String
+  - resolvidoPorId : String
+  - criadoEm : Date
+}
+
+class SolicitacaoDevolucao {
+  - id : String
+  - publicacaoId : String
+  - solicitanteId : String
+  - mensagem : String
+  - fotoComprovacaoUrl : String
+  - status : String
+  - motivoRecusa : String
+  - criadaEm : Date
+}
+
+class EncontroDevolucao {
+  - id : String
+  - publicacaoId : String
+  - localizadorId : String
+  - tutorId : String
+  - propostoPorId : String
+  - status : String
+  - dataHoraEncontro : Date
+  - latitude : double
+  - longitude : double
+  - enderecoPublico : String
+  - observacao : String
+  - observacaoResposta : String
+}
+
+Notificacao "0..*" -- "1" Usuario
+Usuario "1" -- "0..*" Classificacao
+Usuario "1" -- "0..*" Classificacao
+Usuario "1" -- "0..*" Avistamento
+Usuario "1" -- "0..*" Publicacao
+Usuario "2" -- "0..*" Conversa
+Usuario "1" -- "0..*" AnimalEstimacao
+Usuario "1" -- "0..*" Denuncia
+Usuario "1" -- "0..*" SolicitacaoDevolucao
+Publicacao "1" -- "0..*" Avistamento
+Publicacao "1" -- "0..*" Conversa
+Conversa "1" *-- "0..*" Mensagem
+Publicacao "1" *-- "0..6" FotoPublicacao
+Publicacao "1" -- "0..1" Recompensa
+Publicacao "0..*" -- "0..1" AnimalEstimacao
+Publicacao "1" -- "0..*" Denuncia
+Publicacao "1" -- "0..*" SolicitacaoDevolucao
+SolicitacaoDevolucao "1" -- "0..*" EncontroDevolucao

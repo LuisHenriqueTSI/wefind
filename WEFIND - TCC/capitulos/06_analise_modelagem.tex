@@ -2,29 +2,17 @@
 
 A pesquisa de campo e a análise de similares indicaram \textit{o que} o WeFIND precisava oferecer, mas não \textit{como} essas necessidades se converteriam em comportamento do sistema. Essa passagem cabe à análise e modelagem, que traduz necessidades em requisitos verificáveis, regras de negócio e modelos conceituais (Pressman; Maxim, 2021; Sommerville, 2019), permitindo delimitar o escopo e antecipar inconsistências antes da programação (Valente, 2023).
 
-No projeto WeFIND, a análise dos requisitos funcionais priorizou os fluxos centrais de busca e reencontro de animais, orientados pela pesquisa de campo (Capítulo 3). Os requisitos não funcionais foram revistos com base em atributos de qualidade da norma ISO/IEC 25010 (ISO, 2023), mantendo-se os critérios pertinentes ao sistema e passíveis de verificação. A modelagem foi documentada por meio da UML, com diagramas de casos de uso e de classes.
+No WeFIND, a análise dos requisitos funcionais priorizou os fluxos centrais de busca e reencontro, orientados pela pesquisa de campo (Capítulo 3). Os requisitos não funcionais foram revistos com base na norma 25010 da International Organization for Standardization (ISO) e da International Electrotechnical Commission (IEC), identificada como ISO/IEC 25010 (ISO, 2023). A modelagem foi documentada em UML, com diagramas de casos de uso e de classes.
 
 \subsection{Levantamento de Requisitos}
 
-A especificação de requisitos define formalmente as funções do aplicativo e suas restrições operacionais (Sommerville, 2019). No WeFIND, os requisitos funcionais centrais foram formulados e ajustados a partir da análise de sistemas similares e das necessidades identificadas na pesquisa de campo (Capítulo 3). Para tornar o escopo mais claro e os modelos mais legíveis, operações correlatas foram agrupadas em requisitos que descrevem resultados observáveis para os usuários. A matriz de rastreabilidade entre necessidades, requisitos centrais e funcionalidades é apresentada no Apêndice D, que também registra as verificações funcionais manuais relatadas pelo autor.
+A especificação de requisitos formaliza as funções do aplicativo e suas restrições operacionais (Sommerville, 2019). Para tornar o escopo mais claro e os modelos mais legíveis, operações correlatas foram agrupadas em requisitos que descrevem resultados observáveis para os usuários. A matriz de rastreabilidade entre necessidades, requisitos centrais e funcionalidades é apresentada no Apêndice D, que também registra as verificações funcionais manuais relatadas pelo autor.
 
-O escopo funcional central abrange a criação e o acesso à conta, a atualização do perfil, a consulta e a gestão do ciclo de vida das publicações de animais perdidos ou encontrados, a busca geográfica em lista e mapa, a correspondência entre publicações, o registro de avistamentos, a comunicação entre participantes, as notificações relacionadas à busca, a geração e o compartilhamento de cartazes de divulgação, a comprovação de tutela antes da devolução de um animal encontrado, o cadastro preventivo dos animais de estimação do tutor com carteirinha digital, a disponibilização de animais para adoção responsável e a denúncia e moderação básica de conteúdo.
+Recursos complementares do aplicativo não integram o escopo central nem os resultados avaliados neste trabalho.
 
-Outros recursos complementares do aplicativo não integram o escopo central nem os resultados avaliados neste trabalho.
+Os resultados da pesquisa orientaram a priorização dos requisitos. Na questão sobre utilidade dos recursos, apresentada na Figura~\ref{fig:pesquisa_prioridade_recursos} do Capítulo 3, a sugestão de animais semelhantes e a conversão do cadastro preventivo em alerta receberam avaliações favoráveis, enquanto a adoção teve opiniões variadas. Esses dados foram considerados junto às necessidades relatadas e à análise dos sistemas similares na definição do escopo.
 
-A avaliação de utilidade dos recursos ajuda a contextualizar as escolhas de escopo. A Figura~\ref{fig:pesquisa_prioridade_recursos} apresenta as notas atribuídas pelos 48 respondentes a diferentes funcionalidades do aplicativo.
-
-\begin{figure}[H]
-\centering
-\caption{Avaliação da utilidade dos recursos do aplicativo (48 respostas)}
-\label{fig:pesquisa_prioridade_recursos}
-\includegraphics[width=\textwidth]{imagens/01_pesquisa/grafico_forms_q45_prioridade_recursos.png}
-\fonte{Google Forms (2026).}
-\end{figure}
-
-O aviso automático de possível animal semelhante e a conversão do cadastro preventivo em alerta de animal perdido receberam notas 4 ou 5 de todos os participantes. O cadastro preventivo recebeu essas notas de 37 pessoas e o cartaz com código QR, de 31. As opiniões sobre adoção e recompensa foram mais variadas, pois 19 participantes deram nota 2 à seção de adoção, enquanto a recompensa não recebeu nenhuma nota 5. O lembrete de renovação recebeu nota 3 de 26 participantes e nota 4 de 22. As distribuições completas por nota estão no Apêndice B.
-
-\subsubsection{Requisitos Funcionais}
+\subsubsection{Requisitos Funcionais (RF)}
 
 O \hyperref[quadro:funcionais]{Quadro 2} consolida os 21 requisitos funcionais centrais do WeFIND. Cada requisito apresenta um identificador, uma denominação baseada em ação observável e o comportamento esperado. Operações correlatas, como criar, editar e encerrar uma publicação, são reunidas para evitar fragmentação excessiva.
 
@@ -76,13 +64,11 @@ RF21 & Classificar membro & Permitir que um usuário autenticado classifique out
 \end{longtable}
 }
 
-Assim, o Quadro 2 delimita o escopo funcional central deste trabalho, priorizando as necessidades de busca e reencontro identificadas na pesquisa de campo e na análise das plataformas similares.
-
 \subsubsection{Requisitos Não Funcionais}
 
 Enquanto os requisitos funcionais estabelecem as ações oferecidas pela aplicação, os Requisitos Não Funcionais (RNF) registram restrições e critérios de qualidade do sistema (Valente, 2023). A seleção considerou atributos da ISO/IEC 25010 (ISO, 2023) e priorizou critérios incorporados ao projeto. O atendimento a esses critérios foi verificado por inspeção do código e da configuração da aplicação.
 
-O \hyperref[quadro:nao_funcionais]{Quadro 3} apresenta quatro requisitos não funcionais relativos à autenticação e ao controle de acesso, à privacidade da localização, à comunicação segura e ao tratamento de imagens.
+O \hyperref[quadro:nao_funcionais]{Quadro 3} apresenta sete requisitos não funcionais relativos à autenticação e ao controle de acesso, à privacidade e à proteção de dados pessoais, à comunicação segura, ao tratamento de imagens, à usabilidade e à compatibilidade com dispositivos móveis.
 
 \vspace{0.3cm}
 {
@@ -108,9 +94,9 @@ ID & Requisito / Categoria & Critério Objetivo de Aceitação \\ \hline
 \multicolumn{3}{|c|}{Fonte: Autoria própria (2026)} \\ \hline
 \endlastfoot
 
-RNF01 & Autenticação e controle de acesso & O acesso às operações restritas deve exigir sessão válida gerenciada pelo Supabase Auth. Políticas RLS devem impedir que usuários alterem ou excluam registros pertencentes a outras contas. \\ \hline
+RNF01 & Autenticação e controle de acesso & O acesso às operações restritas deve exigir sessão válida gerenciada pelo Supabase Auth. Políticas de segurança em nível de linha (RLS, do inglês \textit{Row-Level Security}) devem impedir que usuários alterem ou excluam registros pertencentes a outras contas. \\ \hline
 RNF02 & Privacidade da localização & Nas telas públicas do mural e do mapa, o sistema não deve exibir endereço residencial exato; a localização residencial deve ser apresentada de forma aproximada. \\ \hline
-RNF03 & Comunicação segura & As requisições entre o aplicativo e os serviços em nuvem devem utilizar conexões HTTPS. \\ \hline
+RNF03 & Comunicação segura & As requisições entre o aplicativo e os serviços em nuvem devem utilizar o protocolo seguro de transferência de hipertexto (HTTPS, do inglês \textit{Hypertext Transfer Protocol Secure}). \\ \hline
 RNF04 & Compressão de imagens & As imagens devem ser comprimidas no dispositivo antes do envio, reduzindo seu tamanho sem comprometer a identificação visual do animal. \\ \hline
 RNF05 & Usabilidade & Os fluxos principais devem poder ser concluídos por novos usuários sem treinamento prévio, e a avaliação com participantes deve obter média na Escala de Usabilidade do Sistema (SUS) igual ou superior a 68 pontos, valor de referência da escala. \\ \hline
 RNF06 & Proteção dos dados pessoais & O e-mail, o telefone e a localização salva de um usuário não devem poder ser consultados por outras contas no banco de dados, e o WhatsApp do autor só deve aparecer no cartaz quando ele autorizar. \\ \hline
@@ -118,13 +104,11 @@ RNF07 & Compatibilidade com dispositivos móveis & O aplicativo deve poder ser i
 \end{longtable}
 }
 
-Os critérios selecionados concentram-se em autenticação e autorização (RNF01), privacidade da localização exposta publicamente (RNF02), segurança de transporte (RNF03), preparação das imagens enviadas (RNF04), usabilidade (RNF05), proteção dos dados pessoais (RNF06) e compatibilidade com dispositivos móveis (RNF07). A avaliação de usabilidade com participantes e o teste inicial de instalação nos aparelhos dos usuários são descritos no Capítulo 8. Requisitos de desempenho e de disponibilidade dos serviços não foram especificados, pois não houve medições que permitissem verificá-los (Seção~8.5).
+A avaliação de usabilidade com participantes e o teste inicial de instalação nos aparelhos dos usuários são descritos no Capítulo 10. Requisitos de desempenho e de disponibilidade dos serviços não foram especificados, pois não houve medições que permitissem verificá-los (Seção~10.5).
 
 \subsection{Modelagem UML}
 
-A modelagem de software é uma etapa fundamental no desenvolvimento de qualquer sistema, pois organiza visualmente a lógica, as regras e o funcionamento da aplicação antes e durante a escrita do código. Ao criar esquemas visuais padronizados, o desenvolvedor alinha as expectativas com os requisitos e evita inconsistências que poderiam comprometer a arquitetura ou a experiência de uso (Bezerra, 2015).
-
-No desenvolvimento da aplicação proposta, utilizou-se a UML como padrão para documentar o sistema. A UML permite representar o aplicativo por duas perspectivas, a comportamental, expressa nos diagramas de casos de uso que apresentam as ações disponibilizadas a cada perfil de usuário, e a estrutural, representada pelo diagrama de classes de domínio.
+A modelagem do WeFIND foi documentada em UML por meio de diagramas de casos de uso, que representam as ações disponíveis a cada perfil, e de classes de domínio, que descrevem a estrutura conceitual do sistema (Bezerra, 2015).
 
 \subsubsection{Diagrama de Casos de Uso}
 
@@ -144,22 +128,22 @@ O diagrama apresenta três atores em uma hierarquia composta pelo usuário auten
 
 As relações de inclusão indicam etapas obrigatórias, pois o cadastro de uma publicação e o registro de um avistamento incluem a seleção da localização no mapa, enquanto o cadastro de conta inclui a verificação do código enviado pelo WhatsApp. As relações de extensão indicam comportamentos opcionais. A visualização do mapa pode ser estendida pela consulta ao histórico de avistamentos de um animal. A visualização dos detalhes pode ser estendida pelo traçado de rota e pelo compartilhamento da publicação. O login pode ser estendido pela redefinição de senha. O cadastro de uma publicação pode incluir a oferta de recompensa e a publicação anônima. A análise da comprovação de tutela pode incluir a combinação do encontro de devolução. A manutenção de uma publicação pode incluir a disponibilização do animal para adoção. A manutenção dos animais de estimação pode incluir a geração da carteirinha digital e a declaração de que o animal está perdido.
 
-O diagrama resume as funções centrais. As regras de negócio e os fluxos alternativos são especificados no Quadro 2 e no Apêndice A.
+As regras de negócio e os fluxos alternativos são especificados no Quadro 2 e no Apêndice A.
 
 \subsubsection{Diagrama de Classes de Domínio}
 
-O diagrama de classes de domínio organiza as entidades da aplicação, seus atributos e relações. A Figura~\ref{fig:diagrama_classes}, também reproduzida em tamanho ampliado no Apêndice~H (Figura~\ref{fig:apendice_classes}), traz uma visão resumida das entidades relacionadas aos fluxos centrais de publicação, avistamento, comunicação, cadastro de animais de estimação e moderação.
+O diagrama de classes de domínio organiza os tipos conceituais da aplicação, seus atributos e relações. A Figura~\ref{fig:diagrama_classes}, também reproduzida em tamanho ampliado no Apêndice~H (Figura~\ref{fig:apendice_classes}), apresenta os conceitos relacionados à publicação, ao avistamento, à comunicação, ao cadastro de animais de estimação e à moderação. O esquema relacional do sistema é apresentado separadamente no Capítulo 8.
 
-No modelo, \textit{Usuario} representa as contas e se relaciona com as publicações que cria, os avistamentos que registra, as conversas de que participa e os animais que cadastra em Meus Pets (\textit{AnimalEstimacao}). \textit{Publicacao} é a classe central: reúne os dados do animal e do caso e se liga às suas fotos (\textit{FotoPublicacao}, com até seis imagens por anúncio), à recompensa opcional (\textit{Recompensa}) e aos relatos de avistamento (\textit{Avistamento}), a partir dos quais informa o histórico e a situação da rota. Quando um animal cadastrado em \textit{AnimalEstimacao} desaparece, a operação \textit{declararPerdido} gera uma \textit{Publicacao} com seus dados.
+No modelo, \textit{Usuario} representa as contas e se relaciona com as publicações que cria, os avistamentos que registra, as conversas de que participa e os animais que cadastra em Meus Pets (\textit{AnimalEstimacao}). \textit{Publicacao} é a classe central: reúne os dados do animal e do caso e se liga às suas fotos (\textit{FotoPublicacao}, com até seis imagens por anúncio), à recompensa opcional (\textit{Recompensa}) e aos relatos de avistamento (\textit{Avistamento}), a partir dos quais informa o histórico e a situação da rota. No fluxo de declaração de animal perdido, os dados de um \textit{AnimalEstimacao} são usados para criar uma \textit{Publicacao}.
 
-A comunicação privada é representada por \textit{Conversa}, que liga dois usuários a uma publicação, e por \textit{Mensagem}. \textit{Notificacao} registra os avisos destinados a cada usuário, e \textit{Denuncia} apoia a moderação. O fluxo de devolução é representado por \textit{SolicitacaoDevolucao}, que registra o pedido de comprovação de tutela, e por \textit{EncontroDevolucao}, que guarda cada proposta de encontro feita pelo chat e preserva o histórico quando uma proposta é substituída por outra. Por fim, \textit{Classificacao} guarda as avaliações entre membros e se liga a \textit{Usuario} duas vezes, pelo avaliador e pelo membro avaliado. Por opção de projeto, as classes mantêm atributos de identificação, como \textit{publicacaoId} e \textit{tutorId}, que antecipam o mapeamento para o modelo de dados detalhado na Seção~6.3.
+A comunicação privada é representada por \textit{Conversa}, que liga dois usuários a uma publicação, e por \textit{Mensagem}. \textit{Notificacao} registra avisos em associação com \textit{Usuario}: cada notificação tem um destinatário, e um usuário pode receber várias notificações. \textit{Denuncia} apoia a moderação. O fluxo de devolução é representado por \textit{SolicitacaoDevolucao} e \textit{EncontroDevolucao}, que registram a comprovação de tutela e as propostas de encontro. \textit{Classificacao} guarda as avaliações entre membros e se relaciona com \textit{Usuario} pelo avaliador e pelo membro avaliado. Os identificadores descritos neste diagrama representam atributos conceituais; o modelo relacional correspondente está detalhado no Capítulo 8.
 
 \begin{figure}[H]
     \centering
     \caption{Diagrama de Classes de Domínio do Sistema Proposto}
     \label{fig:diagrama_classes}
-    \includegraphics[width=\textwidth, height=0.86\textheight, keepaspectratio]{imagens/02_modelagem/figura08_diagrama_classes_v10.png}
+    \includegraphics[width=\textwidth, height=0.86\textheight, keepaspectratio]{imagens/02_modelagem/figura08_diagrama_classes_v14.png}
     \fonte{Autoria própria (2026)}
 \end{figure}
 
-O Capítulo 5 apresenta o WeFIND, seus fluxos e suas regras de negócio, e o Capítulo 6, a arquitetura e as decisões técnicas.
+O Capítulo 7 apresenta o WeFIND, seus fluxos e suas regras de negócio, e o Capítulo 8, a arquitetura e as decisões técnicas.

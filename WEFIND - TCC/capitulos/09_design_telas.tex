@@ -1,0 +1,463 @@
+\section{DESIGN DE INTERFACE}
+
+Como a busca por um animal pode ocorrer fora de casa e durante deslocamentos, o projeto priorizou telas diretas e navegação previsível para reduzir a carga cognitiva (Rogers, Sharp e Preece, 2023). Esse é um cenário de uso previsto, não uma condição medida pela pesquisa de campo.
+
+As telas e os fluxos foram orientados pelas dez heurísticas de Nielsen (1994) e pela Norma Brasileira (NBR) ISO 9241-11 da Associação Brasileira de Normas Técnicas (ABNT, 2021), que define usabilidade por eficácia, eficiência e satisfação. A avaliação com usuários é apresentada no Capítulo~10.
+
+Também foram consideradas as Diretrizes de Acessibilidade para Conteúdo Web (WCAG, do inglês \textit{Web Content Accessibility Guidelines}) 2.2, nível AA, publicadas pelo World Wide Web Consortium (W3C, 2023). A inspeção e o cálculo de contraste mostraram que texto branco sobre caramelo (\#B1734A), laranja (\#EA580C) e âmbar (\#D97706) apresenta razões de 3,2:1 a 3,9:1, abaixo do mínimo de 4,5:1 para texto normal. Portanto, o aplicativo não pode ser considerado plenamente conforme à WCAG 2.2.
+
+\subsection{Identidade Visual}
+
+O nome WeFIND combina ``We'' (nós) e ``Find'' (encontrar) para expressar a busca coletiva por animais. O símbolo reúne as silhuetas de um cão e de um gato em torno de um marcador de localização, representando as espécies atendidas e a busca geográfica (Figura~\ref{fig:logotipo}).
+
+O ChatGPT (OpenAI, 2026) auxiliou na exploração do ícone, que foi refinado manualmente no Figma para manter a legibilidade em telas menores.
+
+\begin{figure}[H]
+    \centering
+    \caption{Logotipo Oficial e Ícone do Aplicativo WeFIND}
+    \label{fig:logotipo}
+    \includegraphics[width=0.42\textwidth]{imagens/03_arquitetura_design/figura13_logotipo_wefind.png}
+    \fonte{Autoria própria (2026), com auxílio do ChatGPT (OpenAI, 2026)}
+\end{figure}
+
+O logotipo usa Terracota e Verde Esperança sobre fundo branco. O ícone também foi preparado nos formatos exigidos pelo Android, incluindo uma versão monocromática para notificações. A marca aparece na tela de apresentação e nos cartazes digitais de busca.
+
+\subsection{Paleta de Cores}
+
+A definição cromática do WeFIND baseou-se nos princípios da psicologia das cores aplicados ao design digital (Heller, 2021), buscando transmitir serenidade e afeto sem prejudicar a visibilidade de avisos. A Figura~\ref{fig:paleta_cores} reúne as principais cores do aplicativo, as cores dos tipos de publicação nos cartazes e as cores de aviso e elementos da interface no tema claro.
+
+\begin{figure}[H]
+    \centering
+    \caption{Paleta de Cores do WeFIND}
+    \label{fig:paleta_cores}
+    \includegraphics[width=0.78\textwidth]{imagens/03_arquitetura_design/figura14_paleta_cores_atualizada.png}
+    \par\vspace{0.15cm}
+    {\footnotesize (a) Identidade visual \quad\textbar\quad (b) Tipos de publicação \quad\textbar\quad (c) Avisos e estados da interface \quad\textbar\quad (d) Cores neutras\par}
+    \fonte{Autoria própria (2026)}
+\end{figure}
+
+Na Figura~\ref{fig:paleta_cores}(a), o verde é a cor primária de navegação e ações, e o caramelo é usado em elementos complementares.
+
+Na Figura~\ref{fig:paleta_cores}(b), vermelho, verde e rosa distinguem, respectivamente, animais perdidos, encontrados e disponíveis para adoção. Os marcadores do mapa usam contornos próprios para os casos perdidos e encontrados.
+
+Na Figura~\ref{fig:paleta_cores}(c), verde, âmbar e vermelho indicam sucesso, aviso e erro ou perigo. A Figura~\ref{fig:paleta_cores}(d) reúne tons neutros usados em textos, fundos, superfícies e bordas. Os códigos hexadecimais estão indicados na imagem; o contraste depende da combinação aplicada em cada componente, e as cores de status não são fundos para texto.
+
+\subsection{Tipografia e Hierarquia Visual}
+
+A Roboto foi adotada como referência tipográfica para organizar títulos, dados e orientações nas telas. A Figura~\ref{fig:tipografia} apresenta a hierarquia de pesos e tamanhos.
+
+\begin{figure}[H]
+    \centering
+    \caption{Família tipográfica Roboto e hierarquia visual definidas para o WeFIND}
+    \label{fig:tipografia}
+    \includegraphics[width=\textwidth]{imagens/03_arquitetura_design/figura15_tipografia_roboto_v3.png}
+    \fonte{Autoria própria (2026), com base em Google Fonts (2024) e Google (2026)}
+\end{figure}
+
+Roboto é a fonte padrão do Android e do Material Design, tem licença aberta e inclui os acentos do português. A hierarquia usa três pesos e tamanhos entre 12 e 28~sp (\textit{scale-independent pixels}), seguindo o Material Design 3 (Google, 2026); essa unidade acompanha a preferência de tamanho de fonte do dispositivo.
+
+\subsection{Principais Telas e Fluxos}
+
+Esta seção reúne telas representativas do WeFIND, organizadas em seis eixos funcionais. As figuras ilustram os principais fluxos de cada eixo e são acompanhadas de descrições breves; a concepção e as regras das funcionalidades são detalhadas no Capítulo 7.
+
+\subsubsection{Plataforma Móvel e Acesso ao Aplicativo}
+
+O primeiro contato com o WeFIND ocorre pela tela de acesso, que reúne as opções para entrar ou iniciar a navegação. A Figura~\ref{fig:telas_autenticacao} apresenta esse ponto de entrada e a organização inicial do aplicativo.
+\begin{figure}[H]
+    \centering
+    \caption{Tela de Acesso ao Aplicativo WeFIND}
+    \label{fig:telas_autenticacao}
+    \capturaTela{imagens/04_telas_aplicativo/tela-login-v2.jpeg}
+    \fonte{Autoria própria (2026)}
+\end{figure}
+
+A tela de login permite acessar a conta, recuperar a senha ou entrar com o Google; também oferece um atalho para conhecer o aplicativo antes do cadastro.
+
+Antes de criar uma conta, o visitante pode conhecer os casos divulgados por duas formas de consulta. A Figura~\ref{fig:modo_visitante} apresenta o feed de publicações e a visualização dos animais no mapa.
+
+\begin{figure}[H]
+    \centering
+    \caption{Consulta de Publicações no Modo Visitante}
+    \label{fig:modo_visitante}
+    \vspace{0.15cm}
+    \begin{minipage}[t]{0.32\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{imagens/04_telas_aplicativo/tela-visitante-feed.jpeg}
+        \par\vspace{0.12cm}
+        {\small (a) Feed de Publicações}
+    \end{minipage}
+    \hspace{0.06\textwidth}
+    \begin{minipage}[t]{0.32\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{imagens/04_telas_aplicativo/tela-visitante-mapa.jpeg}
+        \par\vspace{0.12cm}
+        {\small (b) Mapa de Animais}
+    \end{minipage}
+    \par\vspace{0.15cm}
+    \fonte{Autoria própria (2026)}
+\end{figure}
+
+No modo visitante, o feed e o mapa permitem consultar os casos; publicar, comentar e enviar mensagens exige autenticação.
+
+Para publicar casos e utilizar as interações reservadas a usuários cadastrados, é necessário criar uma conta e confirmar o número de contato. A Figura~\ref{fig:tela_cadastro_recuperacao} reúne essas duas etapas de entrada no aplicativo.
+
+\begin{figure}[H]
+    \centering
+    \caption{Cadastro de Usuário e Verificação por WhatsApp}
+    \label{fig:tela_cadastro_recuperacao}
+    \vspace{0.15cm}
+    \begin{minipage}[t]{0.32\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{imagens/04_telas_aplicativo/tela-criar-conta-v2.jpeg}
+        \par\vspace{0.15cm}
+        {\small (a) Cadastro de Usuário}
+    \end{minipage}
+    \hspace{0.06\textwidth}
+    \begin{minipage}[t]{0.32\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{imagens/04_telas_aplicativo/tela-verificacao-whatsapp.jpeg}
+        \par\vspace{0.15cm}
+        {\small (b) Verificação por WhatsApp}
+    \end{minipage}
+    \par\vspace{0.12cm}
+    \fonte{Autoria própria (2026)}
+\end{figure}
+
+Na Figura~\ref{fig:tela_cadastro_recuperacao}(a), o cadastro reúne os dados do perfil e a preferência por avisos via WhatsApp. Em (b), o usuário confirma o número com um código de seis dígitos.
+
+\subsubsection{Busca por Proximidade, Avistamentos e Rotas}
+
+Na busca, a localização ajuda a relacionar os casos divulgados às pistas recebidas e às áreas próximas. A Figura~\ref{fig:tela_mapa} apresenta os animais no mapa e um exemplo de rota até a região informada.
+
+\begin{figure}[H]
+    \centering
+    \caption{Mapa Interativo e Rota até a Área da Pista}
+    \label{fig:tela_mapa}
+    \vspace{0.15cm}
+    \begin{minipage}[t]{0.32\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{imagens/04_telas_aplicativo/tela-mapa-principal.jpeg}
+        \par\vspace{0.12cm}
+        {\small (a) Mapa Interativo}
+    \end{minipage}
+    \hspace{0.06\textwidth}
+    \begin{minipage}[t]{0.32\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{imagens/04_telas_aplicativo/tela-mapa-rota-animal.jpeg}
+        \par\vspace{0.12cm}
+        {\small (b) Rota até a Área da Pista}
+    \end{minipage}
+    \par\vspace{0.12cm}
+    \fonte{Autoria própria (2026)}
+\end{figure}
+
+No mapa (Figura~\ref{fig:tela_mapa}(a)), os animais aparecem em marcadores com foto e cor conforme a situação da publicação. As regras de privacidade e exibição dos casos estão na Seção~\ref{sec:privacidade}. A tela (b) mostra a rota a pé até a área de busca, descrita na Seção~\ref{sec:rota}.
+
+Além de consultar os casos, quem vê um animal anunciado pode contribuir registrando onde e em que situação o avistou. A Figura~\ref{fig:tela_rota_pistas} apresenta o formulário para enviar essa pista e o histórico que reúne os registros.
+
+\begin{figure}[H]
+    \centering
+    \caption{Registro de Avistamento e Histórico}
+    \label{fig:tela_rota_pistas}
+    \vspace{0.15cm}
+    \begin{minipage}[t]{0.32\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{imagens/04_telas_aplicativo/tela-registro-avistamento.jpeg}
+        \par\vspace{0.12cm}
+        {\small (a) Registro do Avistamento}
+    \end{minipage}
+    \hspace{0.06\textwidth}
+    \begin{minipage}[t]{0.32\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{imagens/04_telas_aplicativo/tela-historico-avistamentos.jpeg}
+        \par\vspace{0.12cm}
+        {\small (b) Histórico de Avistamentos}
+    \end{minipage}
+    \par\vspace{0.12cm}
+    \fonte{Autoria própria (2026)}
+\end{figure}
+
+O formulário da Figura~\ref{fig:tela_rota_pistas}(a) exige descrição, situação do animal e localização; foto, ponto de referência e contato são opcionais. O histórico (b) ordena os avistamentos do mais recente ao mais antigo. Os critérios de exibição e o traçado de rota estão na Seção~\ref{sec:rota}.
+
+\subsubsection{Categorias, Estados e Adoção}
+
+Uma nova publicação começa pela definição da situação do animal: perdido, encontrado ou disponível para adoção. A Figura~\ref{fig:tela_registro_perdi_encontrei} compara os formulários de animais perdidos e encontrados; a Figura~\ref{fig:tela_registro_adocao} apresenta o início do cadastro para adoção.
+
+\begin{figure}[H]
+    \centering
+    \caption{Formulários de Registro de Animal Perdido e Encontrado}
+    \label{fig:tela_registro_perdi_encontrei}
+    \vspace{0.15cm}
+    \begin{minipage}[t]{0.32\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{imagens/04_telas_aplicativo/tela-registro-perdi.jpeg}
+        \par\vspace{0.12cm}
+        {\small (a) Perdi um Animal}
+    \end{minipage}
+    \hspace{0.06\textwidth}
+    \begin{minipage}[t]{0.32\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{imagens/04_telas_aplicativo/tela-registro-encontrei-avistamento.jpeg}
+        \par\vspace{0.12cm}
+        {\small (b) Encontrei um Animal}
+    \end{minipage}
+    \par\vspace{0.12cm}
+    \fonte{Autoria própria (2026)}
+\end{figure}
+
+Os formulários diferenciam o registro de um animal perdido daquele de um animal encontrado. No primeiro, o tutor divulga o desaparecimento; no segundo, quem encontrou o animal registra o caso para que o responsável possa localizá-lo.
+
+No fluxo de adoção, o responsável informa de onde vieram os animais e quantos estão disponíveis antes de preencher as características de cada um. A Figura~\ref{fig:tela_registro_adocao} apresenta essa etapa inicial do cadastro.
+
+\begin{figure}[H]
+    \centering
+    \caption{Formulário de Cadastro de Animais para Adoção}
+    \label{fig:tela_registro_adocao}
+    \includegraphics[height=11cm,keepaspectratio]{imagens/04_telas_aplicativo/tela-registro-adocao-origem.png}
+    \fonte{Autoria própria (2026)}
+\end{figure}
+
+No cadastro para adoção, o responsável informa a origem e a quantidade de animais, limitada a 50. As características de cada animal são registradas individualmente.
+
+Os seletores de espécie, sexo, porte, idade e cor padronizam os dados. O título da publicação é gerado com base na espécie e na situação do animal; pode incluir a cor e a localidade, priorizando a rua e, na ausência dela, o bairro ou distrito e a cidade.
+
+Depois de publicada, cada ficha concentra as informações do caso e as ações disponíveis para o responsável e para os demais usuários. A Figura~\ref{fig:tela_detalhes} compara os detalhes de animais perdidos e encontrados, enquanto a Figura~\ref{fig:tela_detalhes_adocao} apresenta um anúncio de adoção.
+
+Conforme a situação do caso e a relação do usuário com a publicação, é possível editar, renovar, encerrar, disponibilizar para adoção ou excluir o anúncio. Outros usuários podem registrar avistamentos, conversar com o responsável ou consultar uma rota, como mostrado nas Figuras~\ref{fig:tela_mapa} e~\ref{fig:tela_rota_pistas}.
+
+\begin{figure}[H]
+    \centering
+    \caption{Detalhes de Publicações de Animais Perdidos e Encontrados}
+    \label{fig:tela_detalhes}
+    \vspace{0.15cm}
+    \begin{minipage}[t]{0.32\textwidth}
+        \centering
+        \includegraphics[width=\linewidth,height=10.5cm,keepaspectratio]{imagens/04_telas_aplicativo/tela-detalhes-animal-perdido.jpeg}
+        \par\vspace{0.12cm}
+        {\small (a) Animal Perdido}
+    \end{minipage}
+    \hspace{0.06\textwidth}
+    \begin{minipage}[t]{0.32\textwidth}
+        \centering
+        \includegraphics[width=\linewidth,height=10.5cm,keepaspectratio]{imagens/04_telas_aplicativo/tela-detalhes-encontrado-tutela.jpeg}
+        \par\vspace{0.12cm}
+        {\small (b) Encontrado e Pedido de Devolução}
+    \end{minipage}
+    \par\vspace{0.12cm}
+    \fonte{Autoria própria (2026)}
+\end{figure}
+
+Na ficha de animal perdido, o tutor acompanha os dados do desaparecimento; na de animal encontrado, o interessado pode solicitar a devolução e apresentar comprovação de tutela.
+
+Na adoção, a ficha também precisa indicar quantos animais ainda estão disponíveis e permitir acompanhar a situação de cada um. A Figura~\ref{fig:tela_detalhes_adocao} mostra esse tipo de publicação.
+
+\begin{figure}[H]
+    \centering
+    \caption{Detalhes de Publicação para Adoção}
+    \label{fig:tela_detalhes_adocao}
+    \includegraphics[height=11cm,keepaspectratio]{imagens/04_telas_aplicativo/tela-detalhes-adocao-grupo.jpeg}
+    \fonte{Autoria própria (2026)}
+\end{figure}
+
+Na publicação para adoção, o responsável acompanha quantos animais continuam disponíveis e atualiza a situação de cada um.
+
+Publicações suspeitas podem ser denunciadas por usuários autenticados para análise administrativa. O fluxo de envio e as ações disponíveis para moderação são documentados no caso de uso 07 (UC07), no Apêndice~A.
+
+\subsubsection{Correspondência entre Publicações}
+
+Quando as características de uma publicação são compatíveis com as de outro caso, o aplicativo pode sugerir uma possível correspondência. A Figura~\ref{fig:tela_correspondencias} apresenta o aviso e os atalhos para consultar os anúncios; as regras estão na Seção~\ref{sec:correspondencia}.
+
+\begin{figure}[H]
+    \centering
+    \caption{Janela de Possível Correspondência entre Publicações}
+    \label{fig:tela_correspondencias}
+    \capturaTela{imagens/04_telas_aplicativo/tela-correspondencia-janela.jpeg}
+    \fonte{Autoria própria (2026)}
+\end{figure}
+
+A janela compara características e oferece atalhos para abrir os anúncios ou iniciar uma conversa; a confirmação continua a cargo dos usuários.
+
+\subsubsection{Proteção e Confiança nas Interações}
+
+Para ampliar a divulgação para além do aplicativo, o responsável pode gerar um cartaz vinculado à publicação. A Figura~\ref{fig:tela_cartazes} apresenta esse recurso e o acesso ao anúncio pelo código QR.
+
+\begin{figure}[H]
+    \centering
+    \caption{Cartaz de Divulgação com Código QR}
+    \label{fig:tela_cartazes}
+    \capturaTela{imagens/04_telas_aplicativo/cartaz-adocao-qr.jpeg}
+    \fonte{Autoria própria (2026)}
+\end{figure}
+
+O cartaz inclui um código QR que direciona à publicação pública, sem endereço ou telefone. Também há formatos para \textit{Stories/Status} e \textit{Feed}; o telefone fica oculto por padrão e só aparece se o autor autorizar.
+
+O contato sobre um caso também pode acontecer sem expor o telefone publicamente. A Figura~\ref{fig:tela_mensagens} apresenta a central que organiza as conversas por publicação e a tela de chat privado.
+
+\begin{figure}[H]
+    \centering
+    \caption{Central de Mensagens e Conversa Privada}
+    \label{fig:tela_mensagens}
+    \vspace{0.15cm}
+    \begin{minipage}[t]{0.32\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{imagens/04_telas_aplicativo/tela-mensagens.jpeg}
+        \par\vspace{0.12cm}
+        {\small (a) Central de Mensagens}
+    \end{minipage}
+    \hspace{0.06\textwidth}
+    \begin{minipage}[t]{0.32\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{imagens/04_telas_aplicativo/tela-conversa.jpeg}
+        \par\vspace{0.12cm}
+        {\small (b) Conversa Privada}
+    \end{minipage}
+    \par\vspace{0.12cm}
+    \fonte{Autoria própria (2026)}
+\end{figure}
+
+A Figura~\ref{fig:tela_mensagens}(a) mostra as conversas agrupadas por publicação; em (b), o chat privado inclui uma orientação de segurança para a devolução.
+
+Para acompanhar novidades sem precisar abrir cada publicação, o usuário pode consultar os avisos reunidos em uma área própria. A Figura~\ref{fig:tela_notificacoes} apresenta a central de notificações, que reúne lembretes, avistamentos, mensagens e possíveis correspondências.
+
+\begin{figure}[H]
+    \centering
+    \caption{Central de Notificações}
+    \label{fig:tela_notificacoes}
+    \capturaTela{imagens/04_telas_aplicativo/tela-notificacoes-v2.jpeg}
+    \fonte{Autoria própria (2026)}
+\end{figure}
+
+Na central, avisos e mensagens ficam em abas separadas; os avisos podem ser filtrados por tipo e os não lidos são destacados.
+
+Antes de combinar a devolução de um animal encontrado, o responsável pode solicitar informações que ajudem a confirmar a tutela. A Figura~\ref{fig:tela_comprovacao_tutela} apresenta o formulário usado para enviar essas evidências (detalhes na Seção~\ref{sec:tutela}).
+
+\begin{figure}[H]
+    \centering
+    \caption{Formulário de Comprovação de Tutela}
+    \label{fig:tela_comprovacao_tutela}
+    \capturaTela{imagens/04_telas_aplicativo/tela-formulario-comprovacao-tutela.jpeg}
+    \fonte{Autoria própria (2026)}
+\end{figure}
+
+O formulário permite anexar pela galeria ou câmera fotos antigas, registros de vacinação, documentos ou imagens de marcas conhecidas pelo tutor.
+
+Após a análise das informações, a devolução pode ser combinada pelo chat sem divulgar publicamente o endereço das pessoas. A Figura~\ref{fig:tela_encontro_devolucao} apresenta a proposta de encontro, a resposta do tutor e a confirmação.
+
+\begin{figure}[H]
+    \centering
+    \caption{Combinação do Encontro de Devolução pelo Chat}
+    \label{fig:tela_encontro_devolucao}
+    \vspace{0.15cm}
+    \begin{minipage}[t]{0.31\textwidth}
+        \centering
+        \capturaTela{imagens/04_telas_aplicativo/tela-tutela-proposta.jpeg}
+        \par\vspace{0.12cm}
+        {\small (a) Proposta de Encontro}
+    \end{minipage}
+    \hfill
+    \begin{minipage}[t]{0.31\textwidth}
+        \centering
+        \capturaTela{imagens/04_telas_aplicativo/tela-tutela-proposta-recebida.jpeg}
+        \par\vspace{0.12cm}
+        {\small (b) Proposta Recebida pelo Tutor}
+    \end{minipage}
+    \hfill
+    \begin{minipage}[t]{0.31\textwidth}
+        \centering
+        \capturaTela{imagens/04_telas_aplicativo/tela-tutela-encontro-confirmado.jpeg}
+        \par\vspace{0.12cm}
+        {\small (c) Encontro Confirmado}
+    \end{minipage}
+    \par\vspace{0.12cm}
+    \fonte{Autoria própria (2026)}
+\end{figure}
+
+Na proposta (Figura~\ref{fig:tela_encontro_devolucao}(a)), o usuário define local, data e horário; as telas (b) e (c) mostram a resposta do tutor e a confirmação, com acesso ao Google Maps. Aprovação, remarcação e cancelamento são descritos na Seção~\ref{sec:tutela}.
+
+O aplicativo distingue as informações de uso pessoal daquelas que podem ser consultadas pela comunidade. A Figura~\ref{fig:tela_perfil} compara a área privada do usuário com o perfil público de um membro.
+
+\begin{figure}[H]
+    \centering
+    \caption{Perfil do Usuário e Perfil Público do Membro}
+    \label{fig:tela_perfil}
+    \vspace{0.15cm}
+    \begin{minipage}[t]{0.32\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{imagens/04_telas_aplicativo/tela-perfil-v2.jpeg}
+        \par\vspace{0.12cm}
+        {\small (a) Perfil do Usuário}
+    \end{minipage}
+    \hspace{0.06\textwidth}
+    \begin{minipage}[t]{0.32\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{imagens/04_telas_aplicativo/tela-perfil-membro-v2.jpeg}
+        \par\vspace{0.12cm}
+        {\small (b) Perfil Público}
+    \end{minipage}
+    \par\vspace{0.12cm}
+    \fonte{Autoria própria (2026)}
+\end{figure}
+
+O perfil pessoal dá acesso a animais, anúncios, solicitações de devolução, configurações e ajuda (Figura~\ref{fig:tela_perfil}(a)). O perfil público reúne publicações, reencontros, avaliações e atividade na comunidade, sem exibir e-mail ou telefone (b). As avaliações são detalhadas na Seção~\ref{sec:classificacao}.
+
+As informações pessoais e as preferências do aplicativo podem ser atualizadas a partir do perfil. A Figura~\ref{fig:tela_editar_perfil_config} apresenta a edição dos dados e as opções de configuração disponíveis.
+
+\begin{figure}[H]
+    \centering
+    \caption{Edição do Perfil e Configurações}
+    \label{fig:tela_editar_perfil_config}
+    \vspace{0.15cm}
+    \begin{minipage}[t]{0.32\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{imagens/04_telas_aplicativo/tela-editar-perfil-dados.jpeg}
+        \par\vspace{0.12cm}
+        {\small (a) Dados Pessoais e Localização}
+    \end{minipage}
+    \hspace{0.06\textwidth}
+    \begin{minipage}[t]{0.32\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{imagens/04_telas_aplicativo/tela-configuracoes-v2.jpeg}
+        \par\vspace{0.12cm}
+        {\small (b) Configurações}
+    \end{minipage}
+    \par\vspace{0.12cm}
+    \fonte{Autoria própria (2026)}
+\end{figure}
+
+Na edição do perfil, o usuário altera dados pessoais, localização e contatos; a troca do WhatsApp e da senha exige confirmação por código. As configurações incluem tema, notificações e alertas por WhatsApp (Figura~\ref{fig:tela_editar_perfil_config}).
+
+\subsubsection{Meus Pets e Carteirinha Digital}
+
+Além das publicações, o usuário pode manter informações preventivas sobre seus próprios animais. A área ``Meus pets'', acessada pelo perfil e descrita na Seção~\ref{sec:meus_pets}, é apresentada na Figura~\ref{fig:tela_meus_pets}, com a lista de animais e a carteirinha digital.
+
+\begin{figure}[H]
+    \centering
+    \caption{Meus Pets e Carteirinha Digital}
+    \label{fig:tela_meus_pets}
+    \vspace{0.15cm}
+    \begin{minipage}[t]{0.32\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{imagens/04_telas_aplicativo/tela-meus-pets.jpeg}
+        \par\vspace{0.12cm}
+        {\small (a) Lista de Pets}
+    \end{minipage}
+    \hspace{0.06\textwidth}
+    \begin{minipage}[t]{0.32\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{imagens/04_telas_aplicativo/tela-carteirinha.jpeg}
+        \par\vspace{0.12cm}
+        {\small (b) Carteirinha Digital}
+    \end{minipage}
+    \par\vspace{0.12cm}
+    \fonte{Autoria própria (2026)}
+\end{figure}
+
+Em ``Meus pets'', o usuário consulta e edita os animais cadastrados, acessa a carteirinha e pode acionar o alerta ``Meu pet fugiu'' (Figura~\ref{fig:tela_meus_pets}). O cadastro reutiliza seletores presentes nas publicações; a carteirinha reúne dados do animal, tutor, contato de emergência e informações de saúde, além de um código QR.
+
+Outras telas do mural e do cadastro, como os filtros avançados, o ajuste do raio de busca, o card com recompensa, a publicação anônima, os anúncios de adoção e os avisos recebidos pelo WhatsApp, estão reunidas no Apêndice~G.
+
+\subsection{Comparação com os sistemas similares}
+
+Viu Meu Pet e PawBoost permitem publicar casos e gerar cartazes; AlertPet oferece campanhas patrocinadas; Facebook favorece a circulação comunitária e permite mensagens privadas. Nas versões consultadas, porém, não foram identificados mapas vinculados aos casos, relatos georreferenciados ou rotas nessas soluções.
+
+O WeFIND integra mapa, avistamentos vinculados às publicações, rotas para áreas públicas e sugestões heurísticas de correspondência, além de cartazes e conversas privadas associadas aos casos (Figuras~\ref{fig:tela_mapa} e~\ref{fig:tela_correspondencias}). Essa integração no fluxo de busca é o diferencial observado. A correspondência, porém, ainda é heurística e não foi calibrada com dados reais: no teste com pares fictícios, também surgiram sugestões incorretas. A calibração com pares de anúncios revisados por pessoas é uma etapa futura (Seção~10.3; Capítulo~11).

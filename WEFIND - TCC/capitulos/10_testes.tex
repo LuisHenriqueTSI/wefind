@@ -1,15 +1,17 @@
 \section{TESTES E AVALIAÇÃO}
 \setcounter{quadro}{4}
 
-Um aplicativo que funciona no aparelho do desenvolvedor ainda precisa ser examinado por outros ângulos. É preciso verificar se cumpre os fluxos previstos, se as sugestões automáticas acertam, se pessoas que nunca o usaram conseguem operá-lo e se apresenta pontos frágeis de segurança. No WeFIND, essas perspectivas correspondem às verificações funcionais manuais, à análise estática do APK com o MobSF, ao teste do mecanismo de correspondência e à avaliação de usabilidade com um protótipo navegável. Os testes ajudam a revelar falhas antes que o produto chegue aos usuários (Pressman; Maxim, 2021), mas não demonstram a ausência de defeitos. Por isso, cada atividade é apresentada com seus procedimentos, resultados e limites.
+A avaliação do WeFIND incluiu verificações funcionais, análise estática do APK com o \textit{Mobile Security Framework} (MobSF), teste do mecanismo de correspondência e avaliação de usabilidade em protótipo. Essas verificações ajudam a identificar falhas, mas não demonstram sua ausência (Pressman; Maxim, 2021).
 
 \subsection{Verificação Funcional Manual}
 
-Antes da avaliação com participantes, o autor realizou verificações manuais dos fluxos funcionais descritos no Capítulo 4, incluindo acesso à conta, consulta e publicação de anúncios, busca no mapa, filtros, registro de avistamentos, mensagens, avisos e moderação. As verificações ocorreram em setembro de 2026. Durante os fluxos percorridos, não foram observados erros que impedissem a conclusão das operações. O fluxo de comprovação de tutela (RF18) também foi verificado manualmente, desde o envio da solicitação até a análise pelo autor da publicação, sem erros observados. Também foram verificados o cadastro de animais de estimação com a geração da carteirinha digital e a conversão em publicação de animal perdido (RF19), além da disponibilização de animais para adoção (RF20), igualmente sem erros observados. A autorização do autor para exibir o WhatsApp no cartaz também foi verificada. Com a opção ligada, o número apareceu no cartaz gerado por outra conta. Com a opção desligada, deixou de aparecer.
+Em setembro de 2026, antes da avaliação com participantes, o autor verificou manualmente os fluxos de acesso, consulta e publicação de anúncios, busca no mapa, filtros, avistamentos, mensagens, avisos e moderação. Também foram verificados o fluxo de comprovação de tutela (RF18), o cadastro e a conversão de animais de estimação em publicação de animal perdido (RF19), a disponibilização para adoção (RF20) e a autorização para exibir o WhatsApp no cartaz. Nos fluxos percorridos, não foram observados erros que impedissem sua conclusão. Com a autorização ligada, o número apareceu no cartaz gerado por outra conta; desligada, deixou de aparecer.
 
-Ao longo do desenvolvimento, o histórico de versões registra correções em diferentes fluxos. Entre elas, estão a navegação para o mapa a partir do modo visitante, a abertura e a persistência das conversas e o tratamento das mensagens de erro no cadastro com verificação. Essas correções ocorreram durante a evolução do aplicativo, e a verificação funcional de setembro não registrou erros que impedissem a conclusão dos fluxos percorridos. Revisões posteriores também levaram a ajustes no histórico de avistamentos e na denúncia de publicações.
+Em uma tentativa independente, um professor relatou não conseguir marcar no mapa uma localização diferente da própria residência. A dificuldade não foi relatada pelos demais participantes, e não houve dados suficientes para identificar sua causa. Por isso, o relato é tratado como uma ocorrência isolada, sem concluir que o recurso falhe de forma geral.
 
-A avaliação com participantes, descrita na Seção~8.4, foi realizada em outubro de 2026 com um protótipo navegável do aplicativo. Recursos que não fizeram parte das tarefas, como Meus Pets, a classificação de membros e a combinação do encontro de devolução pelo chat, foram examinados apenas nas verificações funcionais descritas nesta seção.
+Ao longo do desenvolvimento, o histórico de versões registra correções em diferentes fluxos, entre elas a navegação para o mapa no modo visitante, a abertura e a persistência das conversas e o tratamento das mensagens de erro no cadastro com verificação. Revisões posteriores também ajustaram o histórico de avistamentos e a denúncia de publicações.
+
+A avaliação com participantes, descrita na Seção~10.4, foi realizada em outubro de 2026 com um protótipo navegável do aplicativo. Recursos que não fizeram parte das tarefas, como Meus Pets, a classificação de membros e a combinação do encontro de devolução pelo chat, foram examinados apenas nas verificações funcionais descritas nesta seção.
 
 Para permitir a instalação do aplicativo fora do ambiente de desenvolvimento, o APK do WeFIND foi disponibilizado em uma página de apresentação (\textit{landing page}) criada para o projeto e hospedada no GitHub Pages (Figura~\ref{fig:landing_page_wefind}). Além da verificação feita pelo autor, em setembro de 2026 cinco pessoas próximas realizaram um teste inicial no próprio aparelho, com a versão atualizada do APK baixada por essa página. Cada participante seguiu um roteiro simples, enviado por meio de um questionário, com um fluxo para cada funcionalidade a ser verificada, e relatou ao final as dificuldades e os problemas encontrados. Todos concluíram os fluxos propostos, sem erros que impedissem a conclusão das operações. O único problema relatado foi de interface: em alguns formulários, o teclado do celular sobrepunha o campo em preenchimento, impedindo a visualização do texto digitado. O problema foi corrigido durante o desenvolvimento.
 
@@ -25,7 +27,7 @@ Além das verificações funcionais, foi realizada uma inspeção estática manu
 
 \subsection{Análise Estática de Segurança do APK}
 
-Em 14 de outubro de 2026, foi realizada uma análise estática do aplicativo WeFIND para Android com o MobSF, versão 4.5.4. Esse tipo de análise examina o arquivo do aplicativo sem executá-lo. A ferramenta apontou itens que merecem revisão, incluindo a compatibilidade com versões antigas do Android e algumas configurações internas do aplicativo e das bibliotecas utilizadas. Os resultados completos e a identificação do arquivo analisado estão no Apêndice E (MobSF, 2026).
+O autor encontrou o MobSF 4.5.4 em pesquisas na internet e o utilizou em 14 de outubro de 2026 para analisar o APK Android. A escolha buscou uma varredura estática ampla, considerando o uso de inteligência artificial generativa na produção de código. Sem executar o pacote, a análise indicou itens para revisão, como a compatibilidade com versões antigas do Android e configurações do aplicativo e de bibliotecas. O relatório completo está no Apêndice E (MobSF, 2026).
 
 A Figura~\ref{fig:mobsf_visao_geral} mostra o painel inicial do relatório gerado pelo MobSF para o WeFIND.
 
@@ -47,7 +49,7 @@ O painel informa uma pontuação de segurança de 51/100 e não identifica rastr
     \fonte{Relatório gerado pelo MobSF 4.5.4 (2026)}
 \end{figure}
 
-No manifesto, o MobSF contabilizou um alerta de severidade alta e sete avisos. O alerta alto está relacionado à possibilidade de instalação em versões antigas do Android. Os avisos incluem a configuração de cópia de segurança e componentes exportados de bibliotecas utilizadas pelo aplicativo. Esses alertas apontam configurações a revisar e não indicam, necessariamente, vulnerabilidades exploráveis. A Figura~\ref{fig:mobsf_codigo} complementa essa visão ao mostrar a seção de análise automatizada do código.
+No manifesto, o MobSF contabilizou um alerta de severidade alta e sete avisos. O alerta alto está relacionado à possibilidade de instalação em versões antigas do Android. Os avisos incluem a configuração de cópia de segurança e componentes exportados de bibliotecas utilizadas pelo aplicativo. A Figura~\ref{fig:mobsf_codigo} complementa essa visão ao mostrar a seção de análise automatizada do código.
 
 \begin{figure}[H]
     \centering
@@ -57,7 +59,11 @@ No manifesto, o MobSF contabilizou um alerta de severidade alta e sete avisos. O
     \fonte{Relatório gerado pelo MobSF 4.5.4 (2026)}
 \end{figure}
 
-Na análise de código, foram registrados zero alertas altos, sete avisos e três itens classificados como informativos. Os avisos incluem padrões que a ferramenta associa, por exemplo, a possíveis segredos embutidos, uso de MD5, armazenamento externo, consultas SQL e geração de valores aleatórios. Como a análise também abrange bibliotecas incluídas no pacote, esses avisos requerem verificação manual para determinar se se aplicam ao código do WeFIND.
+Na análise de código, foram registrados zero alertas altos, sete avisos e três itens informativos. Os avisos incluem padrões associados a possíveis segredos embutidos, ao algoritmo \textit{Message-Digest Algorithm 5} (MD5), ao armazenamento externo, a consultas na linguagem de consulta estruturada (SQL, do inglês \textit{Structured Query Language}) e à geração de valores aleatórios. Como a análise também abrange bibliotecas do pacote, é preciso verificar manualmente se os avisos se aplicam ao código do WeFIND.
+
+O autor analisou os alertas, mas não fez alterações específicas no aplicativo para tratá-los. Portanto, eles permanecem como itens de revisão; a análise, por si só, não confirma a existência de vulnerabilidades.
+
+Como encaminhamento futuro, cada alerta deve ser verificado manualmente no código e nas dependências. A revisão deve começar pela compatibilidade com versões antigas do Android e avaliar os demais avisos conforme sua origem e impacto. Quando um item se confirmar aplicável, devem ser feitos os ajustes necessários, testado o aplicativo e repetida a análise do novo APK no MobSF; itens não aplicáveis devem ser justificados. Essas providências ainda não foram realizadas.
 
 \subsection{Teste do Mecanismo de Correspondência}
 
@@ -113,7 +119,7 @@ O aplicativo exibe como sugestão os pares com pontuação a partir de 55 pontos
 
 As duas correspondências perdidas (V4 e V8) aconteceram porque o algoritmo trata como diferentes palavras que descrevem a mesma coisa. No V4, as cores Dourado e Amarelo não têm palavra em comum, e a diferença de cor aplica uma penalidade de 25 pontos. No V8, a raça escrita com e sem hífen (Shih Tzu e Shih-tzu) é tratada como duas raças distintas, com penalidade de 20 pontos.
 
-Entre as seis sugestões erradas, quatro mostram critérios que pesam pouco ou nada. A diferença entre filhote e idoso (D5), a distância de 25 km (D9) e duas raças definidas diferentes (D8) reduzem a pontuação, mas não o bastante para afastar o par. Já a diferença entre adulto e filhote (D10) nem chega a ser penalizada. Os outros dois casos (D1 e D7) são animais diferentes descritos de forma idêntica, que nenhum critério baseado apenas nos campos do cadastro consegue separar. Para eles, só a comparação das fotografias ajudaria. O resultado confirma que a pontuação deve ser lida como sugestão a ser conferida pelas pessoas, como prevê o RF17, e aponta os ajustes descritos no Capítulo 9.
+Entre as seis sugestões erradas, quatro mostram critérios que pesam pouco ou nada. A diferença entre filhote e idoso (D5), a distância de 25 km (D9) e duas raças definidas diferentes (D8) reduzem a pontuação, mas não o bastante para afastar o par. Já a diferença entre adulto e filhote (D10) nem chega a ser penalizada. Os outros dois casos (D1 e D7) são animais diferentes descritos de forma idêntica, que os campos atuais do cadastro não distinguem. A comparação das fotografias poderia fornecer informação adicional, mas sua contribuição precisaria ser avaliada. O resultado confirma que a pontuação deve ser lida como sugestão a ser conferida pelas pessoas, como prevê o RF17, e aponta os ajustes descritos no Capítulo 11.
 
 \subsection{Avaliação de Usabilidade}
 
@@ -123,7 +129,7 @@ A SUS, desenvolvida por Brooke (1996) e amplamente usada em Interação Humano-C
 
 \subsubsection{Procedimentos da Avaliação}
 
-O protótipo foi montado no Quant UX com capturas de tela do WeFIND, ligadas por áreas de toque que reproduzem a navegação do aplicativo. Para que os participantes não precisassem digitar, os campos dos formulários eram preenchidos automaticamente ao serem tocados. Em outubro de 2026, o link do protótipo foi divulgado em um grupo do Facebook de desenvolvedores de software, e dez pessoas realizaram o teste. O teste não solicitou dados de identificação, e o envio das respostas foi considerado manifestação de consentimento (Brasil, 2016).
+O protótipo foi montado no Quant UX com capturas de tela ligadas por áreas de toque. Para evitar digitação, os campos eram preenchidos automaticamente ao serem tocados. Em outubro de 2026, o link foi divulgado no grupo do Facebook ``Desenvolvimento de Softwares (Linguagens de Programação)''; dez pessoas realizaram o teste. Não foram solicitados dados de identificação, e o envio das respostas foi considerado manifestação de consentimento (Brasil, 2016).
 
 Cada tarefa era apresentada em uma tela de instrução antes de começar. Na primeira, o participante criava uma conta. Na segunda, filtrava o mural para encontrar um cachorro disponível para adoção e abria sua ficha. Na terceira, registrava o avistamento de um cachorro anunciado, marcando no mapa onde o viu. Na quarta, traçava uma rota a pé até a área onde o animal foi visto. Na quinta, publicava um anúncio de animal perdido e gerava o cartaz para compartilhar.
 
@@ -137,7 +143,7 @@ O cálculo do escore SUS seguiu o procedimento padrão (Brooke, 1996; Sauro; Lew
 
 Os dez participantes concluíram o teste, que durou em média 2,4 minutos, entre 1,5 e 5,3 minutos. Nove se declararam tutores de animais e um não. O \hyperref[quadro:resultados_tarefas]{Quadro 6} apresenta os resultados por tarefa (painel original do Quant UX na Figura~\ref{fig:quantux_painel_tarefas}).
 
-Todos concluíram as cinco tarefas. A tarefa 5, que envolve preencher o anúncio, marcar a região no mapa e gerar o cartaz, foi a mais longa, com 29,7 segundos em média, seguida da criação de conta, com 22,4 segundos. A tarefa 4 teve a maior variação entre os participantes: a mediana foi de 9,4 segundos, mas um participante levou 70 segundos para chegar à rota.
+Todos concluíram as cinco tarefas. A tarefa de publicar o anúncio e gerar o cartaz foi a mais longa; a de traçar a rota teve a maior variação, com um participante que levou 70 segundos para chegar à tela correspondente. O Quadro~6 reúne os tempos e as interações registrados.
 
 \begin{table}[H]
     \centering
@@ -167,28 +173,28 @@ Para compreender essa variação, a Figura~\ref{fig:quantux_calor_t4} apresenta 
         \centering
         \includegraphics[width=0.78\linewidth]{imagens/07_quantux/hm_ficha.png}
         \par\vspace{0.12cm}
-        {\small Figura~\thefigure.a) Ficha do Animal (12 cliques)}
+        {\small (a) Ficha do Animal (12 cliques)}
     \end{minipage}
     \hfill
     \begin{minipage}[t]{0.31\textwidth}
         \centering
         \includegraphics[width=0.78\linewidth]{imagens/07_quantux/hm_card.png}
         \par\vspace{0.12cm}
-        {\small Figura~\thefigure.b) Card no Mapa (2 cliques)}
+        {\small (b) Card no Mapa (2 cliques)}
     \end{minipage}
     \hfill
     \begin{minipage}[t]{0.31\textwidth}
         \centering
         \includegraphics[width=0.78\linewidth]{imagens/07_quantux/hm_rota.png}
         \par\vspace{0.12cm}
-        {\small Figura~\thefigure.c) Tela da Rota (28 cliques)}
+        {\small (c) Tela da Rota (28 cliques)}
     \end{minipage}
     \par\vspace{0.2cm}
     \includegraphics[width=0.4\textwidth]{imagens/07_quantux/legenda_calor.png}
     \fonte{Elaborado pelo autor a partir dos eventos registrados pelo Quant UX (2026).}
 \end{figure}
 
-Na ficha do animal (Figura~\ref{fig:quantux_calor_t4}.a), 11 dos 12 cliques se concentraram no botão ``Ver rota até a área'', o que indica que esse caminho foi facilmente reconhecido. Apenas dois participantes chegaram à rota pelo card do mapa (Figura~\ref{fig:quantux_calor_t4}.b). Na tela da rota (Figura~\ref{fig:quantux_calor_t4}.c), porém, os cliques se espalharam pelos botões de meio de transporte e pelo mapa, que no protótipo eram apenas imagem. Esse padrão sugere que os participantes esperavam continuar interagindo nessa etapa e pode ajudar a explicar a maior variação de tempo da tarefa, além de se relacionar com o estranhamento relatado na única resposta aberta, apresentada adiante.
+Na ficha do animal (Figura~\ref{fig:quantux_calor_t4}(a)), 11 dos 12 cliques se concentraram no botão ``Ver rota até a área'', o que indica que esse caminho foi facilmente reconhecido. Apenas dois participantes chegaram à rota pelo card do mapa (Figura~\ref{fig:quantux_calor_t4}(b)). Na tela da rota (Figura~\ref{fig:quantux_calor_t4}(c)), porém, os cliques se espalharam pelos botões de meio de transporte e pelo mapa, que no protótipo eram apenas imagem. Esse padrão sugere que os participantes esperavam continuar interagindo nessa etapa e pode ajudar a explicar a maior variação de tempo da tarefa, além de se relacionar com o estranhamento relatado na única resposta aberta, apresentada adiante.
 
 A média SUS foi de 94,75 pontos, com escores individuais entre 77,5 e 100 (\hyperref[quadro:escores_sus]{Quadro 7}). Sauro e Lewis (2016) indicam uma média de referência de aproximadamente 68 pontos e, na escala de notas que propõem, escores entre 84,1 e 100 correspondem ao grau A+. Todos os participantes ficaram acima da média de referência, e metade atribuiu a nota máxima em todas as afirmações. Por se tratar de uma amostra pequena e voluntária, o resultado deve ser lido como um indício favorável, e não como uma medida geral da usabilidade do WeFIND.
 
@@ -245,6 +251,6 @@ De modo geral, os fluxos principais funcionaram sem erros nas verificações rea
 
 Os resultados deste capítulo devem ser lidos considerando algumas condições do estudo. A verificação funcional foi realizada pelo autor e por cinco pessoas próximas, a partir de um roteiro simples e sem automação de testes, o que limita a abrangência dos cenários verificados. A análise de segurança foi estática, sem execução do aplicativo, testes de invasão ou avaliação da infraestrutura hospedada. O teste da correspondência usou pares fictícios, montados pelo autor, e não publicações reais. Por isso, os percentuais obtidos descrevem o comportamento do algoritmo nesses casos, e não a taxa de acerto esperada no uso do aplicativo.
 
-Na avaliação de usabilidade, a amostra de dez voluntários foi pequena e não probabilística, recrutada em um grupo de rede social de desenvolvedores de software, cujo perfil não corresponde necessariamente ao dos tutores que usariam o aplicativo, e um participante não era tutor de animais. O teste foi feito em um protótipo navegável montado com capturas de tela, e não no aplicativo instalado. No protótipo, os campos eram preenchidos automaticamente e o mapa era uma imagem estática, o que tende a encurtar as tarefas em relação ao uso real. O tempo de cada tarefa inclui a leitura do enunciado na tela de instrução.
+Na avaliação de usabilidade, a amostra de dez voluntários foi pequena e não probabilística, recrutada no grupo ``Desenvolvimento de Softwares (Linguagens de Programação)''. O perfil do grupo pode não corresponder ao dos tutores que usariam o aplicativo, e um participante não era tutor. O teste usou um protótipo com capturas de tela, campos preenchidos automaticamente e mapa estático, não o aplicativo instalado; isso pode encurtar as tarefas. O tempo inclui a leitura de cada enunciado.
 
-Apenas um participante respondeu às perguntas abertas, o que limita a análise qualitativa, e metade atribuiu a nota máxima em todos os itens da SUS, o que sugere um possível efeito de teto. A versão em português dos itens da SUS seguiu a redação divulgada por Teixeira (2015), que não corresponde a um estudo de validação da tradução. Também não foram realizadas medições objetivas de desempenho, como tempo de resposta ou testes de carga. Essas condições não invalidam os resultados obtidos, mas indicam os próximos passos para aprofundar a avaliação, apresentados no Capítulo 9.
+Apenas um participante respondeu às perguntas abertas, o que limita a análise qualitativa, e metade atribuiu a nota máxima em todos os itens da SUS, o que sugere um possível efeito de teto. A versão em português dos itens da SUS seguiu a redação divulgada por Teixeira (2015), que não corresponde a um estudo de validação da tradução. Também não foram realizadas medições objetivas de desempenho, como tempo de resposta ou testes de carga. Essas condições não invalidam os resultados obtidos, mas indicam os próximos passos para aprofundar a avaliação, apresentados no Capítulo 11.

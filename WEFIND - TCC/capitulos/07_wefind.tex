@@ -1,0 +1,65 @@
+\section{CONCEPÇÃO E DESCRIÇÃO FUNCIONAL DO WeFIND}
+
+A partir dos requisitos definidos com base na pesquisa de campo e na análise de sistemas similares, este capítulo apresenta as funcionalidades e decisões de projeto do WeFIND.
+
+\subsection{Busca por Proximidade, Avistamentos e Rotas}\label{sec:busca_proximidade}\label{sec:avistamentos}\label{sec:rota}
+
+No mural, as publicações são ordenadas por distância a partir da localização do perfil, informada pelo usuário ou estimada pela cidade e pelo estado. Em caso de empate, aparece primeiro a publicação mais recente; anúncios sem coordenadas ficam depois dos demais.
+
+As telas do mapa e do histórico de avistamentos são mostradas nas Figuras~\ref{fig:tela_mapa} e \ref{fig:tela_rota_pistas}, no Capítulo 9.
+
+A busca usa raio padrão de 25~km e inclui, sem coordenadas, anúncios da mesma cidade e estado. Os filtros permitem ordenar por data. Visitantes usam a cidade do aparelho quando autorizam a localização; sem ela, veem os anúncios do país do mais recente ao mais antigo. A priorização por proximidade considera o achado de Huang et al. (2018), discutido no Capítulo~2, de que a maioria dos gatos perdidos foi localizada perto do ponto de desaparecimento.
+
+
+O registro de avistamento usa as coordenadas do informante para localizar publicações ativas em um raio inicial de 5~km. Após confirmar a associação, o usuário registra descrição, fotografia, localização e situação do animal; o relato fica vinculado à publicação, sem alterá-la. Para outro animal, o relato pode ser descartado ou convertido em novo cadastro. Avistamentos em casa ou quintal têm localização aproximada, com precisão de cerca de 1~km.
+
+As rotas levam apenas a áreas públicas. O usuário pode escolher um avistamento público recente, de até 48 horas, como destino; pistas de até 6 horas são ``quentes'' e, até 48 horas, ``mornas''. Depois disso, permanecem no histórico, mas não oferecem rota. O destino é uma área de cerca de 150 metros de raio, deslocada de 30 a 70 metros do ponto marcado; o usuário pode ir a pé, de bicicleta, de carro ou de ônibus, ou abrir o trajeto no Google Maps.
+
+O histórico ordena os relatos por data e autor. Avistamentos com coordenadas de até sete dias aparecem no mapa como círculos aproximados: verdes até seis horas, âmbar até 48 horas e cinza depois disso. Locais privados recebem círculos maiores, de cerca de 600 metros, e não podem ser destinos. Após sete dias, a coordenada deixa de ser exibida, embora o relato continue no histórico.
+
+\subsection{Correspondência entre Publicações}\label{sec:correspondencia}
+
+A correspondência compara publicações ativas de animais perdidos e encontrados por espécie, porte, sexo, raça, pelagem, idade e localização. Sugestões com pelo menos 55 pontos aparecem na lista; notificações usam o limiar de 60 e incluem até três resultados. O autor do novo anúncio vê as sugestões após o cadastro; o outro recebe avisos no aplicativo e, se autorizou, pelo WhatsApp. Os critérios e pesos estão na Seção~8.4 e no Quadro~4.
+
+O mecanismo aproxima pessoas que podem estar buscando o mesmo animal, mas não altera publicações nem confirma reencontros. Cabe aos envolvidos comparar fotos e características e validar a correspondência.
+
+A janela de sugestões e o aviso de correspondência são mostrados nas Figuras~\ref{fig:tela_correspondencias} e \ref{fig:tela_notificacoes}.
+
+
+\subsection{Categorias, Estados e Adoção}\label{sec:categorias}
+
+O WeFIND distingue as categorias de anúncio dos estados de encerramento da publicação.
+
+As categorias iniciais de cadastro compreendem ``Perdido'' (publicação gerada pelo tutor à procura de seu animal), ``Encontrado'' (anúncio criado por quem localizou um animal ou o observou em via pública) e ``Para Adoção'' (animal oferecido para adoção responsável).
+
+O cadastro direto para adoção atende a animais resgatados, ninhadas, animais de abrigos ou outras origens. Em um mesmo anúncio, podem ser cadastrados até 50 animais, com características informadas individualmente e uma quantidade disponível que pode ser atualizada conforme cada adoção se concretiza. Esse fluxo se distingue da conversão de um animal encontrado sob cuidados de alguém, que continua sujeita ao período de busca pelo tutor descrito a seguir.
+
+Os formulários de cadastro de animais perdidos e encontrados e de animais para adoção são apresentados nas Figuras~\ref{fig:tela_registro_perdi_encontrei} e \ref{fig:tela_registro_adocao}.
+
+Um animal encontrado que está sob os cuidados de quem o achou não pode ser colocado para adoção logo no cadastro. Primeiro, a publicação passa por um período mínimo de sete dias de busca pelo tutor. Depois disso, o autor pode disponibilizar o animal para adoção, e a publicação passa a aparecer também como ``Para Adoção''. Essa espera dá tempo para que o tutor encontre o anúncio antes que o animal seja destinado a outra família. A definição desse prazo também considerou a pesquisa de campo, em que sete dias foi a opção mais escolhida (17 dos 48 participantes), mas sem consenso, já que as demais respostas se dividiram entre 15 dias, 30 dias e nunca (Seção~3.2). Assim, a regra de sete dias foi uma decisão de projeto informada pela pesquisa. A utilidade da seção de adoção também dividiu opiniões entre os participantes.
+
+O termo ``Reencontrado'' representa o encerramento da busca ativa quando o animal retorna ao tutor ou a tutela é confirmada entre as partes. Até que essa ação seja formalizada pelo autor, a publicação permanece ativa no mural e, quando for o caso, no mapa, respeitado o prazo de renovação descrito na Seção~8.3.
+
+\subsection{Proteção e Confiança nas Interações}\label{sec:tutela}\label{sec:privacidade}\label{sec:classificacao}
+
+Para reduzir o risco de devolução indevida, o WeFIND permite exigir comprovação de tutela antes de liberar o chat. A opção vem marcada no cadastro do animal encontrado; se for desativada, o contato continua privado e a devolução deve ocorrer em local público. A regra foi informada pela pesquisa de campo: todos os participantes disseram que pediriam prova de tutela (Seção~3.2). O interessado envia um relato e evidências, como fotos antigas ou carteira de vacinação. O responsável pode recusar o pedido ou propor um encontro; o tutor pode confirmar, sugerir alterações ou recusar. Remarcações e cancelamentos são comunicados pelo chat. O endereço residencial de quem acolheu o animal não é revelado.
+
+O formulário de comprovação de tutela aparece na Figura~\ref{fig:tela_comprovacao_tutela}; a proposta e a confirmação do encontro pelo chat são mostradas na Figura~\ref{fig:tela_encontro_devolucao}.
+
+O aplicativo não solicita nem armazena o número da casa e remove números digitados no endereço. Para animais perdidos, o público vê o bairro e, quando disponível, uma rua de referência; o mapa mostra uma região aproximada de 1~km. Para animais encontrados sob cuidados, exibe apenas o bairro e não mostra o anúncio no mapa; o endereço exato fica restrito ao autor e ao administrador. Avistamentos em vias públicas podem mostrar rua e altura.
+
+O autor de uma publicação de animal encontrado pode ocultar seu nome e sua foto na exibição pública. A opção surgiu de observações pessoais em grupos do \textit{Facebook}, como o apresentado na Figura~\ref{fig:facebook}, nos quais quem anuncia um animal encontrado ou disponível para adoção pode receber julgamentos sobre os cuidados prestados ou a decisão de não ficar com ele. Essa percepção não foi objeto de pesquisa. O autor continua identificado no sistema e pode ser denunciado; se houver pedido de devolução, as partes passam a ver o nome uma da outra no chat. O telefone só aparece no cartaz com autorização. Os termos de uso e a política de privacidade ficam disponíveis na página do projeto e são aceitos no cadastro.
+
+Após 24 horas sem mensagens entre dois participantes, cada um pode avaliar o outro com uma a cinco estrelas, etiquetas ou comentário. O perfil público mostra a média e o número de avaliações, ou ``Sem classificações'' até a primeira nota. Cada avaliador pode manter uma avaliação por pessoa e excluí-la depois.
+
+O perfil público e as classificações do membro são mostrados na Figura~\ref{fig:tela_perfil}.
+
+\subsection{Meus Pets e Carteirinha Digital}\label{sec:meus_pets}
+
+Na área ``Meus pets'', o usuário cadastra foto, características, identificação por microchip e informações de saúde do animal.
+
+O aplicativo gera uma carteirinha digital com identificação do animal, contato de emergência e código QR, que pode ser salva ou compartilhada. Na pesquisa de campo, quase metade informou que seus animais não usavam formas de identificação, e apenas uma pessoa indicou microchip (Seção~3.2). Weiss, Slater e Lord (2012) observaram que 15\% dos cães recuperados voltaram aos tutores pelo contato da plaqueta ou do microchip, ante 2\% dos gatos.
+
+Se o animal desaparecer, o tutor pode acionar ``Meu pet fugiu''. O aplicativo cria um anúncio de animal perdido com os dados cadastrados, alerta usuários próximos e compara a publicação com anúncios de animais encontrados.
+
+A lista de animais cadastrados e a carteirinha digital são apresentadas na Figura~\ref{fig:tela_meus_pets}.

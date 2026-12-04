@@ -20,7 +20,7 @@ Identificador & UC01 \\ \hline
 Nome do Caso de Uso & Efetuar Login \\ \hline
 Ator Principal & Usuário Visitante \\ \hline
 Atores Secundários & Serviço de Autenticação (Supabase Auth) e Gateway de Mensageria (Evolution API / WhatsApp) \\ \hline
-Resumo & Permite ao usuário autenticar-se na plataforma mediante e-mail e senha ou por meio da conta Google, gerando token JWT de sessão persistente. \\ \hline
+Resumo & Permite ao usuário autenticar-se na plataforma mediante e-mail e senha ou por meio da conta Google, gerando um token de sessão no formato \textit{JSON Web Token} (JWT). \\ \hline
 Pré-Condições & Possuir cadastro ativo no WeFIND. \\ \hline
 \multicolumn{2}{|l|}{Fluxo Principal:} \\
 \multicolumn{2}{|>{\raggedright\arraybackslash}p{15.4cm}|}{
@@ -34,7 +34,7 @@ Pré-Condições & Possuir cadastro ativo no WeFIND. \\ \hline
 } \\ \hline
 \multicolumn{2}{|l|}{Fluxos Alternativos:} \\
 \multicolumn{2}{|>{\raggedright\arraybackslash}p{15.4cm}|}{
-3a. Esquecimento de credenciais (\textit{<<extend>>}): o usuário aciona a opção Redefinir Senha, recebendo código OTP de 6 dígitos via Evolution API no WhatsApp para cadastro de nova senha.\par
+3a. Esquecimento de credenciais (\textit{<<extend>>}): o usuário aciona a opção Redefinir Senha e recebe uma senha de uso único (\textit{One-Time Password}, OTP) de 6 dígitos via Evolution API no WhatsApp para cadastrar uma nova senha.\par
 3b. Login com Google: o usuário aciona a opção de entrar com o Google, conclui a autenticação no navegador do dispositivo e retorna ao aplicativo com a sessão gerenciada pelo Supabase Auth.\par
 1a. Exploração sem cadastro: o usuário opta por ``Continuar explorando como visitante'', acessando a visualização de publicações e do mapa em modo somente leitura.
 } \\ \hline
@@ -67,7 +67,7 @@ Pré-Condições & Dispositivo conectado à internet. \\ \hline
 1. O usuário toca na opção ``Criar nova conta'' na tela de autenticação.\par
 2. O sistema abre o formulário de registro solicitando nome completo, e-mail, telefone WhatsApp e senha.\par
 3. O usuário preenche as informações e confirma o cadastro.\par
-4. O sistema valida os campos, cria o registro no Supabase Auth e aciona por inclusão (\textit{«include»}) o caso de uso Verificar Código, disparando um código OTP de 6 dígitos via Evolution API para o WhatsApp informado.\par
+4. O sistema valida os campos, cria o registro no Supabase Auth e aciona por inclusão (\textit{«include»}) o caso de uso Verificar Código, enviando um código OTP de 6 dígitos via Evolution API para o WhatsApp informado.\par
 5. O sistema exibe a tela de confirmação de telefone com 6 campos numéricos.\par
 6. O usuário digita o código recebido no WhatsApp.\par
 7. O caso de uso Verificar Código valida a sequência numérica e ativa a conta de usuário permanentemente.
@@ -239,33 +239,6 @@ Pós-Condições & Cartaz digital gerado para impressão física ou compartilham
 
 \clearpage
 
-\subsection*{Fluxo de Denúncia pela Comunidade}
-\noindent
-O usuário autenticado pode iniciar uma denúncia na ficha da publicação, selecionar o motivo (conteúdo falso ou enganoso, conteúdo inadequado, informações de contato suspeitas ou outro), acrescentar detalhes opcionais e enviar o relato para análise. A denúncia permanece pendente até a avaliação administrativa. Enquanto houver uma denúncia pendente para a mesma publicação, o mesmo usuário não pode enviar outra.
-
-\begin{figure}[H]
-    \centering
-    \caption{Envio de Denúncia de uma Publicação}
-    \label{fig:denuncia_usuario}
-    \begin{minipage}[t]{0.48\textwidth}
-        \centering
-        \capturaTela{imagens/04_telas_aplicativo/tela-denuncia-publicacao.png}
-        \par\vspace{0.12cm}
-        {\small Figura~\thefigure.a) Ficha da Publicação com a Ação de Denunciar}
-    \end{minipage}
-    \hfill
-    \begin{minipage}[t]{0.48\textwidth}
-        \centering
-        \capturaTela{imagens/04_telas_aplicativo/tela-formulario-denuncia.png}
-        \par\vspace{0.12cm}
-        {\small Figura~\thefigure.b) Seleção do Motivo e Envio da Denúncia}
-    \end{minipage}
-    \par\vspace{0.12cm}
-    \fonte{Autoria própria (2026)}
-\end{figure}
-
-\clearpage
-
 \subsection*{Caso de Uso UC07: Manter Moderação e Denúncias}
 \noindent
 \begin{table}[H]
@@ -300,7 +273,7 @@ Pós-Condições & Denúncia encerrada e publicação mantida ou removida confor
 \end{tabular}
 \end{table}
 
-As telas do painel administrativo relacionadas a este caso de uso são apresentadas separadamente no \hyperref[apendice:painel-administrativo]{Apêndice F}.
+As telas de envio e de análise administrativa das denúncias são apresentadas no \hyperref[apendice:denuncias-painel]{Apêndice F}.
 
 \clearpage
 
@@ -636,13 +609,13 @@ Pós-Condições & Dados do perfil consultados ou atualizados. \\ \hline
 \phantomsection
 \addcontentsline{toc}{section}{APÊNDICE B: RESULTADOS DA PESQUISA DE CAMPO E INSTRUMENTO DE AVALIAÇÃO SUS}
 
-Este apêndice reúne a distribuição das respostas da pesquisa de campo e o instrumento da Escala de Usabilidade do Sistema (SUS) aplicado na avaliação descrita no Capítulo 8.
+Este apêndice reúne a distribuição das respostas da pesquisa de campo e o instrumento da Escala de Usabilidade do Sistema (SUS) aplicado na avaliação descrita no Capítulo 10.
 
 \input{pos-textuais/pesquisa_campo_resultados}
 
 \subsection*{B.2 Escala de Usabilidade do Sistema (SUS)}
 
-Escala de avaliação de usabilidade aplicada aos 10 participantes do teste do WeFIND apresentado no Capítulo 8. O questionário aplicado no Quant UX adotou a redação em português das dez afirmações da \textit{System Usability Scale} (SUS) conforme apresentada por Teixeira (2015), reproduzida a seguir. A fonte é uma publicação de divulgação sobre a escala e não é citada como estudo de validação psicométrica da tradução.
+Escala de avaliação de usabilidade aplicada aos 10 participantes do teste do WeFIND apresentado no Capítulo 10. O questionário aplicado no Quant UX adotou a redação em português das dez afirmações da \textit{System Usability Scale} (SUS) conforme apresentada por Teixeira (2015), reproduzida a seguir. A fonte é uma publicação de divulgação sobre a escala e não é citada como estudo de validação psicométrica da tradução.
 
 O questionário foi organizado em três partes: (1) confirmação de se o respondente era tutor de algum animal doméstico, seguida das afirmações 1 a 5 da SUS; (2) afirmações 6 a 10 da SUS; e (3) três perguntas abertas, de resposta opcional, sobre o que o participante mais gostou, as dificuldades encontradas e as sugestões de melhoria.
 
@@ -673,7 +646,7 @@ Nº & Afirmação Avaliada & 1 & 2 & 3 & 4 & 5 \\ \hline
 
 \subsection*{B.3 Painel de Resultados do Quant UX}
 
-A Figura~\ref{fig:quantux_painel_tarefas} reproduz o painel de resultados por tarefa gerado pelo Quant UX ao final do teste, do qual foram extraídos os dados do \hyperref[quadro:resultados_tarefas]{Quadro 6} (Seção~8.4.2).
+A Figura~\ref{fig:quantux_painel_tarefas} reproduz o painel de resultados por tarefa gerado pelo Quant UX ao final do teste, do qual foram extraídos os dados do \hyperref[quadro:resultados_tarefas]{Quadro 6} (Seção~10.4.2).
 
 \renewcommand{\thefigure}{B\arabic{figure}}
 \renewcommand{\theHfigure}{B\arabic{figure}}
@@ -874,9 +847,9 @@ O sistema de mensageria (Figura~C5) permite o contato privado entre os membros d
 \phantomsection
 \addcontentsline{toc}{section}{APÊNDICE D: MATRIZ DE RASTREABILIDADE DE REQUISITOS E VERIFICAÇÕES}
 
-Este apêndice apresenta a rastreabilidade entre as necessidades identificadas no Capítulo~3, os requisitos funcionais centrais do Capítulo~4 e as funcionalidades correspondentes no aplicativo.
+Este apêndice relaciona as necessidades identificadas na pesquisa de campo (Capítulo~3) e os resultados da análise de sistemas similares (Capítulo~4) aos requisitos funcionais centrais (Capítulo~6) e às funcionalidades correspondentes no aplicativo.
 
-O Quadro~D1 também registra a verificação funcional manual relatada pelo autor. Essas verificações, assim como o teste inicial com cinco pessoas próximas (Seção~8.1), seguiram apenas um roteiro simples, sem casos de teste padronizados; por isso, a matriz não as apresenta como casos de teste padronizados nem como validação independente. O procedimento e suas limitações são descritos no Capítulo~8.
+O Quadro~D1 também registra a verificação funcional manual relatada pelo autor. Essas verificações, assim como o teste inicial com cinco pessoas próximas (Seção~10.1), seguiram apenas um roteiro simples, sem casos de teste padronizados; por isso, a matriz não as apresenta como casos de teste padronizados nem como validação independente. O procedimento e suas limitações são descritos no Capítulo~10.
 
 \vspace{0.3cm}
 {
@@ -918,14 +891,14 @@ Relatos incorretos ou desatualizados precisam ser consultáveis e corrigíveis p
 31 dos 48 respondentes (64,6\%) apontaram que as publicações desaparecem entre outras; todos manifestaram interesse em receber alertas de proximidade. & RF12 & Central de notificações para novos avistamentos, mensagens, correspondências, publicações próximas e lembretes relacionados às publicações do usuário. & Fluxo principal verificado manualmente; sem erro observado. \\ \hline
 A comunidade precisa poder sinalizar conteúdo suspeito para análise. & RF13 & Envio de denúncia vinculada à publicação ou ao conteúdo reportado. & Fluxo principal verificado manualmente; sem erro observado. \\ \hline
 Denúncias exigem análise e ação administrativa para apoiar a integridade das informações. & RF14 & Consulta de denúncias e moderação do conteúdo pelo administrador. & Fluxo principal verificado manualmente; sem erro observado. \\ \hline
-31 dos 48 respondentes (64,6\%) deram nota 4 ou 5 ao cartaz com código QR; 17 (35,4\%) deram nota 3. & RF15 & Geração de cartaz digital com informações da publicação e código QR para exportação ou compartilhamento. & Incluído na tarefa 5 da avaliação com participantes (Seção 8.4): concluída pelos 10 participantes. \\ \hline
+31 dos 48 respondentes (64,6\%) deram nota 4 ou 5 ao cartaz com código QR; 17 (35,4\%) deram nota 3. & RF15 & Geração de cartaz digital com informações da publicação e código QR para exportação ou compartilhamento. & Incluído na tarefa 5 da avaliação com participantes (Seção 10.4): concluída pelos 10 participantes. \\ \hline
 Publicações sem atualização podem permanecer visíveis após o fim da busca. & RF16 & Vigência de 30 dias, aviso três dias antes do vencimento, ocultação após expirar, renovação durante 30 dias de carência e remoção definitiva, após esse prazo, por uma rotina diária executada no servidor. & Verificado manualmente, com as datas alteradas no banco para simular o vencimento; sem erro observado. \\ \hline
-A comparação entre anúncios perdidos e encontrados pode apoiar a identificação de possíveis correspondências. & RF17 & Comparação automática de publicações por espécie, características físicas e distância, com apresentação de sugestões de correspondência e confirmação final pelos usuários. & Teste com 20 pares fictícios (Seção 8.3): 8 de 10 pares do mesmo animal sugeridos e 6 de 10 pares diferentes sugeridos por engano. \\ \hline
+A comparação entre anúncios perdidos e encontrados pode apoiar a identificação de possíveis correspondências. & RF17 & Comparação automática de publicações por espécie, características físicas e distância, com apresentação de sugestões de correspondência e confirmação final pelos usuários. & Teste com 20 pares fictícios (Seção 10.3): 8 de 10 pares do mesmo animal sugeridos e 6 de 10 pares diferentes sugeridos por engano. \\ \hline
 Todos os 48 respondentes pediriam prova de tutela antes da devolução: 32 sempre e 16 se desconfiassem da pessoa. & RF18 & Solicitação de devolução com relato e fotos, análise pelo autor da publicação, aprovação ou recusa e encontro de devolução em local público combinado pelo chat, com confirmação, remarcação ou cancelamento e notificação a cada etapa. & Fluxo principal verificado manualmente; sem erro observado. \\ \hline
 Observação do autor em grupos do \textit{Facebook}: quem anuncia ter encontrado um animal recebe julgamentos nos comentários (sem estudo formal). & RF04 & Opção de publicar o relato de animal encontrado anonimamente, com ``Relato anônimo da comunidade'' no lugar do nome e da foto do autor. & Fluxo principal verificado manualmente; sem erro observado. \\ \hline
 23 dos 48 respondentes (47,9\%) marcaram que seus animais não usam nenhuma forma de identificação da lista; um marcou microchip. & RF19 & Cadastro preventivo dos animais de estimação, carteirinha digital com código QR e contato do tutor, e conversão do cadastro em publicação de animal perdido. & Fluxo principal verificado manualmente; sem erro observado. \\ \hline
 21 dos 48 respondentes (43,8\%) atribuíram nota 4 ou 5 à utilidade da seção de adoção; 19 (39,6\%) deram nota 2. & RF20 & Publicação direta para adoção, inclusive de grupos de animais com disponibilidade atualizada individualmente, e conversão de animal encontrado para adoção após sete dias de busca pelo tutor. & Fluxo principal verificado manualmente; sem erro observado. \\ \hline
-21 dos 48 respondentes (43,8\%) aceitariam avaliar com estrelas e comentário uma pessoa que ajudou; 27 (56,3\%) responderam talvez. & RF21 & Classificação entre membros após uma conversa, com estrelas, etiquetas e comentário, e média exibida no perfil público. & Fluxo principal verificado manualmente pelo autor; não fez parte das tarefas da avaliação com participantes (Seção 8.1). \\ \hline
+21 dos 48 respondentes (43,8\%) aceitariam avaliar com estrelas e comentário uma pessoa que ajudou; 27 (56,3\%) responderam talvez. & RF21 & Classificação entre membros após uma conversa, com estrelas, etiquetas e comentário, e média exibida no perfil público. & Fluxo principal verificado manualmente pelo autor; não fez parte das tarefas da avaliação com participantes (Seção 10.1). \\ \hline
 \end{longtable}
 }
 \clearpage
@@ -969,18 +942,41 @@ Essa inspeção estática não verificou de forma independente a infraestrutura 
 \clearpage
 
 % ============================================================
-% APÊNDICE F: TELAS DO PAINEL ADMINISTRATIVO
+% APÊNDICE F: TELAS DE DENÚNCIA E DO PAINEL ADMINISTRATIVO
 % ============================================================
-\section*{APÊNDICE F: TELAS DO PAINEL ADMINISTRATIVO}
+\section*{APÊNDICE F: TELAS DE DENÚNCIA E DO PAINEL ADMINISTRATIVO}
 \phantomsection
-\label{apendice:painel-administrativo}
-\addcontentsline{toc}{section}{APÊNDICE F: TELAS DO PAINEL ADMINISTRATIVO}
+\label{apendice:denuncias-painel}
+\addcontentsline{toc}{section}{APÊNDICE F: TELAS DE DENÚNCIA E DO PAINEL ADMINISTRATIVO}
 
-Este apêndice reúne as capturas de tela do painel administrativo, separadas das especificações textuais dos casos de uso. O administrador acessa o painel pelo menu do perfil (Figura~\ref{fig:acesso_administracao}). Na aba ``Denúncias'', consulta o conteúdo reportado e pode escolher ``Manter'' ou ``Excluir'' a publicação (Figura~\ref{fig:painel_denuncias}). A aba ``Usuários'' permite consultar perfis e as ações administrativas disponíveis para as contas (Figura~\ref{fig:administracao_usuarios}).
+Este apêndice reúne as telas do fluxo de denúncia pela comunidade e da análise administrativa. O usuário autenticado pode iniciar uma denúncia na ficha da publicação, selecionar o motivo (conteúdo falso ou enganoso, conteúdo inadequado, informações de contato suspeitas ou outro), acrescentar detalhes opcionais e enviar o relato para análise. A denúncia permanece pendente até a avaliação administrativa. Enquanto houver uma denúncia pendente para a mesma publicação, o mesmo usuário não pode enviar outra. A Figura~\ref{fig:denuncia_usuario} mostra as etapas de envio.
 
 \renewcommand{\thefigure}{F\arabic{figure}}
 \renewcommand{\theHfigure}{F\arabic{figure}}
 \setcounter{figure}{0}
+
+\begin{figure}[H]
+    \centering
+    \caption{Envio de Denúncia de uma Publicação}
+    \label{fig:denuncia_usuario}
+    \begin{minipage}[t]{0.48\textwidth}
+        \centering
+        \capturaTela{imagens/04_telas_aplicativo/tela-denuncia-publicacao.png}
+        \par\vspace{0.12cm}
+        {\small (a) Ficha da Publicação com a Ação de Denunciar}
+    \end{minipage}
+    \hfill
+    \begin{minipage}[t]{0.48\textwidth}
+        \centering
+        \capturaTela{imagens/04_telas_aplicativo/tela-formulario-denuncia.png}
+        \par\vspace{0.12cm}
+        {\small (b) Seleção do Motivo e Envio da Denúncia}
+    \end{minipage}
+    \par\vspace{0.12cm}
+    \fonte{Autoria própria (2026)}
+\end{figure}
+
+O administrador acessa o painel pelo menu do perfil (Figura~\ref{fig:acesso_administracao}). Na aba ``Denúncias'', consulta o conteúdo reportado e pode escolher ``Manter'' ou ``Excluir'' a publicação (Figura~\ref{fig:painel_denuncias}). A aba ``Usuários'' permite consultar perfis e as ações administrativas disponíveis para as contas (Figura~\ref{fig:administracao_usuarios}).
 
 \begin{figure}[H]
     \centering
@@ -1013,7 +1009,7 @@ Este apêndice reúne as capturas de tela do painel administrativo, separadas da
 \label{apendice:telas-complementares}
 \addcontentsline{toc}{section}{APÊNDICE G: TELAS COMPLEMENTARES DO APLICATIVO}
 
-Este apêndice reúne telas complementares do WeFIND, citadas no Capítulo~7.
+Este apêndice reúne telas complementares do WeFIND, citadas no Capítulo~9.
 
 \renewcommand{\thefigure}{G\arabic{figure}}
 \renewcommand{\theHfigure}{G\arabic{figure}}
@@ -1040,14 +1036,14 @@ A Figura~\ref{fig:tela_raio_localidade} mostra as janelas de ajuste do raio de b
         \centering
         \capturaTela{imagens/04_telas_aplicativo/tela-ajuste-raio-busca.jpeg}
         \par\vspace{0.12cm}
-        {\small Figura~\thefigure.a) Raio de Busca}
+        {\small (a) Raio de Busca}
     \end{minipage}
     \hfill
     \begin{minipage}[t]{0.48\textwidth}
         \centering
         \capturaTela{imagens/04_telas_aplicativo/tela-atualizar-localidade.jpeg}
         \par\vspace{0.12cm}
-        {\small Figura~\thefigure.b) Atualização da Localidade}
+        {\small (b) Atualização da Localidade}
     \end{minipage}
     \par\vspace{0.12cm}
     \fonte{Autoria própria (2026)}
@@ -1064,14 +1060,14 @@ A Figura~\ref{fig:tela_mural_recompensa_whatsapp} mostra o card de um animal per
         \centering
         \capturaTela{imagens/04_telas_aplicativo/tela-feed-perdido-recompensa.jpeg}
         \par\vspace{0.12cm}
-        {\small Figura~\thefigure.a) Card com Recompensa}
+        {\small (a) Card com Recompensa}
     \end{minipage}
     \hfill
     \begin{minipage}[t]{0.48\textwidth}
         \centering
         \capturaTela{imagens/04_telas_aplicativo/tela-feed-convite-whatsapp.jpeg}
         \par\vspace{0.12cm}
-        {\small Figura~\thefigure.b) Convite para Alertas pelo WhatsApp}
+        {\small (b) Convite para Alertas pelo WhatsApp}
     \end{minipage}
     \par\vspace{0.12cm}
     \fonte{Autoria própria (2026)}
@@ -1122,7 +1118,7 @@ A Figura~\ref{fig:tela_notificacoes_whatsapp} mostra avisos do WeFIND recebidos 
 \label{apendice:diagramas-ampliados}
 \addcontentsline{toc}{section}{APÊNDICE H: DIAGRAMAS UML EM TAMANHO AMPLIADO}
 
-Este apêndice reproduz em tamanho ampliado os diagramas de casos de uso e de classes de domínio apresentados no Capítulo~4, para facilitar a leitura.
+Este apêndice reproduz em tamanho ampliado os diagramas de casos de uso e de classes de domínio apresentados no Capítulo~6, para facilitar a leitura.
 
 \renewcommand{\thefigure}{H\arabic{figure}}
 \renewcommand{\theHfigure}{H\arabic{figure}}
@@ -1143,7 +1139,7 @@ Este apêndice reproduz em tamanho ampliado os diagramas de casos de uso e de cl
     \centering
     \caption{Diagrama de Classes de Domínio do Sistema Proposto (Ampliado)}
     \label{fig:apendice_classes}
-    \includegraphics[width=\linewidth, height=0.88\textheight, keepaspectratio]{imagens/02_modelagem/figura08_diagrama_classes_v10.png}
+    \includegraphics[width=\linewidth, height=0.88\textheight, keepaspectratio]{imagens/02_modelagem/figura08_diagrama_classes_v14.png}
     \fonte{Autoria própria (2026)}
 \end{adjustwidth}
 \end{figure}

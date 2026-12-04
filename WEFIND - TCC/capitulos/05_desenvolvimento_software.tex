@@ -1,0 +1,60 @@
+\section{DESENVOLVIMENTO DO SOFTWARE}
+
+O desenvolvimento seguiu um ciclo de vida iterativo e incremental (Valente, 2023), apoiado em princípios do desenvolvimento ágil, como a entrega frequente de software funcional e a adaptação a mudanças. As tarefas foram organizadas com o método Kanban, desde a definição dos requisitos até os testes.
+
+\subsection{Etapas do Processo de Desenvolvimento}
+
+O processo partiu das necessidades identificadas na pesquisa de campo e na análise dos sistemas similares, que orientaram a elicitação e a definição dos requisitos funcionais e não funcionais apresentados no Capítulo 6. Em seguida, foram elaborados os casos de uso e os diagramas de classes de domínio em UML. Com os requisitos e modelos definidos, foram estruturados a arquitetura, o banco de dados e a interface, descritos nos Capítulos 8 e 9. A implementação ocorreu em incrementos funcionais, com integração dos serviços necessários. Por fim, foram realizadas verificações funcionais e a avaliação de usabilidade descritas no Capítulo 10.
+
+\subsection{Abordagem Ágil e Ciclo de Vida Incremental}
+
+No modelo incremental, o sistema é construído em entregas sucessivas, cada uma acrescentando funcionalidades ao produto. A Figura~\ref{fig:ciclo_incremental_wefind} apresenta o modelo de forma geral. O autor buscou organizar o trabalho em ciclos de aproximadamente duas semanas por incremento. A seguir, as atividades são descritas por grupos temáticos, destacando a evolução funcional do sistema.
+
+\begin{figure}[H]
+    \centering
+    \caption{Representação do modelo incremental de desenvolvimento de software}
+    \label{fig:ciclo_incremental_wefind}
+    \includegraphics[width=0.48\textwidth]{imagens/03_arquitetura_design/figura13_ciclo_iterativo_incremental.png}
+    \fonte{Pressman (2010 \textit{apud} Kolb, 2013)}
+\end{figure}
+
+\newpage
+
+\noindent Incremento de acesso e gestão de usuários: cadastro, autenticação e consulta do perfil, necessários aos fluxos que exigem uma conta.\par\smallskip
+
+\noindent Incremento de busca por localização: mapa interativo, consulta por proximidade e filtro por espécie para explorar os casos da região.\par\smallskip
+
+\noindent Incremento de publicações e fotografias: formulários para anunciar animais perdidos ou encontrados, com características físicas e fotografias.\par\smallskip
+
+\noindent Incremento de avistamentos e comunicação: registro de relatos vinculados às publicações, linha do tempo, chat privado em tempo real e notificações.\par\smallskip
+
+\noindent Incremento de cartazes de divulgação: geração de cartaz digital associado à publicação, com código QR, para compartilhamento ou impressão.\par\smallskip
+
+\noindent Incremento de apoio ao reencontro e à segurança: sugestões heurísticas de correspondência, recompensa opcional, solicitação de devolução, cadastro preventivo com carteirinha digital, adoção responsável e denúncia de conteúdo.
+
+Os procedimentos de verificação funcional desses recursos são apresentados no Capítulo 10.
+
+
+\subsection{Gestão de Tarefas com Kanban}
+
+Para apoiar a organização e o acompanhamento do fluxo de trabalho ao longo do desenvolvimento, adotou-se o método de gestão visual Kanban. O método fundamenta-se na visualização do fluxo de trabalho e na limitação das tarefas em andamento, o que ajuda a identificar gargalos e a manter um ritmo de entrega compatível com a capacidade de quem executa as atividades (Valente, 2023). No projeto, sua organização foi realizada na plataforma Trello (Trello, 2026).
+
+A rotina de gestão apoiou-se na visualização das atividades e no acompanhamento de seu andamento. No quadro utilizado, as tarefas foram distribuídas em listas que identificam atividades de atualização, testes e validação, desenvolvimento, itens a fazer, ideias futuras e entregas concluídas. Os cartões permitiram registrar e acompanhar as atividades do projeto ao longo de sua execução.
+
+O quadro também reuniu requisitos funcionais e não funcionais, além de oportunidades de aprimoramento identificadas na pesquisa de campo e na análise comparativa. Esses requisitos foram posteriormente consolidados e apresentados no Capítulo 6. A Figura~\ref{fig:quadro_kanban_trello} registra a organização do quadro e exemplifica como as listas distinguem atividades em diferentes situações e propostas reservadas para trabalhos futuros.
+
+\begin{figure}[H]
+    \centering
+    \caption{Organização das atividades do projeto no quadro Trello}
+    \label{fig:quadro_kanban_trello}
+    \includegraphics[width=0.92\textwidth,height=8cm,keepaspectratio]{imagens/03_metodologia/quadro_kanban_trello_wefind.png}
+    \fonte{Captura de tela do quadro Trello do projeto, realizada pelo autor (2026).}
+\end{figure}
+
+
+\subsection{Uso de Ferramentas de Inteligência Artificial}
+\label{sec:uso_ia}
+
+O desenvolvimento contou com ferramentas de inteligência artificial generativa em diferentes momentos. O GitHub Copilot, integrado ao Visual Studio Code, foi usado inicialmente para sugerir trechos de código (GitHub, 2026). O Claude da Anthropic apoiou a criação e alteração de telas, serviços e migrações do banco de dados, além da investigação de erros. Também gerou o diagrama lógico relacional a partir do esquema definido pelo autor (Anthropic, 2026). O ChatGPT teve uso pontual na busca exploratória de referências e na discussão de ideias visuais (OpenAI, 2026). Essas ferramentas também apoiaram a organização e a revisão de partes do texto.
+
+O uso das ferramentas não substituiu as decisões do autor. Requisitos, modelagem, escolhas de projeto e alterações incorporadas ao sistema foram analisados e validados pelo autor por meio da execução em dispositivos móveis, verificações funcionais, análise estática do pacote Android (APK, do inglês \textit{Android Package}), inspeção de permissões e testes do mecanismo de correspondência. As fontes sugeridas pelas ferramentas foram consultadas antes da citação. A responsabilidade pelo conteúdo e pelo funcionamento do projeto permaneceu com o autor.
